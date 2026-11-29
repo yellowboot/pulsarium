@@ -6,24 +6,420 @@
   <atom:link href="https://pulsarium.finance/news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Stock market headlines from public sources, tagged by ticker and sector.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 29 Nov 2026 03:37:22 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 15:17:21 +0000</lastBuildDate>
   <item>
-    <title>Soybeans Rally on the Short Friday Session</title>
-    <link>https://www.nasdaq.com/articles/soybeans-rally-short-friday-session</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/soybeans-rally-short-friday-session</guid>
-    <pubDate>Sun, 29 Nov 2026 03:11:07 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>Soybeans shot higher on the hard 8:30 am CST open, with contracts 18 1/4 to 23 1/4 cents higher at Friday’s close, with the weekly gain at 45 ½ cents. The cmdtyView national average Cash Bean price was up 21 3/4 cents at $12.09 1/4.…</description>
+    <title>The tiny Silicon Valley start-up tearing the internet apart</title>
+    <link>https://uk.finance.yahoo.com/news/tiny-silicon-valley-start-tearing-150000689.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://uk.finance.yahoo.com/news/tiny-silicon-valley-start-tearing-150000689.html?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 15:00:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Bruce Dang was driving his children to his parents’ house near Seattle on a Friday afternoon in March when he got a call from Anthropic about its secret new AI hacking bot.</description>
+    
+  </item>
+  <item>
+    <title>What History Says Happens to Big IPOs in Their First Year -- and What It Means for Anthropic</title>
+    <link>https://www.fool.com/investing/2026/11/29/what-history-says-happens-to-big-ipos-in-their-first-year-and-what-it-means-for-anthropic/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/29/what-history-says-happens-to-big-ipos-in-their-first-year-and-what-it-means-for-anthropic/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:57:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>As much as we may not want to believe it, speculative hype is steering the ship here. And the underlying hope prodding this speculation actually moves in a predictable, repeatable pattern.</description>
+    
+  </item>
+  <item>
+    <title>AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now</title>
+    <link>https://www.fool.com/investing/2026/11/29/ai-sell-off-here-are-the-4-best-stocks-to-buy-with-10000-right-now/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/29/ai-sell-off-here-are-the-4-best-stocks-to-buy-with-10000-right-now/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:43:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The AI sell-off has gotten out of hand.</description>
+    
+  </item>
+  <item>
+    <title>Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I&#x27;d Buy Before 2027.</title>
+    <link>https://www.fool.com/investing/2026/11/29/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-chip-stock-id-buy-before-2027/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/29/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-chip-stock-id-buy-before-2027/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:32:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>This chipmaker is expecting AI revenue to double in both 2027 and 2028.</description>
+    <category>NVDA</category><category>AMD</category>
+  </item>
+  <item>
+    <title>She Thinks Her $700,000 Target-Date 2030 Fund Is Playing It Safe at 62 as AI Stocks Slide. About 59% Sits in Stocks, So a 20% Market Drop Would Cost Her About $82,500</title>
+    <link>https://247wallst.com/personal-finance/2026/11/29/she-thinks-her-700000-target-date-2030-fund-is-playing-it-safe-at-62-as-ai-stocks-slide-about-59-is-still-in-stocks-so-a-20-market-drop-would-cost-her-about-83000/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://247wallst.com/personal-finance/2026/11/29/she-thinks-her-700000-target-date-2030-fund-is-playing-it-safe-at-62-as-ai-stocks-slide-about-59-is-still-in-stocks-so-a-20-market-drop-would-cost-her-about-83000/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:29:42 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>A retirement date on the label feels like a promise of safety, but the fund&#x27;s actual holdings tell a different story. As AI stocks slide, one 62-year-old is about to learn what her 2030 fund really owns, and why panic could cost her twice.</description>
+    
+  </item>
+  <item>
+    <title>Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports</title>
+    <link>https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html</guid>
+    <pubDate>Sun, 29 Nov 2026 14:28:45 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.</description>
+    
+  </item>
+  <item>
+    <title>Social Security&#x27;s Trump Bump-Driven 2027 COLA Is Historically High, but It Comes With Unintended Consequences</title>
+    <link>https://www.fool.com/retirement/2026/11/29/social-security-trump-bump-driven-2027-cola-historically-high-comes-with-unintended-consequences/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/retirement/2026/11/29/social-security-trump-bump-driven-2027-cola-historically-high-comes-with-unintended-consequences/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:26:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Social Security’s 2027 cost-of-living adjustment (COLA) clocked in as the fifth-highest since 1993.</description>
+    
+  </item>
+  <item>
+    <title>Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.</title>
+    <link>https://247wallst.com/investing/2026/11/29/musk-calls-cloud-giants-slowpokes-what-it-means-for-amazon-microsoft-and-google/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://247wallst.com/investing/2026/11/29/musk-calls-cloud-giants-slowpokes-what-it-means-for-amazon-microsoft-and-google/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:17:23 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Elon Musk just labeled Amazon, Microsoft and Alphabet slowpokes while selling SpaceX compute to their customers. Behind the swagger sit cancelable contracts, a permit dispute, and one number that will decide whether the jab was earned…</description>
+    <category>MSFT</category><category>GOOGL</category><category>AMZN</category><category>SPCX</category>
+  </item>
+  <item>
+    <title>Walmart Is a Great Business. Is It a Great Stock for 2027?</title>
+    <link>https://www.fool.com/investing/2026/11/29/walmart-is-a-great-business-is-it-a-great-stock-for-2027/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/29/walmart-is-a-great-business-is-it-a-great-stock-for-2027/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:07:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Walmart is firing on all cylinders, but here&#x27;s why the business may outrun the stock next year.</description>
+    <category>WMT</category>
+  </item>
+  <item>
+    <title>Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?</title>
+    <link>https://finance.yahoo.com/technology/ai/articles/why-nvidia-nvda-tied-44-140556040.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/why-nvidia-nvda-tied-44-140556040.html?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:05:56 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>NVIDIA (NasdaqGS: NVDA) is set to supply chips to SpaceX’s newly approved satellite based AI data center project, backed by US$44b from Apollo and Goldman Sachs. The FCC granted conditional approval for SpaceX to deploy up to 1 million…</description>
+    <category>NVDA</category><category>SPCX</category><category>GS</category><category>APO</category>
+  </item>
+  <item>
+    <title>Musk Says Google “Has Expressed Interest in Renting More Compute” From SpaceX. That’s Good News for SpaceX’s Biggest Business</title>
+    <link>https://www.tikr.com/blog/musk-says-google-has-expressed-interest-in-renting-more-compute-from-spacex-thats-good-news-for-spacexs-biggest-business?ref=yahoofinance&amp;tlnk=yf-261129-p3f8x9f5&amp;.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.tikr.com/blog/musk-says-google-has-expressed-interest-in-renting-more-compute-from-spacex-thats-good-news-for-spacexs-biggest-business?ref=yahoofinance&amp;tlnk=yf-261129-p3f8x9f5&amp;.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:05:55 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Key TakeawaysElon Musk said Alphabet’s Google, which already pays SpaceX $920 million a month under its compute contract, wants to rent more computing power from it. SpaceX’s AI unit now brings in more than half its revenue, and…</description>
+    <category>GOOGL</category><category>SPCX</category>
+  </item>
+  <item>
+    <title>Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress</title>
+    <link>https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due-after.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due-after.html?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:04:54 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>In a wild, powerful market week, Tesla stock leads new buys. Nvidia&#x27;s Jensen Huang is heading to Capitol Hill.</description>
+    <category>NVDA</category><category>TSLA</category><category>DJI</category>
+  </item>
+  <item>
+    <title>Goldman Sachs flags 25 stocks in the crosshairs of hedge funds</title>
+    <link>https://www.thestreet.com/investing/goldman-sachs-most-shorted-sp500-stocks?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.thestreet.com/investing/goldman-sachs-most-shorted-sp500-stocks?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:03:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Wall Street’s biggest bearish bets land on familiar names.</description>
+    <category>GS</category>
+  </item>
+  <item>
+    <title>Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe</title>
+    <link>https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-neoclouds.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-neoclouds.html?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:02:34 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>More bad news for the embattled neoclouds.</description>
+    <category>NVDA</category><category>CRWV</category><category>NBIS</category><category>QQQ</category>
+  </item>
+  <item>
+    <title>Nvidia Stock Fell Below $150 Again, Even With Jensen Huang Back. Is It a Bargain Buy?</title>
+    <link>https://www.fool.com/investing/2026/11/29/nvidia-stock-fell-below-usd150-again-even-with-jensen-huang-back-is-it-a-bargain-buy/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/29/nvidia-stock-fell-below-usd150-again-even-with-jensen-huang-back-is-it-a-bargain-buy/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 14:02:01 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The leadership question is largely settled, but the stock remains well below its October high.</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>A stock-market bottom could be forming — but the Fed remains a wild card</title>
+    <link>https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories</guid>
+    <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.</description>
+    
+  </item>
+  <item>
+    <title>Can Nebius Reach $500 per Share by 2030?</title>
+    <link>https://www.fool.com/investing/2026/11/29/can-nebius-reach-usd500-per-share-by-2030/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/29/can-nebius-reach-usd500-per-share-by-2030/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 13:56:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Nebius has a clear path to 100% year-over-year revenue growth for multiple years, and GAAP profitability may arrive sooner than people expect.</description>
+    <category>NBIS</category>
+  </item>
+  <item>
+    <title>Barron’s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble</title>
+    <link>https://247wallst.com/investing/2026/11/29/barrons-jack-hough-says-the-ai-boom-has-a-playbook-the-dot-com-bubble/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://247wallst.com/investing/2026/11/29/barrons-jack-hough-says-the-ai-boom-has-a-playbook-the-dot-com-bubble/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 13:47:57 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Wall Street has seen this movie before, and the ending was brutal for anyone who needed their money. Barron&#x27;s Jack Hough says the AI boom follows a familiar script, and retirees hold far more of the risk than they did in 2000.</description>
+    
+  </item>
+  <item>
+    <title>Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia’s CUDA Edge.</title>
+    <link>https://247wallst.com/investing/2026/11/29/musk-says-superintelligent-ai-erases-software-moats-what-that-means-for-nvidias-cuda-edge/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://247wallst.com/investing/2026/11/29/musk-says-superintelligent-ai-erases-software-moats-what-that-means-for-nvidias-cuda-edge/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 13:46:53 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Elon Musk says a smart enough AI wipes out any company&#x27;s software advantage, and Nvidia&#x27;s most valuable lock-in sits squarely in the crosshairs. The real danger may arrive in a number Wall Street watches far less than sales.</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)</title>
+    <link>https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027/?.tsrc=rss</guid>
+    <pubDate>Sun, 29 Nov 2026 13:35:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The early release of its v15 full self-driving software to consumers is a major win for Tesla and signals that the software is in place for a robotaxi ramp-up.</description>
+    <category>TSLA</category>
+  </item>
+  <item>
+    <title>Netflix&#x27;s gaming strategy is maturing. Will it pay off?</title>
+    <link>https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html</guid>
+    <pubDate>Sun, 29 Nov 2026 13:00:01 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.</description>
+    <category>NFLX</category>
+  </item>
+  <item>
+    <title>How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist</title>
+    <link>https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html</guid>
+    <pubDate>Sun, 29 Nov 2026 13:00:01 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Parents may stress over what age to give their kids a smartphone. How much screen time they get should be just as concerning, says an Ivy League psychiatrist.</description>
+    
+  </item>
+  <item>
+    <title>Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.86%</title>
+    <link>https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-086-5054504</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-086-5054504</guid>
+    <pubDate>Sun, 29 Nov 2026 12:45:03 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’</title>
+    <link>https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists</link>
+    <guid isPermaLink="false">https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists</guid>
+    <pubDate>Sun, 29 Nov 2026 12:43:57 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CoinDesk</source>
+    <description>In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.</description>
+    <category>NFLX</category>
+  </item>
+  <item>
+    <title>How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images</title>
+    <link>https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories</guid>
+    <pubDate>Sun, 29 Nov 2026 12:36:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.</description>
+    
+  </item>
+  <item>
+    <title>Stocks have struggled in November. History shows these names could do well in December</title>
+    <link>https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html</guid>
+    <pubDate>Sun, 29 Nov 2026 12:28:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>CRH, BlackRock, RTX and other stocks may rise in December, based on their historical price action for the month, according to a CNBC Pro screener.</description>
+    <category>RTX</category><category>BLK</category><category>CRH</category>
+  </item>
+  <item>
+    <title>Salesforce earnings will give a status check on how software stocks are coping with AI turmoil</title>
+    <link>https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories</guid>
+    <pubDate>Sun, 29 Nov 2026 12:26:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.</description>
+    <category>CRM</category><category>ADBE</category>
+  </item>
+  <item>
+    <title>Iran’s supreme leader orders intelligence ministry overhaul</title>
+    <link>https://www.investing.com/news/stock-market-news/irans-supreme-leader-orders-intelligence-ministry-overhaul-5054503</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/irans-supreme-leader-orders-intelligence-ministry-overhaul-5054503</guid>
+    <pubDate>Sun, 29 Nov 2026 12:24:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>The AI trade is faltering. Analysts like these stocks that don&#x27;t depend on the technology</title>
+    <link>https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html</guid>
+    <pubDate>Sun, 29 Nov 2026 12:22:40 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Non-AI stocks like Dollar General, General Dynamics and Aon could serve as places to hide out as the emerging tech trade struggles, per Wall Street analysts.</description>
+    <category>GD</category><category>AON</category><category>DG</category>
+  </item>
+  <item>
+    <title>OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist</title>
+    <link>https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html</guid>
+    <pubDate>Sun, 29 Nov 2026 12:06:03 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>The Iran war and disagreements over production capacity threaten another difficult year for OPEC+, as the rival U.S. continues to gain market share.</description>
+    <category>OPEC</category>
+  </item>
+  <item>
+    <title>Mike Love, Beach Boys&#x27; founder and vocalist on classic hits of endless summer, dies at 85</title>
+    <link>https://www.cnbc.com/2026/11/29/mike-love-beach-boys-founder-and-vocalist-dies-at-85.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/11/29/mike-love-beach-boys-founder-and-vocalist-dies-at-85.html</guid>
+    <pubDate>Sun, 29 Nov 2026 11:50:43 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>He co-wrote the lyrics for &quot;Fun, Fun, Fun,&quot; &quot;I Get Around,&quot; &quot;Good Vibrations&quot; and many other classic songs that remain embedded in American popular culture.</description>
+    
+  </item>
+  <item>
+    <title>Zelenskyy urges U.S. to pressure Putin, questions Trump calling the Russian president a &#x27;friend&#x27;</title>
+    <link>https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html</guid>
+    <pubDate>Sun, 29 Nov 2026 11:33:53 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>&quot;He can&#x27;t be a friend,&quot; Zelenskyy told the British broadcaster in Kyiv, likening Trump&#x27;s statement to someone calling Adolf Hitler a friend during World War II.</description>
     
   </item>
   <item>
     <title>Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound</title>
     <link>https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound</link>
     <guid isPermaLink="false">https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound</guid>
-    <pubDate>Sun, 29 Nov 2026 03:11:07 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 10:42:35 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
     <description>The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.60% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.18%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.61%. December E-mini S&amp;P futures (ESZ26 ) rose +1.57%,…</description>
     <category>SPY</category><category>QQQ</category><category>DJI</category>
+  </item>
+  <item>
+    <title>UK Netflix, Amazon viewers could face BBC license fee under reforms - Times</title>
+    <link>https://www.investing.com/news/stock-market-news/uk-netflix-amazon-viewers-could-face-bbc-license-fee-under-reforms--times-5054497</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/uk-netflix-amazon-viewers-could-face-bbc-license-fee-under-reforms--times-5054497</guid>
+    <pubDate>Sun, 29 Nov 2026 10:27:13 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>AMZN</category><category>NFLX</category>
+  </item>
+  <item>
+    <title>Street Calls of the Week</title>
+    <link>https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5053603</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5053603</guid>
+    <pubDate>Sun, 29 Nov 2026 10:00:03 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington</title>
+    <link>https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html</guid>
+    <pubDate>Sun, 29 Nov 2026 09:49:53 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez&#x27;s eight years in power to an end.</description>
+    
+  </item>
+  <item>
+    <title>What’s the GDP impact of the UK-EU reset deal?</title>
+    <link>https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494</guid>
+    <pubDate>Sun, 29 Nov 2026 08:30:09 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>South Korea may double stock rescue fund to $15 billion amid market rout</title>
+    <link>https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492</guid>
+    <pubDate>Sun, 29 Nov 2026 07:31:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Swiss vote on easing weapons exports in test of neutrality</title>
+    <link>https://www.investing.com/news/stock-market-news/swiss-vote-on-easing-weapons-exports-in-test-of-neutrality-5054490</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/swiss-vote-on-easing-weapons-exports-in-test-of-neutrality-5054490</guid>
+    <pubDate>Sun, 29 Nov 2026 06:06:20 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>K-beauty’s global boom draws investors — but can the growth last?</title>
+    <link>https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.</description>
+    
+  </item>
+  <item>
+    <title>AI is tackling one of healthcare’s least glamorous problems: The staff rota</title>
+    <link>https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.</description>
+    
+  </item>
+  <item>
+    <title>U.S. Black Friday online spending jumps 11% to record $13.1 billion</title>
+    <link>https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489</guid>
+    <pubDate>Sun, 29 Nov 2026 05:54:56 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>THE CLOCK IS TICKING: Cyber Monday is your LAST chance to get 60% off InvestingPro</title>
+    <link>https://www.investing.com/news/stock-market-news/the-clock-is-ticking-cyber-monday-is-your-last-chance-to-get-60-off-investingpro-5054315</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/the-clock-is-ticking-cyber-monday-is-your-last-chance-to-get-60-off-investingpro-5054315</guid>
+    <pubDate>Sun, 29 Nov 2026 04:56:10 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>LAST CHANCE: Unlock InvestingPro’s lowest price of 2026 BEFORE CYBER MONDAY ENDS</title>
+    <link>https://www.investing.com/news/stock-market-news/only-until-tomorrow-unlock-wall-streets-best-tech-bargains-under-750-a-month-5053875</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/only-until-tomorrow-unlock-wall-streets-best-tech-bargains-under-750-a-month-5053875</guid>
+    <pubDate>Sun, 29 Nov 2026 04:54:17 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Soybeans Rally on the Short Friday Session</title>
+    <link>https://www.nasdaq.com/articles/soybeans-rally-short-friday-session</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/soybeans-rally-short-friday-session</guid>
+    <pubDate>Sun, 29 Nov 2026 04:36:16 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>Soybeans shot higher on the hard 8:30 am CST open, with contracts 18 1/4 to 23 1/4 cents higher at Friday’s close, with the weekly gain at 45 ½ cents. The cmdtyView national average Cash Bean price was up 21 3/4 cents at $12.09 1/4.…</description>
+    
+  </item>
+  <item>
+    <title>Cotton Rallies on the Short Friday Session</title>
+    <link>https://www.nasdaq.com/articles/cotton-rallies-short-friday-session</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/cotton-rallies-short-friday-session</guid>
+    <pubDate>Sun, 29 Nov 2026 03:57:32 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>Cotton futures closed the short Friday session with contracts up 64 to 142 points after shooting higher out of the gates at the open. December rallied for a 560 point gain this week. Crude oil was down 35 cents per barrel on the session…</description>
+    
   </item>
   <item>
     <title>Bill Ackman&#x27;s Microsoft sale hides a surprising $310 bet</title>
@@ -59,402 +455,6 @@
     <pubDate>Sun, 29 Nov 2026 02:39:09 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
     <description>March NY world sugar #11 (SBH27 ) closed up +0.43 (+2.34%) on Friday, and March London ICE white sugar #5 (SWH27 ) closed up +3.00 (+0.57%). Sugar prices added to this week’s rally on Friday, with NY sugar posting a 3.5-week high and…</description>
-    
-  </item>
-  <item>
-    <title>The S&amp;P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here&#x27;s What History Says About Whether You Should Buy Stocks Right Now.</title>
-    <link>https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/?.tsrc=rss</guid>
-    <pubDate>Sun, 29 Nov 2026 02:26:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>The S&amp;P 500 had its worst sell-off in 18 months during the week ending Nov. 20.</description>
-    <category>SPY</category>
-  </item>
-  <item>
-    <title>She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street’s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin</title>
-    <link>https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/?.tsrc=rss</guid>
-    <pubDate>Sun, 29 Nov 2026 02:18:59 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Consider a hypothetical saver who plans to retire in early 2028 with $1.2 million in a Traditional 401(k), 80% of it in stocks. Her reasoning is simple. Strategists expect corporate profits to rise another 25% by the end of 2027,…</description>
-    
-  </item>
-  <item>
-    <title>Nat-Gas Prices Tumble on Warm US Weather Forecasts</title>
-    <link>https://www.nasdaq.com/articles/nat-gas-prices-tumble-warm-us-weather-forecasts</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/nat-gas-prices-tumble-warm-us-weather-forecasts</guid>
-    <pubDate>Sun, 29 Nov 2026 02:02:05 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>January Nymex natural gas (NGF27 ) closed down -0.167 (-4.57%) on Friday. Jan nat-gas prices settled sharply lower on Friday as forecasts pointed to above-normal US temperatures for the first half of December, potentially reducing…</description>
-    
-  </item>
-  <item>
-    <title>Corn Bulls Stuffing the Bears on Post-Thanksgiving Session</title>
-    <link>https://www.nasdaq.com/articles/corn-bulls-stuffing-bears-post-thanksgiving-session</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/corn-bulls-stuffing-bears-post-thanksgiving-session</guid>
-    <pubDate>Sun, 29 Nov 2026 02:02:05 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>Corn futures gapped higher on the hard Friday morning open, with contracts showing midday gains of 7 to 9 3/4 cents. The market will close at 12:05 pm CST. The CmdtyView national average Cash Corn price is up 11 1/4 cents at $4.22 1/2.…</description>
-    
-  </item>
-  <item>
-    <title>Wheat Round Out Post-Thanksgiving Trade with Gains</title>
-    <link>https://www.nasdaq.com/articles/wheat-round-out-post-thanksgiving-trade-gains</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/wheat-round-out-post-thanksgiving-trade-gains</guid>
-    <pubDate>Sun, 29 Nov 2026 01:55:43 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>The wheat complex was higher across three exchanges on Friday’s short session. Chicago SRW futures were 1 to 4 1/4 cents higher on Friday with December slipping 7 ¾ cents this week. KC wheat futures were 3 ¼ to 6 ¼ cents higher at the…</description>
-    
-  </item>
-  <item>
-    <title>Dollar Moves Higher With T-Note Yields</title>
-    <link>https://www.nasdaq.com/articles/dollar-moves-higher-t-note-yields</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/dollar-moves-higher-t-note-yields</guid>
-    <pubDate>Sun, 29 Nov 2026 01:55:42 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>The dollar index (DXY00 ) rose by +0.37% on Friday. The dollar rose Friday amid higher T-note yields, which strengthened the dollar’s interest-rate differentials. Also, expectations for the Fed to raise interest rates by +25 bp at next…</description>
-    <category>BP</category>
-  </item>
-  <item>
-    <title>Cotton Rallies on the Short Friday Session</title>
-    <link>https://www.nasdaq.com/articles/cotton-rallies-short-friday-session</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/cotton-rallies-short-friday-session</guid>
-    <pubDate>Sun, 29 Nov 2026 01:42:53 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>Cotton futures closed the short Friday session with contracts up 64 to 142 points after shooting higher out of the gates at the open. December rallied for a 560 point gain this week. Crude oil was down 35 cents per barrel on the session…</description>
-    
-  </item>
-  <item>
-    <title>Cotton Rallying on Friday</title>
-    <link>https://www.nasdaq.com/articles/cotton-rallying-friday</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/cotton-rallying-friday</guid>
-    <pubDate>Sun, 29 Nov 2026 01:25:14 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>Cotton futures are trading with gains of 160 to 185 points after shooting higher out of the gates at the open. Crude oil is down $2.16 per barrel on the session to $82.82, with the US dollar index $0.353 higher on the day. USDA’s Export…</description>
-    
-  </item>
-  <item>
-    <title>Huge Market Rebound Shows Why It Pays to Stay Invested</title>
-    <link>https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss</guid>
-    <pubDate>Sun, 29 Nov 2026 01:22:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>The stock market surged after a tough stretch.</description>
-    
-  </item>
-  <item>
-    <title>Argentina’s bid to stop UK oil activity near Falklands rejected by international court</title>
-    <link>https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314</guid>
-    <pubDate>Sun, 29 Nov 2026 01:12:18 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Nvidia faces a troubling new threat in four countries</title>
-    <link>https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries?.tsrc=rss</guid>
-    <pubDate>Sun, 29 Nov 2026 01:03:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>New US export restrictions disrupt AI server shipments, raising questions about Nvidia’s international growth.</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Micron&#x27;s Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter</title>
-    <link>https://www.fool.com/investing/2026/11/28/microns-dec-17-report-matters-less-than-its-forecast-for-the-next-quarter/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/28/microns-dec-17-report-matters-less-than-its-forecast-for-the-next-quarter/?.tsrc=rss</guid>
-    <pubDate>Sun, 29 Nov 2026 00:57:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>The quarter looks set to be strong. The forecast for the next one is where the questions are.</description>
-    <category>MU</category>
-  </item>
-  <item>
-    <title>Iran used Starlink in attacks on US forces, Washington Post reports</title>
-    <link>https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432</guid>
-    <pubDate>Sun, 29 Nov 2026 00:36:17 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.</title>
-    <link>https://www.fool.com/investing/2026/11/28/a-bear-market-is-coming-eventually-warren-buffett-says-this-is-the-smartest-move-investors-can-make-right-now/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/28/a-bear-market-is-coming-eventually-warren-buffett-says-this-is-the-smartest-move-investors-can-make-right-now/?.tsrc=rss</guid>
-    <pubDate>Sun, 29 Nov 2026 00:20:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>The market is wavering, and the right investing strategy is more crucial than ever.</description>
-    
-  </item>
-  <item>
-    <title>Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.</title>
-    <link>https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/?.tsrc=rss</guid>
-    <pubDate>Sun, 29 Nov 2026 00:07:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>The chipmaker&#x27;s stock gained in the year after seven of its nine worse months. Six months in, it was more often down than up.</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Is selloff in copper prices a buying opportunity? Strategist answers</title>
-    <link>https://www.investing.com/news/stock-market-news/is-selloff-in-copper-prices-a-buying-opportunity-strategist-answers-5054445</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/is-selloff-in-copper-prices-a-buying-opportunity-strategist-answers-5054445</guid>
-    <pubDate>Sat, 28 Nov 2026 23:58:25 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks</title>
-    <link>https://www.fool.com/investing/2026/11/28/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-what-comes-next-for-stocks/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/11/28/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-what-comes-next-for-stocks/?.tsrc=rss</guid>
-    <pubDate>Sat, 28 Nov 2026 23:53:57 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>One of Wall Street&#x27;s most important valuation metrics is flashing a rare warning that investors can&#x27;t afford to ignore.</description>
-    
-  </item>
-  <item>
-    <title>Crude Prices Retreat on Possible Increase in OPEC Crude Output</title>
-    <link>https://www.nasdaq.com/articles/crude-prices-retreat-possible-increase-opec-crude-output</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/crude-prices-retreat-possible-increase-opec-crude-output</guid>
-    <pubDate>Sat, 28 Nov 2026 23:48:24 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>January WTI crude oil (CLF27 ) closed down -0.60 (-0.72%) on Friday, and January RBOB gasoline (RBF27 ) closed up +0.0066 (+0.27%). Crude oil and gasoline prices gave up an early advance on Friday and settled mixed. Dollar strength on…</description>
-    <category>OPEC</category>
-  </item>
-  <item>
-    <title>Iran used Elon Musk&#x27;s Starlink in attacks on U.S. forces, Washington Post reports</title>
-    <link>https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html</guid>
-    <pubDate>Sat, 28 Nov 2026 23:25:57 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to the Iran war, the report said.</description>
-    
-  </item>
-  <item>
-    <title>Gemini Neon Predicts XRP’s Price for the End of 2027</title>
-    <link>https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-predicts-xrps-price-for-the-end-of-2027/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-predicts-xrps-price-for-the-end-of-2027/?.tsrc=rss</guid>
-    <pubDate>Sat, 28 Nov 2026 23:07:42 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>XRP has lost nearly half its value this year, yet validators just approved a lending upgrade and Google&#x27;s newest AI sees a recovery taking shape. Three forces will decide whether that forecast holds, and one of them could break it fast.</description>
-    <category>GOOGL</category>
-  </item>
-  <item>
-    <title>Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a &#x27;friend&#x27;</title>
-    <link>https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html</guid>
-    <pubDate>Sat, 28 Nov 2026 22:40:57 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>&quot;He can&#x27;t be a friend,&quot; Zelenskyy told the British broadcaster in Kyiv, likening Trump&#x27;s statement to someone calling Adolf Hitler a friend during World War II.</description>
-    
-  </item>
-  <item>
-    <title>United Fidelity Bank seized in biggest U.S. bank failure since 2024</title>
-    <link>https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html</guid>
-    <pubDate>Sat, 28 Nov 2026 22:28:03 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>The Federal Deposit Insurance Corp. said First Citizens Bank would take over all deposits and assets of Evansville, Indiana-based United Fidelity.</description>
-    
-  </item>
-  <item>
-    <title>Soybeans Rallying on Short Friday Session</title>
-    <link>https://www.nasdaq.com/articles/soybeans-rallying-short-friday-session</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/soybeans-rallying-short-friday-session</guid>
-    <pubDate>Sat, 28 Nov 2026 22:08:21 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>Soybeans shot higher on the hard 8:30 am CST open, with contracts 25 to 27 cents higher at Friday’s midday. The market will close at 12:05 pm CST. The cmdtyView national average Cash Bean price is up 28 1/4 cents at $11.16 3/4. Soymeal…</description>
-    
-  </item>
-  <item>
-    <title>Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html?.tsrc=rss</guid>
-    <pubDate>Sat, 28 Nov 2026 22:08:07 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>OpenAI filed a countersuit against Apple (NasdaqGS:AAPL) alleging theft of trade secrets and supplier interference, escalating their legal conflict. The complaint claims Apple pressured hardware and component partners not to work with…</description>
-    <category>AAPL</category>
-  </item>
-  <item>
-    <title>A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries</title>
-    <link>https://www.cnbc.com/2026/11/28/california-magnitude-5-earthquake.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/11/28/california-magnitude-5-earthquake.html</guid>
-    <pubDate>Sat, 28 Nov 2026 22:06:55 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>The quake was centered 3 miles (5 kilometers) southwest of Manhattan Beach, a tony coastal city southwest of downtown Los Angeles.</description>
-    
-  </item>
-  <item>
-    <title>U.S. Builds Just 10% of Power Lines Needed to Meet Demand</title>
-    <link>https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html</link>
-    <guid isPermaLink="false">https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html</guid>
-    <pubDate>Sat, 28 Nov 2026 22:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
-    <description>The U.S. power grids fail to keep up with surging electricity demand from AI and data centers, industry, and electrification. The grid bottleneck in power transmission is so extreme that it risks undermining America’s grid resilience…</description>
-    
-  </item>
-  <item>
-    <title>Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%</title>
-    <link>https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html</guid>
-    <pubDate>Sat, 28 Nov 2026 21:25:53 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.</description>
-    
-  </item>
-  <item>
-    <title>Russia stocks lower at close of trade; MOEX Russia Index unchanged</title>
-    <link>https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054407</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054407</guid>
-    <pubDate>Sat, 28 Nov 2026 21:20:04 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Taiwan’s ruling party gains ground in local elections watched by China</title>
-    <link>https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403</guid>
-    <pubDate>Sat, 28 Nov 2026 21:01:45 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>CoreWeave Stock Soared Over 20% When Jensen Huang Returned to Nvidia. Why Nvidia’s CEO Matters So Much for CRWV.</title>
-    <link>https://www.barchart.com/story/news/9045645/coreweave-stock-soared-over-20-when-jensen-huang-returned-to-nvidia-why-nvidias-ceo-matters-so-much-for-crwv?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.barchart.com/story/news/9045645/coreweave-stock-soared-over-20-when-jensen-huang-returned-to-nvidia-why-nvidias-ceo-matters-so-much-for-crwv?.tsrc=rss</guid>
-    <pubDate>Sat, 28 Nov 2026 20:44:29 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>CRWV stock swings with Nvidia&#x27;s leadership news because it relies on Nvidia&#x27;s chips and financial backing to manage its heavy debt.</description>
-    <category>NVDA</category><category>CRWV</category>
-  </item>
-  <item>
-    <title>A 67-Year-Old Filed for Social Security and Got a Letter About a 401(k) She Forgot in 1996. Her $25,000 Had Grown to More Than $400,000 Because Nobody Touched It</title>
-    <link>https://247wallst.com/investing/2026/11/28/a-67-year-old-filed-for-social-security-and-got-a-letter-about-a-401k-she-forgot-in-1996-her-25000-had-grown-to-more-than-400000-because-nobody-touched-it/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://247wallst.com/investing/2026/11/28/a-67-year-old-filed-for-social-security-and-got-a-letter-about-a-401k-she-forgot-in-1996-her-25000-had-grown-to-more-than-400000-because-nobody-touched-it/?.tsrc=rss</guid>
-    <pubDate>Sat, 28 Nov 2026 20:17:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>A woman who left $25,000 in an old employer&#x27;s 401(k) in 1996 and lost track of it would have $405,578 at 67 if it sat in an S&amp;P 500 index fund. Here is the letter that points her back to it, the federal search anyone can run, and the…</description>
-    <category>SPY</category>
-  </item>
-  <item>
-    <title>Supply Fears and Brazilian Real Strength Boost Sugar Prices</title>
-    <link>https://www.nasdaq.com/articles/supply-fears-and-brazilian-real-strength-boost-sugar-prices</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/supply-fears-and-brazilian-real-strength-boost-sugar-prices</guid>
-    <pubDate>Sat, 28 Nov 2026 20:11:32 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>March NY world sugar #11 (SBH27 ) is up +0.46 (+2.51%) today, and March London ICE white sugar #5 (SWH27 ) is up +4.50 (+0.86%). Sugar prices added to this week’s rally today, with NY sugar posting a 3.5-week high and London sugar…</description>
-    
-  </item>
-  <item>
-    <title>Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million</title>
-    <link>https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/?.tsrc=rss</guid>
-    <pubDate>Sat, 28 Nov 2026 20:07:29 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Millennium slashed its SpaceX common stock, but the same filing hides option bets pointing in opposite directions. Before retirement investors treat the move as a warning, they should know what a 13F cannot reveal.</description>
-    <category>SPCX</category>
-  </item>
-  <item>
-    <title>U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle</title>
-    <link>https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html</link>
-    <guid isPermaLink="false">https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html</guid>
-    <pubDate>Sat, 28 Nov 2026 20:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
-    <description>Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there is a better understanding of the…</description>
-    
-  </item>
-  <item>
-    <title>Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.</title>
-    <link>https://www.barchart.com/story/news/9045493/jensen-huang-is-back-as-nvidia-ceo-his-500-billion-ai-financing-plan-still-hasnt-deployed-a-single-dollar-what-it-means-for-nvda-stock?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.barchart.com/story/news/9045493/jensen-huang-is-back-as-nvidia-ceo-his-500-billion-ai-financing-plan-still-hasnt-deployed-a-single-dollar-what-it-means-for-nvda-stock?.tsrc=rss</guid>
-    <pubDate>Sat, 28 Nov 2026 19:55:40 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Huang is back at Nvidia, but his $500 billion AI financing plan hasn&#x27;t funded a single deal, and making it work may mean taking on more risk.</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>5.0 earthquake strikes near Los Angeles, no major damage reported</title>
-    <link>https://www.investing.com/news/stock-market-news/50-earthquake-strikes-near-los-angeles-no-major-damage-reported-93CH-5054384</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/50-earthquake-strikes-near-los-angeles-no-major-damage-reported-93CH-5054384</guid>
-    <pubDate>Sat, 28 Nov 2026 19:54:55 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Thailand eyes EU trade deal by end of 2027, PM says after U.S. pact</title>
-    <link>https://www.investing.com/news/stock-market-news/thailand-eyes-eu-trade-deal-by-end-of-2027-pm-says-after-us-pact-93CH-5054382</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/thailand-eyes-eu-trade-deal-by-end-of-2027-pm-says-after-us-pact-93CH-5054382</guid>
-    <pubDate>Sat, 28 Nov 2026 19:40:21 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With &#x27;Do You Want to See My Homework?&#x27; and a CEO Promise</title>
-    <link>https://finance.yahoo.com/technology/articles/jensen-huang-won-over-wife-193443716.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/articles/jensen-huang-won-over-wife-193443716.html?.tsrc=rss</guid>
-    <pubDate>Sat, 28 Nov 2026 19:34:43 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Some engineers win hearts with flowers. One future tech billionaire led with his homework. Nvidia Corp. co-founder Jensen Huang once shared how he met his wife, Lori, at Oregon State University, and his opening line could only have come…</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Volkswagen stock fights $1.2B India tax demand, citing rival imports, Reuters reports</title>
-    <link>https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380</guid>
-    <pubDate>Sat, 28 Nov 2026 19:17:41 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>VOW3</category>
-  </item>
-  <item>
-    <title>Wheat Holding Higher on Friday</title>
-    <link>https://www.nasdaq.com/articles/wheat-holding-higher-friday</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/wheat-holding-higher-friday</guid>
-    <pubDate>Sat, 28 Nov 2026 19:11:44 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>The wheat complex is higher across three exchanges on Friday’s short session, though coming back from some early strength. The market will close at 12:05 pm CST. Chicago SRW futures are 2 to 4 cents higher so far on Friday. KC wheat…</description>
-    
-  </item>
-  <item>
-    <title>Latvia&#x27;s central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization</title>
-    <link>https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization</link>
-    <guid isPermaLink="false">https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization</guid>
-    <pubDate>Sat, 28 Nov 2026 19:06:11 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CoinDesk</source>
-    <description>Latvia&#x27;s FIU backed a 10% crypto tax declaration window even as it raised crypto firms&#x27; risk rating to medium-high.</description>
-    <category>BTC</category>
-  </item>
-  <item>
-    <title>Saab wins €450M radar order from Ukraine</title>
-    <link>https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376</guid>
-    <pubDate>Sat, 28 Nov 2026 18:52:50 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Winners and losers of Black Friday 2026</title>
-    <link>https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/</link>
-    <guid isPermaLink="false">https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/</guid>
-    <pubDate>Sat, 28 Nov 2026 18:26:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Retail Dive</source>
-    <description>It took some steep discounts and special doorbusters to get people through the door this year, but shoppers made purchases — and had fun.</description>
-    
-  </item>
-  <item>
-    <title>Indonesia weighs first subsidised fuel price hike in five years</title>
-    <link>https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371</guid>
-    <pubDate>Sat, 28 Nov 2026 18:19:32 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
     
   </item>
 </channel>
