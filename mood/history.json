@@ -768,10 +768,17 @@
   },
   {
    "date": "2026-11-29",
-   "value": 65,
+   "value": 67,
    "label": "Leaning optimistic",
-   "headlines": 32,
-   "avg7": 60.3,
+   "headlines": 52,
+   "avg7": 60.6
+  },
+  {
+   "date": "2026-11-30",
+   "value": 76,
+   "label": "Optimistic",
+   "headlines": 52,
+   "avg7": 62.4,
    "window": "in the last 12 hours"
   }
  ]
