@@ -6,34 +6,35 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 30.11.2026 06:37
+Generated: 30.11.2026 08:37
 39 of 80 news items unmatched this run
 
-- [Investing.com] European, Asian banks to boost spending on ’data repatriation’ to loosen dependence on US providers
-- [Investing.com] bioMérieux wins CE mark for new Aspergillus detection test
-- [Investing.com] Why is Busy Ming stock rallying today?
-- [Investing.com] Why is Kioxia stock surging today?
-- [Investing.com] Vår Energi starts Balder Phase VI output in North Sea
-- [Investing.com] Accelleron to buy DESMI for $545 mln to grow marine portfolio
-- [Investing.com] Valneva signs $53 mln U.S. defense contract for JE vaccine
-- [Investing.com] Ascentage Pharma shares jump 19% on AML trial milestone
-- [Investing.com] Taiwan stocks higher at close of trade; Taiwan Weighted up 4.13%
-- [Investing.com] UK MoD signs £500 mln Bridgepoint deal to scale defence firms - report
+- [Yahoo Finance] Asian markets extend gains as tech firms build on recovery
+- [Yahoo Finance] Should You Buy Anthropic Below Its IPO Price? Here’s What History Says.
+- [Investing.com] European shares extend rally to hit one-week highs ahead of key inflation data
+- [Investing.com] Jefferies upgrades L’Oreal to Buy, raises price target 44% on AI outlook
+- [Investing.com] Asian stocks rally as South Korea jumps 6%, China shares extend gains
+- [Investing.com] Vistry to raise £500 million in equity, warns of bigger 2026 loss
+- [CNBC] Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing
+- [Investing.com] ASTA Energy Solutions opens new plant in Bosnia and Herzegovina
+- [Investing.com] Why is Ascentage Pharma stock surging today?
+- [CNBC] Chinese banks to cut rate on interbank demand deposits: Reuters
+- [Investing.com] Standard Life targets up to 70% of surplus for shareholder returns from 2027
+- [Investing.com] Japan stocks higher at close of trade; Nikkei 225 up 2.32%
+- [Yahoo Finance] Constellation Is No Longer Just a Nuclear Stock. Here's Where It Gets Its Power From.
+- [CNBC] Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations
 - [Yahoo Finance] SLS Stock Tracks Best Month Since June After Leukemia Vaccine Win — Sellas CEO To Ring Nasdaq Bell Amid Buyout Buzz
 - [Yahoo Finance] Asian stocks caught between U.S. export controls and China localisation
-- [Yahoo Finance] Markets extend gains as technology firms build on recovery
 - [CoinDesk] Ripple's lending system wins enough votes to bring interest payments to XRP Ledger
-- [Yahoo Finance] Asian stocks extend rebound as AI recovery, Korean fund plans lift sentiment
 - [Nasdaq] Hogs Rallying on Short Friday Session
 - [Nasdaq] Cattle Printing Post-Thanksgiving Gains
-- [CNBC] Bank of Japan flags monthly core inflation could exceed 3% in 2027
 - [Nasdaq] Cotton Rallies on the Short Friday Session
-- [Yahoo Finance] India’s anti-AI hedge explained: these stocks will benefit from a slowing AI trade
 - [Nasdaq] Sugar Prices Settle Higher on Supply Conccerns and Brazilian Real Strength
 - [CNBC] Third tanker hits naval mine in Strait of Hormuz, IRGC claims
 - [Nasdaq] Corn Bulls Rally on the Post-Thanksgiving Session
 - [Nasdaq] Nat-Gas Prices Tumble on Warm US Weather Forecasts
 - [Nasdaq] Corn Bulls Stuffing the Bears on Post-Thanksgiving Session
+- [OilPrice.com] PetroChina Bets $6.3 Billion on Ethylene Despite Global Supply Glut
 - [Nasdaq] Cotton Rallying on Friday
 - [Nasdaq] Brazilian Real Strength Lifts Coffee Prices
 - [OilPrice.com] Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions
@@ -47,4 +48,3 @@ Generated: 30.11.2026 06:37
 - [MarketWatch] A stock-market bottom could be forming — but the Fed remains a wild card
 - [OilPrice.com] After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms
 - [CNBC] AI is tackling one of healthcare’s least glamorous problems: The staff rota
-- [CNBC] K-beauty’s global boom draws investors — but can the growth last?
