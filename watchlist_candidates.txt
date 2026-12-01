@@ -6,22 +6,29 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 01.12.2026 06:37
-32 of 80 news items unmatched this run
+Generated: 01.12.2026 08:37
+37 of 80 news items unmatched this run
 
-- [Investing.com] GN Store Nord launches DKK 1 bln share buyback program
-- [Investing.com] SocGen tightens data centre lending as AI boom shows cracks - report
-- [Investing.com] OpenAI struggles to close $20 bln round as investors fret over valuation - report
-- [Investing.com] Taiwan stocks higher at close of trade; Taiwan Weighted up 1.19%
+- [CNBC] Anthropic says cryptography standards are vulnerable, but it poses no immediate threat
+- [CNBC] South Korea exports more than double in November as chip shipments surge 265%
+- [Investing.com] Why is Pennon stock rallying today?
+- [Investing.com] Why is Greencore stock sliding today?
+- [Investing.com] Why is Paragon Banking stock rallying today?
+- [Investing.com] Why is On The Beach stock surging today?
+- [Investing.com] FTSE 100 today: Stocks rise as miners gain for third straight session
+- [Yahoo Finance] Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend.
+- [Investing.com] Factbox-Megaspeed’s $13 billion in AI computing deals: What internal records reveal
+- [Yahoo Finance] Chagee Holdings And 2 Cash Flow Stocks To Watch
+- [Investing.com] European shares kick off Dec at over one-week highs ahead of CPI
+- [Investing.com] JCDecaux launches €400 mln convertible bond offering due 2034
+- [Yahoo Finance] This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of the Year. Time To Buy?
+- [Yahoo Finance] NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’
+- [Yahoo Finance] Most Asian stocks rise as traders build on tech rebound
+- [Yahoo Finance] 3 Founder Led Stocks With Earnings Growth Over 26%
 - [CNBC] Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers
 - [CoinDesk] Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first
-- [Investing.com] UK’s Ajax armoured vehicle gets £2.2 bln budget boost
-- [Investing.com] OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports
 - [CNBC] Robots, chips, EVs: China’s Xpeng lays out its AI strategy
-- [Investing.com] China EV stocks: watch these picks in 2027
-- [Investing.com] NIO November deliveries fall 5.4% as ONVO and main brand weaken
 - [Nasdaq] Cotton Closes Monday with Gains
-- [Yahoo Finance] Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag
 - [Nasdaq] Sugar Prices Pressured by the Outlook for Higher Brazil Sugar Production
 - [Nasdaq] Soybeans Fades Lower on Monday, Despite Export Business
 - [Nasdaq] Corn Facing a Monday Correction
@@ -39,5 +46,3 @@ Generated: 01.12.2026 06:37
 - [CNBC] Jim Cramer says Anthropic's stock rebound 'changes everything' for the market
 - [MarketWatch] Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.
 - [CNBC] Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs
-- [CNBC] Black Friday sales point to a strong holiday season for our favorite retail stocks
-- [CNBC] The stock market has made a powerful bounce out of a correction. Chart analysts don’t trust it
