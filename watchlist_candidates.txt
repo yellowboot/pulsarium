@@ -6,17 +6,21 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 02.12.2026 06:37
-33 of 80 news items unmatched this run
+Generated: 02.12.2026 08:37
+34 of 80 news items unmatched this run
 
-- [Investing.com] Sunac China registers computing-power unit as developers eye AI infrastructure
+- [CNBC] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates
+- [Investing.com] Warren Buffett, investing titan who appealed to the masses, dies at 96
+- [Investing.com] Tributes pour in for Warren Buffett after legendary investor dies
+- [Investing.com] Analysis-Louis Vuitton’s incoming CEO faces a race to revive falling sales
+- [Investing.com] FTSE 100 today: Stocks edge up as miners extend run to fourth session
+- [CoinDesk] World’s second-largest Perp DEX opens registrations for its VAR token airdrop
+- [Investing.com] US LNG investor MidOcean spends almost $3 billion in Santos share buying
+- [Yahoo Finance] Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure
+- [Yahoo Finance] Zacks.com featured highlights include Stride, Teradata and StandardAero
+- [CoinDesk] Kalshi to stop taking sports bets from New Yorkers under 21
 - [Yahoo Finance] European AI stocks: Here are the 10 biggest winners since ChatGPT's launch
-- [Investing.com] Taiwan stocks lower at close of trade; Taiwan Weighted down 1.15%
-- [Investing.com] Why is NIO stock tumbling today?
-- [Investing.com] Why is Xiaomi stock sliding today?
-- [Investing.com] Aixtron SE to buy ALD firm ISAC Research, launches share buyback
 - [Nasdaq] Soybeans Get a Turnaround Tuesday Bounce, with Another Export Sale
-- [Yahoo Finance] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist
 - [Nasdaq] US Economic Strength and Higher T-Note Yields Boost the Dollar
 - [CoinDesk] Ripple and XRP Ledger validators pause lending launch after last-minute checks
 - [CNBC] Warren Buffett bet on Japan when few others would. It became a $20 billion triumph
@@ -32,7 +36,6 @@ Generated: 02.12.2026 06:37
 - [Nasdaq] Cherry Hill Mortgage Investment Corporation Announces Adjournment of Special Meeting
 - [Nasdaq] Blackbaud Announces Repurchase of 8 Million Shares Directly from Clearlake Capital at $51.77 per Share
 - [Nasdaq] Generation Income Properties, Inc. Receives Nasdaq Hearings Panel Exception Extension
-- [CNBC] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates
 - [CNBC] Warren Buffett, the billionaire sage of investing, dies at age 96
 - [MarketWatch] Corporate insiders are buying the dip again — and that’s a good sign for the stock market
 - [OilPrice.com] Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports
@@ -40,5 +43,3 @@ Generated: 02.12.2026 06:37
 - [CNBC] House passes BAAJA permitting bill sought by energy, tech sectors
 - [Mining.com] Cortizo to build $42 million aluminum plant in Georgia
 - [CNBC] Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains
-- [Mining.com] Cash crunch keeps Northern Graphite’s Quebec mine idle
-- [Mining.com] Energy Fuels reaches rare earth magnets milestone at White Mesa Mill in Utah

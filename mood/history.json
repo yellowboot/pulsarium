@@ -784,15 +784,15 @@
    "date": "2026-12-01",
    "value": 65,
    "label": "Leaning optimistic",
-   "headlines": 323,
+   "headlines": 324,
    "avg7": 62.1
   },
   {
    "date": "2026-12-02",
-   "value": 62,
-   "label": "Leaning optimistic",
-   "headlines": 142,
-   "avg7": 64.0,
+   "value": 54,
+   "label": "Neutral",
+   "headlines": 104,
+   "avg7": 62.9,
    "window": "in the last 12 hours"
   }
  ]
