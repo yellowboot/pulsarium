@@ -247,6 +247,11 @@ swap("body.embed .imm-exit, body.embed .tip { display: none !important; }",
 # own label, and in the X-Ray it sits in the neutral group, not at the black hole.
 swap("if (a.role === 'black_hole_risk' || (a.blackHolePull || 0) >= 52) return 2; // Right: SEC risk signals",
      "if (a.role === 'black_hole_risk' && (a.blackHolePull || 0) >= 40) return 2; // Right: strong SEC risk signals")
+# Black Hole Risks view: only strong risks sit at the event horizon; light flags move out to the secondary orbit
+# (she saw Mastercard next to the black hole and asked "реально мастеркард в риске?", 2026-12-02).
+swap("if (isPrimary) horizon.push(i);",
+     "if (isPrimary && (a.blackHolePull || 0) >= 40) horizon.push(i);")
+swap("sub: 'Other Watchlisted SEC Risk Categories'", "sub: 'Light Flags & Other SEC Risk Categories'")
 swap("a.role === 'black_hole_risk' ? `🕳️ ${a.riskType || 'Black Hole Risk'}`",
      "a.role === 'black_hole_risk' ? ((a.blackHolePull || 0) >= 40 ? `🕳️ ${a.riskType || 'Black Hole Risk'}` : `⚑ Light flag: ${a.riskType || 'SEC signal'}`)")
 swap("a.role === 'black_hole_risk' ? `🕳️ ${a.riskType || 'SEC Risk'}`",

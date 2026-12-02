@@ -1132,7 +1132,7 @@ function starWorld(time){
       const secOk = activeSecFilter === 'all' || String(a.s) === String(activeSecFilter);
       if (a.role === 'black_hole_risk' && secOk){
         const isPrimary = activeTab === 'all' || a.riskType === activeTab;
-        if (isPrimary) horizon.push(i);
+        if (isPrimary && (a.blackHolePull || 0) >= 40) horizon.push(i);
         else midRisk.push(i);
       } else {
         safeOuter.push(i);
@@ -2497,7 +2497,7 @@ const MODE_ZONE_DEFS = {
   ],
   risks: [
     {title: 'BLACK HOLE EVENT HORIZON · SEC RED FLAGS', sub: 'Closest = Strongest Distress, Cash Burn & Profit Divergence', col: 'var(--negative)', pos: [0, 48, 0]},
-    {title: 'SECONDARY RISK ORBIT', sub: 'Other Watchlisted SEC Risk Categories', col: 'var(--amber)', pos: [0, -32, 76]},
+    {title: 'SECONDARY RISK ORBIT', sub: 'Light Flags & Other SEC Risk Categories', col: 'var(--amber)', pos: [0, -32, 76]},
     {title: 'OUTER HALO', sub: 'No Risk Signals Flagged', col: 'var(--positive)', pos: [0, -98, 118]},
   ]
 };
