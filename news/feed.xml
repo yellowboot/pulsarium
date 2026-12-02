@@ -6,7 +6,421 @@
   <atom:link href="https://pulsarium.finance/news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Stock market headlines from public sources, tagged by ticker and sector.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 08:37:25 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 11:37:25 +0000</lastBuildDate>
+  <item>
+    <title>Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say</title>
+    <link>https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html</guid>
+    <pubDate>Wed, 02 Dec 2026 11:34:16 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to &quot;any customer it believed was diverting or would divert chips to China.&quot;</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.</title>
+    <link>https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories</guid>
+    <pubDate>Wed, 02 Dec 2026 11:31:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>Strategists at the British bank HSBC argued that valuations have hit 2022 lows while cloud revenues are set to soar.</description>
+    <category>HSBC</category>
+  </item>
+  <item>
+    <title>Kepler downgrades U.S. equities on tech uncertainty, upgrades Europe</title>
+    <link>https://finance.yahoo.com/markets/stocks/articles/kepler-downgrades-u-equities-tech-113022170.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/kepler-downgrades-u-equities-tech-113022170.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:30:22 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Investing.com -- Kepler Cheuvreux downgraded U.S. stocks to underweight from neutral, citing persistent uncertainty around the outlook for technology heavyweights, and upgraded European equities to overweight.</description>
+    
+  </item>
+  <item>
+    <title>Bitcoin Falls Below $60,000 as Robert Kiyosaki Revives 2008 Lehman Warning</title>
+    <link>https://beincrypto.com/bitcoin-below-60000-kiyosaki-lehman-warning/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://beincrypto.com/bitcoin-below-60000-kiyosaki-lehman-warning/?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:29:04 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Bitcoin slipped back below $60,000 as Robert Kiyosaki called a crash worse than 1929. Here is why he says now.</description>
+    <category>BTC</category>
+  </item>
+  <item>
+    <title>Microsoft executive delivers a $500 million warning</title>
+    <link>https://finance.yahoo.com/markets/stocks/articles/microsoft-executive-delivers-500-million-112655922.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/microsoft-executive-delivers-500-million-112655922.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:26:55 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The November service disruption is expected to reduce Microsoft 365 Commercial Cloud revenue growth by up to 2 percentage points.</description>
+    <category>MSFT</category>
+  </item>
+  <item>
+    <title>AMD makes a major move in its battle with Nvidia</title>
+    <link>https://finance.yahoo.com/technology/ai/articles/amd-makes-major-move-battle-112314459.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/amd-makes-major-move-battle-112314459.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:23:14 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The expanded collaboration includes rack-scale AI systems, next-generation servers and advanced storage capabilities.</description>
+    <category>NVDA</category><category>AMD</category>
+  </item>
+  <item>
+    <title>Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs</title>
+    <link>https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs</link>
+    <guid isPermaLink="false">https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs</guid>
+    <pubDate>Wed, 02 Dec 2026 11:22:38 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CoinDesk</source>
+    <description>Jeff Bezos touted Ergo’s speed on Amazon’s own chips as competition between open and closed AI models intensifies and frontier development consumes billions.</description>
+    <category>AMZN</category>
+  </item>
+  <item>
+    <title>Vestas shares jump 4% as BofA sees U.S. wind orders gathering pace</title>
+    <link>https://www.investing.com/news/stock-market-news/vestas-shares-jump-4-as-bofa-sees-us-wind-orders-gathering-pace-5061056</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/vestas-shares-jump-4-as-bofa-sees-us-wind-orders-gathering-pace-5061056</guid>
+    <pubDate>Wed, 02 Dec 2026 11:22:22 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96</title>
+    <link>https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:22:17 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.</description>
+    <category>NVDA</category><category>DJI</category><category>OKTA</category>
+  </item>
+  <item>
+    <title>Is Berkshire Hathaway Stock a Buy, Sell, or Hold After Rising 15% in 2026 While the Nasdaq Fell Into a Correction?</title>
+    <link>https://www.fool.com/investing/2026/12/02/is-berkshire-hathaway-stock-a-buy-sell-or-hold-after-rising-15-in-2026-while-the-nasdaq-fell-into-a-correction/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/02/is-berkshire-hathaway-stock-a-buy-sell-or-hold-after-rising-15-in-2026-while-the-nasdaq-fell-into-a-correction/?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:20:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>There’s a distinct inverse correlation at work here. Just don’t assume it’s going to remain at work indefinitely.</description>
+    <category>BRK.B</category>
+  </item>
+  <item>
+    <title>Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up</title>
+    <link>https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:19:37 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Wall Street futures pointed lower pre-bell Wednesday after Nvidia (NVDA) CEO Jensen Huang testified</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders</title>
+    <link>https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html</guid>
+    <pubDate>Wed, 02 Dec 2026 11:17:47 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.</description>
+    
+  </item>
+  <item>
+    <title>Commerzbank Says Treasuries Remain Under Pressure, US Equity Futures Lower as Oil Prices Continue Rising</title>
+    <link>https://finance.yahoo.com/economy/policy/articles/commerzbank-says-treasuries-remain-under-111542022.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/economy/policy/articles/commerzbank-says-treasuries-remain-under-111542022.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:15:42 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Treasuries continued to weaken early Wednesday, while US equity futures edged down and Brent crude a</description>
+    
+  </item>
+  <item>
+    <title>Sugar Prices Retreat as Production in India Increases</title>
+    <link>https://www.nasdaq.com/articles/sugar-prices-retreat-production-india-increases</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/sugar-prices-retreat-production-india-increases</guid>
+    <pubDate>Wed, 02 Dec 2026 11:15:25 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>March NY world sugar #11 (SBH27 ) is down -0.35 (-1.87%) today, and March London ICE white sugar #5 (SWH27 ) is down -7.60 (-1.45%). Sugar prices are falling today as India ramps up sugar production. India’s Sugar &amp; Bio-Energy…</description>
+    
+  </item>
+  <item>
+    <title>Nvidia seeks to reassure investors as lawmakers challenge Huang over alleged spy ties</title>
+    <link>https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377</guid>
+    <pubDate>Wed, 02 Dec 2026 11:13:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>VinFast posts record quarterly revenue as EV deliveries double</title>
+    <link>https://www.investing.com/news/stock-market-news/vinfast-posts-record-quarterly-revenue-as-ev-deliveries-double-5061025</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/vinfast-posts-record-quarterly-revenue-as-ev-deliveries-double-5061025</guid>
+    <pubDate>Wed, 02 Dec 2026 11:12:26 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Ludwig Enterprises, Inc. Appoints Mark White as Interim CEO on November 23, 2026</title>
+    <link>https://www.nasdaq.com/articles/ludwig-enterprises-inc-appoints-mark-white-interim-ceo-november-23-2026</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/ludwig-enterprises-inc-appoints-mark-white-interim-ceo-november-23-2026</guid>
+    <pubDate>Wed, 02 Dec 2026 11:10:29 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>On November 23, 2026, the Board of Directors of Ludwig Enterprises, Inc. appointed Mark White, age 66, as Interim Chief Executive Officer, effective immediately. Mr. White succeeds Jose Antonio Reyes, who will continue with the Company…</description>
+    
+  </item>
+  <item>
+    <title>ASP Isotopes Inc. Announces Postponement of 2026 Annual Meeting of Stockholders</title>
+    <link>https://www.nasdaq.com/articles/asp-isotopes-inc-announces-postponement-2026-annual-meeting-stockholders</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/asp-isotopes-inc-announces-postponement-2026-annual-meeting-stockholders</guid>
+    <pubDate>Wed, 02 Dec 2026 11:10:18 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>On November 30, 2026, the Board of Directors of ASP Isotopes Inc. approved the postponement of the Company’s 2026 Annual Meeting of Stockholders from Tuesday, December 15, 2026, at 10:00 a.m., Eastern time, to Monday, December 21, 2026,…</description>
+    
+  </item>
+  <item>
+    <title>Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027</title>
+    <link>https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories</guid>
+    <pubDate>Wed, 02 Dec 2026 11:05:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>One research firm says markets are complacent about the extent of monetary tightening, inflation and the potential for a growth shock in 2027.</description>
+    
+  </item>
+  <item>
+    <title>Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute</title>
+    <link>https://finance.yahoo.com/technology/articles/apple-wins-appeal-against-502-110336843.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/articles/apple-wins-appeal-against-502-110336843.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:03:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Apple (AAPL) won a unanimous UK Supreme Court appeal against a $502 million Optis patent award, with</description>
+    <category>AAPL</category>
+  </item>
+  <item>
+    <title>Why is Box stock surging today?</title>
+    <link>https://www.investing.com/news/stock-market-news/why-is-box-stock-surging-today-93CH-5060981</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/why-is-box-stock-surging-today-93CH-5060981</guid>
+    <pubDate>Wed, 02 Dec 2026 11:03:11 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Why is Novartis stock climbing today?</title>
+    <link>https://www.investing.com/news/stock-market-news/why-is-novartis-stock-climbing-today-93CH-5060960</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/why-is-novartis-stock-climbing-today-93CH-5060960</guid>
+    <pubDate>Wed, 02 Dec 2026 11:01:13 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>NVS</category>
+  </item>
+  <item>
+    <title>Wall Street just got a December start that&#x27;s 11 for 11: Chart of the Day</title>
+    <link>https://finance.yahoo.com/markets/article/wall-street-just-got-a-december-start-thats-11-for-11-chart-of-the-day-110000228.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/article/wall-street-just-got-a-december-start-thats-11-for-11-chart-of-the-day-110000228.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>After a losing November, a December that starts higher has finished higher every time since 1950.</description>
+    
+  </item>
+  <item>
+    <title>The Equinix CEO checks 282 data centers before checking her email</title>
+    <link>https://finance.yahoo.com/video/equinix-ceo-checks-282-data-110000304.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/video/equinix-ceo-checks-282-data-110000304.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Equinix CEO &amp; President Adaire Fox-Martin takes host Ryan Patel through a day in her life and opens up about being a first-time CEO, navigating the backlash over data center power and water use, the Dublin grant decision that shaped how…</description>
+    <category>EQIX</category>
+  </item>
+  <item>
+    <title>JPMorgan cuts MTU Aero Engines rating, shares fall</title>
+    <link>https://www.investing.com/news/stock-market-news/jpmorgan-cuts-mtu-aero-engines-rating-shares-fall-93CH-5060942</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/jpmorgan-cuts-mtu-aero-engines-rating-shares-fall-93CH-5060942</guid>
+    <pubDate>Wed, 02 Dec 2026 10:57:28 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>JPM</category>
+  </item>
+  <item>
+    <title>Why is Ooma stock surging today?</title>
+    <link>https://www.investing.com/news/stock-market-news/why-is-ooma-stock-surging-today-93CH-5060931</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/why-is-ooma-stock-surging-today-93CH-5060931</guid>
+    <pubDate>Wed, 02 Dec 2026 10:56:25 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Why is Credo Technology stock tumbling today?</title>
+    <link>https://www.investing.com/news/stock-market-news/why-is-credo-technology-stock-tumbling-today-93CH-5060928</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/why-is-credo-technology-stock-tumbling-today-93CH-5060928</guid>
+    <pubDate>Wed, 02 Dec 2026 10:50:52 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>CRDO</category>
+  </item>
+  <item>
+    <title>Why is Marathon Petroleum stock gaining today?</title>
+    <link>https://www.investing.com/news/stock-market-news/why-is-marathon-petroleum-stock-gaining-today-93CH-5060927</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/why-is-marathon-petroleum-stock-gaining-today-93CH-5060927</guid>
+    <pubDate>Wed, 02 Dec 2026 10:50:49 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>MPC</category>
+  </item>
+  <item>
+    <title>Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One.</title>
+    <link>https://www.fool.com/investing/2026/12/02/visa-has-had-5-declines-of-20-or-more-since-going-public-in-2008-it-set-a-new-high-after-each-one/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/02/visa-has-had-5-declines-of-20-or-more-since-going-public-in-2008-it-set-a-new-high-after-each-one/?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 10:50:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Visa stock has jumped some 46% since March.</description>
+    <category>V</category>
+  </item>
+  <item>
+    <title>L&amp;T Technology Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA</title>
+    <link>https://finance.yahoo.com/healthcare/articles/l-t-technology-services-unveils-104500044.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/healthcare/articles/l-t-technology-services-unveils-104500044.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 10:45:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>CHICAGO, December 02, 2026--L&amp;T Technology Services Limited today unveiled multi-organ, multimodal digital twin platform that builds on its NVIDIA-powered Lung Digital Twin.</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway</title>
+    <link>https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 10:41:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The stock falls sharply after the earnings report reveals a slowing pace of revenue growth.</description>
+    <category>MDB</category>
+  </item>
+  <item>
+    <title>Buffett’s death mourned by business world: ‘We lost a legend’: Live updates</title>
+    <link>https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html</guid>
+    <pubDate>Wed, 02 Dec 2026 10:38:22 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.</description>
+    <category>BRK.B</category>
+  </item>
+  <item>
+    <title>Tech Rebound, Higher Oil Bills Churn Asian Stock Markets</title>
+    <link>https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 10:38:07 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Asian stock markets churned Wednesday, as traders digested media reports on Nvidia (NVDA) CEO Jensen</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Should You Invest $10,000 in the Vanguard S&amp;P 500 ETF (VOO) in December?</title>
+    <link>https://www.fool.com/investing/2026/12/02/should-you-invest-10000-in-the-vanguard-sp-500-etf-voo-in-december/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/02/should-you-invest-10000-in-the-vanguard-sp-500-etf-voo-in-december/?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 10:35:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>A low-cost index fund remains one of the simplest ways to put money to work.</description>
+    <category>SPY</category>
+  </item>
+  <item>
+    <title>This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It&#x27;s Not Nvidia)</title>
+    <link>https://www.fool.com/investing/2026/12/02/this-artificial-intelligence-ai-stock-is-the-key-to-the-ai-trade-according-to-jim-cramer-hint-it-s-not-nvidia/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/02/this-artificial-intelligence-ai-stock-is-the-key-to-the-ai-trade-according-to-jim-cramer-hint-it-s-not-nvidia/?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 10:35:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Jim Cramer says Anthropic has overtaken Nvidia as the key to the AI trade, and he may be on to something.</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>S&amp;P 500 futures edge lower after stocks begin December on a positive note: Live updates</title>
+    <link>https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html</guid>
+    <pubDate>Wed, 02 Dec 2026 10:34:31 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>The three major averages rose in Tuesday&#x27;s trading as stocks linked to artificial intelligence climbed to start the new month.</description>
+    <category>SPY</category>
+  </item>
+  <item>
+    <title>From a Bootstrapped Startup to a Global Technology Leader: Karooooo Celebrates Five Years on Nasdaq</title>
+    <link>https://finance.yahoo.com/technology/articles/bootstrapped-startup-global-technology-leader-103300533.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/articles/bootstrapped-startup-global-technology-leader-103300533.html?.tsrc=rss</guid>
+    <pubDate>Wed, 02 Dec 2026 10:33:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>SINGAPORE, December 02, 2026--Karooooo Ltd. (Nasdaq: KARO) (&quot;Karooooo&quot; or the &quot;Company&quot;), a leading global provider of operational intelligence solutions and parent company of Cartrack, today announced that Founder and Chief Executive…</description>
+    
+  </item>
+  <item>
+    <title>The EU’s Russian LNG Import Bill Hits $11 Billion Ahead of Ban</title>
+    <link>https://oilprice.com/Latest-Energy-News/World-News/The-EUs-Russian-LNG-Import-Bill-Hits-11-Billion-Ahead-of-Ban.html</link>
+    <guid isPermaLink="false">https://oilprice.com/Latest-Energy-News/World-News/The-EUs-Russian-LNG-Import-Bill-Hits-11-Billion-Ahead-of-Ban.html</guid>
+    <pubDate>Wed, 02 Dec 2026 10:25:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
+    <description>The European Union has imported an estimated $11.2 billion (10.3 billion euros) worth of LNG from Russia’s Yamal export project so far this year, a month ahead of the full EU ban on imports of Russian LNG, preliminary analysis by…</description>
+    
+  </item>
+  <item>
+    <title>U.S. House Passes Landmark Energy Permitting Reform Bill</title>
+    <link>https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html</link>
+    <guid isPermaLink="false">https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html</guid>
+    <pubDate>Wed, 02 Dec 2026 10:20:17 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
+    <description>The U.S. House of Representatives passed the landmark energy permitting bill, which will now go to President Donald Trump to sign into law as one of the most sweeping energy infrastructure-enabling pieces of legislation in recent years.…</description>
+    
+  </item>
+  <item>
+    <title>US Economic Strength and Higher T-Note Yields Boost the Dollar</title>
+    <link>https://www.nasdaq.com/articles/us-economic-strength-and-higher-t-note-yields-boost-dollar</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/us-economic-strength-and-higher-t-note-yields-boost-dollar</guid>
+    <pubDate>Wed, 02 Dec 2026 10:13:14 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>The dollar index (DXY00 ) rallied to a 1.75-year high on Tuesday and finished up +0.31%. The dollar rose on Tuesday’s better-than-expected US economic news on Oct JOLTS job openings, Nov ISM manufacturing, and Oct construction spending.…</description>
+    
+  </item>
+  <item>
+    <title>Sugar Prices Fall as India Ramps Up Production</title>
+    <link>https://www.nasdaq.com/articles/sugar-prices-fall-india-ramps-production</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/sugar-prices-fall-india-ramps-production</guid>
+    <pubDate>Wed, 02 Dec 2026 10:13:14 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>March NY world sugar #11 (SBH27 ) closed down -0.38 (-2.03%) on Tuesday, and March London ICE white sugar #5 (SWH27 ) closed down -7.70 (-1.47%). Sugar prices fell sharply on Tuesday as India ramps up sugar production. India’s Sugar &amp;…</description>
+    
+  </item>
+  <item>
+    <title>Abundant Coffee Supplies Pressures Prices</title>
+    <link>https://www.nasdaq.com/articles/abundant-coffee-supplies-pressures-prices</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/abundant-coffee-supplies-pressures-prices</guid>
+    <pubDate>Wed, 02 Dec 2026 10:13:14 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>March arabica coffee (KCH26 ) closed down -4.75 (-1.77%) on Tuesday, and January ICE robusta coffee (RMF27 ) closed down -55 (-1.84%). Coffee prices retreated on Tuesday amid signs of abundant supplies. ICE arabica inventories rose to a…</description>
+    
+  </item>
+  <item>
+    <title>Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife</title>
+    <link>https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories</guid>
+    <pubDate>Wed, 02 Dec 2026 10:06:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>The investment world is remembering the late, great Warren Buffett.</description>
+    
+  </item>
+  <item>
+    <title>What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky</title>
+    <link>https://www.marketwatch.com/story/what-luxury-real-estate-buyers-want-most-according-to-the-agency-founder-mauricio-umansky-bfbc45cf?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/what-luxury-real-estate-buyers-want-most-according-to-the-agency-founder-mauricio-umansky-bfbc45cf?mod=mw_rss_topstories</guid>
+    <pubDate>Wed, 02 Dec 2026 09:58:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>Luxury real estate broker Mauricio Umansky has a read on what makes a multimillion-dollar home irresistible.</description>
+    
+  </item>
+  <item>
+    <title>North Korea vows to make China ties top foreign policy priority in historic meeting</title>
+    <link>https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:18:21 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.</description>
+    
+  </item>
+  <item>
+    <title>Stocks Finish Higher on Resurgence of the AI Trade</title>
+    <link>https://www.nasdaq.com/articles/stocks-finish-higher-resurgence-ai-trade</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/stocks-finish-higher-resurgence-ai-trade</guid>
+    <pubDate>Wed, 02 Dec 2026 09:17:16 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.81% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.69%. December E-mini S&amp;P futures (ESZ26 ) rose…</description>
+    <category>SPY</category><category>QQQ</category><category>DJI</category>
+  </item>
   <item>
     <title>Australia&#x27;s growth slows to more than 1-year low at 1.9% in third quarter, missing estimates</title>
     <link>https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html</link>
@@ -42,420 +456,6 @@
     <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
     <description></description>
     
-  </item>
-  <item>
-    <title>Analysis-Louis Vuitton’s incoming CEO faces a race to revive falling sales</title>
-    <link>https://www.investing.com/news/stock-market-news/analysislouis-vuittons-incoming-ceo-faces-a-race-to-revive-falling-sales-5060605</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/analysislouis-vuittons-incoming-ceo-faces-a-race-to-revive-falling-sales-5060605</guid>
-    <pubDate>Wed, 02 Dec 2026 08:24:42 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>S&amp;P 500 futures edge lower after stocks begin December on a positive note: Live updates</title>
-    <link>https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html</guid>
-    <pubDate>Wed, 02 Dec 2026 08:24:27 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>The three major averages rose in Tuesday&#x27;s trading as stocks linked to artificial intelligence climbed to start the new month.</description>
-    <category>SPY</category>
-  </item>
-  <item>
-    <title>Warren Buffett beat the US stock market for decades: Five things to remember</title>
-    <link>https://www.euronews.com/2026/12/02/warren-buffett-beat-the-us-stock-market-for-decades-5-things-to-remember?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.euronews.com/2026/12/02/warren-buffett-beat-the-us-stock-market-for-decades-5-things-to-remember?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 08:24:17 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Even as markets moved faster, Warren Buffett made patience both profitable and cool. The ‘Oracle of Omaha’, who died aged 96, drew crowds with his candour and offered advice that went well beyond investing.View on euronews</description>
-    <category>ORCL</category>
-  </item>
-  <item>
-    <title>FTSE 100 today: Stocks edge up as miners extend run to fourth session</title>
-    <link>https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-as-miners-extend-run-to-fourth-session-5060602</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-as-miners-extend-run-to-fourth-session-5060602</guid>
-    <pubDate>Wed, 02 Dec 2026 08:20:09 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>If I Could Tell Every Investor Preparing for Their First Recession 1 Thing, It&#x27;s This</title>
-    <link>https://www.fool.com/investing/2026/12/02/if-i-could-tell-every-investor-preparing-for-their-first-recession-1-thing-it-s-this/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/02/if-i-could-tell-every-investor-preparing-for-their-first-recession-1-thing-it-s-this/?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 08:20:01 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Based on the latest expert forecasts, a 2027 recession seems unlikely. But here’s how to get ready just in case.</description>
-    
-  </item>
-  <item>
-    <title>ExxonMobil plans 10% production jump in 2027, to highest in at least 50 years</title>
-    <link>https://www.investing.com/news/stock-market-news/exxonmobil-plans-10-production-jump-in-2027-to-highest-in-at-least-50-years-5060591</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/exxonmobil-plans-10-production-jump-in-2027-to-highest-in-at-least-50-years-5060591</guid>
-    <pubDate>Wed, 02 Dec 2026 08:14:45 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>XOM</category>
-  </item>
-  <item>
-    <title>World’s second-largest Perp DEX opens registrations for its VAR token airdrop</title>
-    <link>https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop</link>
-    <guid isPermaLink="false">https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop</guid>
-    <pubDate>Wed, 02 Dec 2026 08:14:35 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CoinDesk</source>
-    <description>Variational has opened registration for its upcoming VAR token airdrop amid growing interest in decentralized exchanges.</description>
-    
-  </item>
-  <item>
-    <title>Warren Buffett dies aged 96, leaving behind a towering legacy in global investing</title>
-    <link>https://www.proactiveinvestors.com/companies/news/1102801/warren-buffett-dies-aged-96-leaving-behind-a-towering-legacy-in-global-investing-1102801.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.proactiveinvestors.com/companies/news/1102801/warren-buffett-dies-aged-96-leaving-behind-a-towering-legacy-in-global-investing-1102801.html?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 08:13:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Warren Buffett, the billionaire investor who transformed Berkshire Hathaway into a $1 trillion business empire and became one of Wall Street&#x27;s most influential figures, has died aged 96. Berkshire Hathaway confirmed the death of its…</description>
-    <category>BRK.B</category>
-  </item>
-  <item>
-    <title>US LNG investor MidOcean spends almost $3 billion in Santos share buying</title>
-    <link>https://www.investing.com/news/stock-market-news/us-lng-investor-midocean-spends-almost-3-billion-in-santos-share-buying-5060590</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/us-lng-investor-midocean-spends-almost-3-billion-in-santos-share-buying-5060590</guid>
-    <pubDate>Wed, 02 Dec 2026 08:12:57 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Does AWS Award Wins Change The Bull Case For TD SYNNEX Stock (SNX)?</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/does-aws-award-wins-change-081017267.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/does-aws-award-wins-change-081017267.html?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 08:10:17 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>TD SYNNEX recently outlined its Destination AI for SMBs framework for Microsoft partners and received AWS Distributor of the Year awards for North and Latin America, underscoring its role in cloud and AI enablement across major…</description>
-    <category>SNX</category><category>MSFT</category><category>AMZN</category>
-  </item>
-  <item>
-    <title>European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper</title>
-    <link>https://www.investing.com/news/stock-market-news/european-shares-pause-near-2week-highs-as-nvidia-scrutiny-ecb-speeches-temper-5060460</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/european-shares-pause-near-2week-highs-as-nvidia-scrutiny-ecb-speeches-temper-5060460</guid>
-    <pubDate>Wed, 02 Dec 2026 08:05:32 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure</title>
-    <link>https://www.fool.com/investing/2026/12/02/billionaire-peter-thiel-recently-dumped-most-of-his-utility-stocks-and-loaded-35-of-his-fund-into-an-exchange-traded-fund-betting-big-on-artificial-intelligence-ai-infrastructure/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/02/billionaire-peter-thiel-recently-dumped-most-of-his-utility-stocks-and-loaded-35-of-his-fund-into-an-exchange-traded-fund-betting-big-on-artificial-intelligence-ai-infrastructure/?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 08:05:01 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Peter Thiel is one of the most prolific venture capitalists in Silicon Valley.</description>
-    
-  </item>
-  <item>
-    <title>Kenya Launches Oil Production After Nearly 15 Years of Waiting</title>
-    <link>https://oilprice.com/Latest-Energy-News/World-News/Kenya-Launches-Oil-Production-After-Nearly-15-Years-of-Waiting.html</link>
-    <guid isPermaLink="false">https://oilprice.com/Latest-Energy-News/World-News/Kenya-Launches-Oil-Production-After-Nearly-15-Years-of-Waiting.html</guid>
-    <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
-    <description>Kenya is entering a new era as a commercial oil producer, with production from the Lokichar Basin scheduled to begin today and expected to reach 20,000 barrels daily before gradually rising to 50,000 barrels daily, according to a…</description>
-    
-  </item>
-  <item>
-    <title>Investing legend and billionaire philanthropist Warren Buffett dies at age 96</title>
-    <link>https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 07:59:47 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Known as the &quot;Oracle of Omaha,&quot; Buffett spent more than six decades building Berkshire Hathaway into a sprawling conglomerate worth about $1 trillion. Forbes estimated his personal fortune at $157.5 billion as of Tuesday.</description>
-    <category>ORCL</category><category>BRK.B</category>
-  </item>
-  <item>
-    <title>NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes</title>
-    <link>https://stocktwits.com/news-articles/markets/equity/nvda-amd-mu-smci-retail-doj-subpoena-nvidia-china-chip-smuggling-probes/cN5T9y4R9Y6?.tsrc=rss</link>
-    <guid isPermaLink="false">https://stocktwits.com/news-articles/markets/equity/nvda-amd-mu-smci-retail-doj-subpoena-nvidia-china-chip-smuggling-probes/cN5T9y4R9Y6?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 07:54:11 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Rep.Gregory Meeks said Jensen Huang acknowledged under oath that some Nvidia chips had been diverted to China.</description>
-    <category>NVDA</category><category>AMD</category><category>SMCI</category>
-  </item>
-  <item>
-    <title>Nvidia to double Israeli workforce in run-up to 2030 ambition</title>
-    <link>http://www.intellinews.com/nvidia-to-double-israeli-workforce-in-run-up-to-2030-ambition-490200/?.tsrc=rss</link>
-    <guid isPermaLink="false">http://www.intellinews.com/nvidia-to-double-israeli-workforce-in-run-up-to-2030-ambition-490200/?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 07:51:27 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Nvidia plans to double its Israeli workforce alongside a $20bn push with neo-cloud partners to build domestic AI data centres through 2030, EMEA Vice President Paolo Guglielmini told Calcalist. This comes after the US tech giant…</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress?</title>
-    <link>https://www.fool.com/investing/2026/12/02/should-you-buy-nvidia-stock-as-ceo-jensen-huang-testifies-before-congress/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/02/should-you-buy-nvidia-stock-as-ceo-jensen-huang-testifies-before-congress/?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 07:50:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Nvidia could face serious problems if Huang is found to have compromised secrets.</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters</title>
-    <link>https://www.investing.com/news/stock-market-news/asian-stocks-lose-momentum-as-nvidia-scrutiny-revives-ai-trade-jitters-5060310</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/asian-stocks-lose-momentum-as-nvidia-scrutiny-revives-ai-trade-jitters-5060310</guid>
-    <pubDate>Wed, 02 Dec 2026 07:43:31 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Tech firms extend rally but AI trade jolted by remarks on Huang</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 07:27:33 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Firms tied to the artificial intelligence boom rose again Wednesday to build on a rally that started at the end of last week, though early gains were pared after US lawmakers hit out at Jensen Huang as they grilled the Nvidia boss.In…</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Zacks.com featured highlights include Stride, Teradata and StandardAero</title>
-    <link>https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-stride-072400039.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-stride-072400039.html?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 07:24:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>LRN, TDC and SARO offer potential resilience amid market volatility, supported by strong liquidity, expanding AI opportunities and rising aerospace maintenance demand.</description>
-    
-  </item>
-  <item>
-    <title>Kalshi to stop taking sports bets from New Yorkers under 21</title>
-    <link>https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21</link>
-    <guid isPermaLink="false">https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21</guid>
-    <pubDate>Wed, 02 Dec 2026 07:13:47 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CoinDesk</source>
-    <description>A New York judge approved the restriction, which Kalshi offered while fighting the state&#x27;s attempt to shut it down.</description>
-    
-  </item>
-  <item>
-    <title>Warren Buffett’s Berkshire Beat The S&amp;P 500 Over 6 Decades — After A 15-Year Lag, Big Deals Are Harder To Find, Analyst Says</title>
-    <link>https://stocktwits.com/news-articles/markets/equity/warren-buffett-berkshire-beat-sp500-6-decades-15-year-lag-big-deals-harder-analyst-says/cN5TBvUR9YM?.tsrc=rss</link>
-    <guid isPermaLink="false">https://stocktwits.com/news-articles/markets/equity/warren-buffett-berkshire-beat-sp500-6-decades-15-year-lag-big-deals-harder-analyst-says/cN5TBvUR9YM?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 07:13:03 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Morningstar says deals large enough to lift Berkshire’s returns are harder to find, which could lead CEO Greg Abel to return more cash to shareholders.</description>
-    <category>MORN</category><category>SPY</category>
-  </item>
-  <item>
-    <title>Tesla and SpaceX Are Reportedly in Merger Talks. Here&#x27;s Which Stock I&#x27;d Rather Own Ahead of a Deal.</title>
-    <link>https://www.fool.com/investing/2026/12/02/tesla-and-spacex-are-reportedly-in-merger-talks-here-s-which-stock-i-d-rather-own-ahead-of-a-deal/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/02/tesla-and-spacex-are-reportedly-in-merger-talks-here-s-which-stock-i-d-rather-own-ahead-of-a-deal/?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 07:07:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>A key sticking point in the negotiations could have significant implications for shareholders of both companies.</description>
-    <category>TSLA</category><category>SPCX</category>
-  </item>
-  <item>
-    <title>Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments</title>
-    <link>https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments</link>
-    <guid isPermaLink="false">https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments</guid>
-    <pubDate>Wed, 02 Dec 2026 07:03:17 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CoinDesk</source>
-    <description>CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.</description>
-    <category>BTC</category>
-  </item>
-  <item>
-    <title>LMT Stock In Focus: Lockheed Martin CEO Says US Defense Needs A Tech Makeover, And Nvidia Is Already In The Picture</title>
-    <link>https://stocktwits.com/news-articles/markets/equity/lmt-stock-lockheed-martin-ceo-us-defense-tech-makeover-nvidia-microsoft/cN5TJB7R9Yt?.tsrc=rss</link>
-    <guid isPermaLink="false">https://stocktwits.com/news-articles/markets/equity/lmt-stock-lockheed-martin-ceo-us-defense-tech-makeover-nvidia-microsoft/cN5TJB7R9Yt?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 06:51:22 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Jim Taiclet wants deeper tech partnerships to modernize defense, citing rising geopolitical risks.</description>
-    <category>NVDA</category><category>LMT</category>
-  </item>
-  <item>
-    <title>Zacks Investment Ideas feature highlights: Western Digital and Sandisk</title>
-    <link>https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800578.html?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 06:48:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>WDC and SNDK rebound as AI-driven memory demand strengthens, supply constraints persist and long-term data-center deals support growth prospects.</description>
-    <category>SNDK</category><category>WDC</category>
-  </item>
-  <item>
-    <title>Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade</title>
-    <link>https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:43:32 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.</description>
-    
-  </item>
-  <item>
-    <title>Zacks Investment Ideas feature highlights: Advanced Energy, Nvidia and Taiwan Semi</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-064200511.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-064200511.html?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 06:42:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>AEIS offers AI-driven growth, rising earnings estimates and roughly 70% upside potential as strong demand for semiconductor and data-center power systems fuels its expansion.</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports</title>
-    <link>https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html</link>
-    <guid isPermaLink="false">https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:30:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
-    <description>Crude oil prices extended a climb that began earlier this week as tankers keep hitting mines set in the Strait of Hormuz by Iran every day. Per the latest update from Tehran, three tankers struck mines on Tuesday. At the time of…</description>
-    
-  </item>
-  <item>
-    <title>Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales</title>
-    <link>https://stocktwits.com/news-articles/markets/equity/michael-burry-short-panw-today-waiting-better-entry-insiders-share-sales/cN5T7SnR9Yp?.tsrc=rss</link>
-    <guid isPermaLink="false">https://stocktwits.com/news-articles/markets/equity/michael-burry-short-panw-today-waiting-better-entry-insiders-share-sales/cN5T7SnR9Yp?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 06:22:33 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Even using Palo Alto’s own revenue projections, Burry estimated that investors could earn just 5.5% annually.</description>
-    <category>PANW</category>
-  </item>
-  <item>
-    <title>Coca-Cola Is the Third Best-Performing Dow Stock of 2026. Can It Keep the Streak Going in 2027?</title>
-    <link>https://www.fool.com/investing/2026/12/02/coca-cola-is-the-third-best-performing-dow-stock-of-2026-can-it-keep-the-streak-going-in-2027/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/02/coca-cola-is-the-third-best-performing-dow-stock-of-2026-can-it-keep-the-streak-going-in-2027/?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 06:20:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Shares of this iconic beverage name have been stellar performers this year. But there’s a “but.”</description>
-    <category>KO</category>
-  </item>
-  <item>
-    <title>Sunac China registers computing-power unit as developers eye AI infrastructure</title>
-    <link>https://www.investing.com/news/stock-market-news/sunac-china-registers-computing-power-unit-as-property-market-outlook-dims-5060412</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/sunac-china-registers-computing-power-unit-as-property-market-outlook-dims-5060412</guid>
-    <pubDate>Wed, 02 Dec 2026 06:17:22 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>European AI stocks: Here are the 10 biggest winners since ChatGPT&#x27;s launch</title>
-    <link>https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 06:12:54 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Europe&#x27;s stock market has trailed Wall Street since ChatGPT&#x27;s launch, but shares in the companies building the chips, power, cables and data centres behind AI have soared.View on euronews</description>
-    
-  </item>
-  <item>
-    <title>Stock Market: Will S&amp;P 500 Open Up or Down Today?</title>
-    <link>https://www.benzinga.com/markets/prediction-markets/26/12/63779227/stock-market-will-sp-500-open-up-or-down-today-86?utm_source=yahooFinance&amp;utm_campaign=partner_feed&amp;utm_medium=referral&amp;.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.benzinga.com/markets/prediction-markets/26/12/63779227/stock-market-will-sp-500-open-up-or-down-today-86?utm_source=yahooFinance&amp;utm_campaign=partner_feed&amp;utm_medium=referral&amp;.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 06:06:01 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>U.S. stock futures are trending lower early Wednesday, dragged down by a pre-market tech pullback, as Wall Street awaits November’s ADP private payrolls report and key cloud software earnings. Polymarket traders, a Polygon (CRYPTO: POL)…</description>
-    <category>SPY</category>
-  </item>
-  <item>
-    <title>SEW.AI and NVIDIA Enter into Strategic Partnership to Accelerate Vertical Agentic AI for Energy, Water, and Billions of People</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/sew-ai-nvidia-enter-strategic-060500692.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/sew-ai-nvidia-enter-strategic-060500692.html?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 06:05:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>LAS VEGAS, December 02, 2026--At the WE3 Global AI Summit 2026, SEW.AI, the global #1 Vertical AI platform for energy and water, announced a strategic partnership with NVIDIA, world&#x27;s leading technology company, to accelerate the…</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Taiwan stocks lower at close of trade; Taiwan Weighted down 1.15%</title>
-    <link>https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-115-5060388</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-115-5060388</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:04 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet</title>
-    <link>https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:01 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.</description>
-    <category>AMZN</category>
-  </item>
-  <item>
-    <title>Fast, Free Wi-Fi Powered by Amazon Leo Is Taking Off on Allegiant Flights Beginning in 2028</title>
-    <link>https://finance.yahoo.com/technology/articles/fast-free-wi-fi-powered-060000563.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/articles/fast-free-wi-fi-powered-060000563.html?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Allegiant Travel Company (NASDAQ: ALGT) today announced it will introduce Amazon Leo onboard aircraft, bringing fast, free Wi-Fi to Allegiant Allways Rewards® members beginning in early 2028. The new connectivity service is expected to…</description>
-    <category>AMZN</category>
-  </item>
-  <item>
-    <title>Lutnick agrees to testify before Senate testimony on Nvidia chip export controls</title>
-    <link>https://www.investing.com/news/stock-market-news/lutnick-refuses-senate-testimony-on-nvidia-chip-export-controls-senator-says-93CH-5060144</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/lutnick-refuses-senate-testimony-on-nvidia-chip-export-controls-senator-says-93CH-5060144</guid>
-    <pubDate>Wed, 02 Dec 2026 05:56:24 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Cathie Wood’s ARK Sells Tesla And Buys SpaceX — Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock</title>
-    <link>https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-sells-tesla-buys-spacex-influencer-merger-5-musk-bets-one-stock/cN5TIoYR9Yo?.tsrc=rss</link>
-    <guid isPermaLink="false">https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-sells-tesla-buys-spacex-influencer-merger-5-musk-bets-one-stock/cN5TIoYR9Yo?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 05:52:31 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Investor Alexandra Merz said Tesla’s rally may have pushed its weight in ARKW above 10%, prompting the fund to trim its largest holding.</description>
-    <category>TSLA</category><category>SPCX</category>
-  </item>
-  <item>
-    <title>Why is NIO stock tumbling today?</title>
-    <link>https://www.investing.com/news/stock-market-news/why-is-nio-stock-tumbling-today-93CH-5060387</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/why-is-nio-stock-tumbling-today-93CH-5060387</guid>
-    <pubDate>Wed, 02 Dec 2026 05:51:40 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Why is Xiaomi stock sliding today?</title>
-    <link>https://www.investing.com/news/stock-market-news/why-is-xiaomi-stock-sliding-today-93CH-5060386</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/why-is-xiaomi-stock-sliding-today-93CH-5060386</guid>
-    <pubDate>Wed, 02 Dec 2026 05:51:37 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Amazon&#x27;s Holiday Quarter Could Be Its Biggest Ever. Here&#x27;s Why I&#x27;d Buy the Stock Before 2027.</title>
-    <link>https://www.fool.com/investing/2026/12/02/amazon-s-holiday-quarter-could-be-its-biggest-ever-here-s-why-i-d-buy-the-stock-before-2027/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/02/amazon-s-holiday-quarter-could-be-its-biggest-ever-here-s-why-i-d-buy-the-stock-before-2027/?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 05:50:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Amazon is well positioned for fourth-quarter success in both e-commerce and AI.</description>
-    <category>AMZN</category>
-  </item>
-  <item>
-    <title>US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says</title>
-    <link>https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216</guid>
-    <pubDate>Wed, 02 Dec 2026 05:48:57 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Nvidia seeks to reassure investors as lawmakers challenge Huang over alleged spy ties</title>
-    <link>https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377</guid>
-    <pubDate>Wed, 02 Dec 2026 05:48:38 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>What Bezos Is Really Selling With Amazon&#x27;s AI Model That Trails a Chinese Rival</title>
-    <link>https://beincrypto.com/bezos-amazon-ai-model-chinese-rival/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://beincrypto.com/bezos-amazon-ai-model-chinese-rival/?.tsrc=rss</guid>
-    <pubDate>Wed, 02 Dec 2026 05:42:50 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Bezos used Amazon&#x27;s AI model, Ergo, to pitch Trainium chips, yet Amazon&#x27;s own data shows a Chinese rival ahead.</description>
-    <category>AMZN</category>
   </item>
 </channel>
 </rss>
