@@ -6,19 +6,23 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 03.12.2026 08:37
-25 of 80 news items unmatched this run
+Generated: 03.12.2026 11:37
+24 of 80 news items unmatched this run
 
-- [CNBC] Stock futures mixed after Dow extends gains for a seventh day: Live updates
-- [Investing.com] Deutsche Bank initiates Buy on Admiral, Hold on Sabre amid UK motor market outlook
-- [Yahoo Finance] LibertyStream Infrastructure Partners (TSXV:LIB) Stock Looks Overvalued On Book Value
+- [Investing.com] Quantum, security stocks rally as crypto shares sink on encryption warning
+- [Investing.com] J.P. Morgan cuts Schindler view as valuation prices in defensive growth
 - [Investing.com] European shares pause after five-day streak on tech fatigue
-- [Investing.com] Why is BSE stock rallying today?
-- [Investing.com] +80%, +55%: Earnings beats, upgrades keep these AI-picked mid-cap stocks climbing
-- [Yahoo Finance] Asian tech firms lead markets higher as traders brush off Wall St swoon
-- [Yahoo Finance] BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets
+- [Investing.com] NHTSA opens defect petition into more than 261,000 Jeep SUVs over electric brake booster failure
+- [Investing.com] Buffett Loved Simple Moats—This Classic Holding Is Up 223%
+- [Yahoo Finance] Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up
+- [Yahoo Finance] Skyworks Solutions CEO Sees $500 Million in Qorvo Savings, Targets Growth Beyond Smartphones
+- [Yahoo Finance] 2 Fintech Stocks to Buy After Falling More Than 20% Since the Stock Market Peaked in October
+- [Yahoo Finance] How Will Huang's Hearing Unfold?
+- [CNBC] Stock futures decline after Dow extends gains for a seventh day: Live updates
+- [Nasdaq] Bull of the Day: Unity Software (U)
+- [Nasdaq] Bear of the Day: Ethan Allen Interiors Inc. (ETD)
 - [CNBC] U.S. lawmakers set to vote on shutting Chinese automakers out of American market
-- [Yahoo Finance] DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist
+- [OilPrice.com] France to Announce Eight New Nuclear Reactors in Major Atomic Power Push
 - [Nasdaq] Hogs Fade Back Lower on Wednesday
 - [Nasdaq] Cattle Close with Feeders Down the Limit, Despite Beef Strength
 - [Nasdaq] Cotton Corrects Lower on Wednesday
@@ -28,9 +32,4 @@ Generated: 03.12.2026 08:37
 - [Nasdaq] Jefferies Upgrades Ironwood Pharmaceuticals to Buy from Hold
 - [Nasdaq] Smartkem, Inc. Merger Partner Ferrox Publishes Project Development Framework for the Tivani Critical Minerals Project
 - [Nasdaq] Foresight Autonomous Holdings Ltd. Reports Change of ADS to Ordinary Share Ratio
-- [Nasdaq] Molecular Partners AG Announces Management Board Changes and Workforce Reduction Update
-- [Nasdaq] FOXO Technologies Inc. Enters Into Exchange Agreement with Rennova
 - [OilPrice.com] Australia Greenlights Massive Coal Mine Extension Despite Climate Goals
-- [CNBC] Inside India newsletter: Why frontier AI won’t break India’s IT industry
-- [OilPrice.com] Oil Prices Edge Lower Despite Mounting Middle East Supply Risks
-- [CNBC] Anthropic gives the encryption industry a scare. What investors need to know
