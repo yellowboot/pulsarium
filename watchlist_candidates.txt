@@ -6,32 +6,35 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 04.12.2026 20:37
-26 of 80 news items unmatched this run
+Generated: 04.12.2026 21:37
+29 of 80 news items unmatched this run
 
-- [Investing.com] Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports
-- [Investing.com] DocuSign earnings analysis: questions answered and next catalysts
-- [Investing.com] ServiceTitan earnings analysis: questions answered and next catalysts
-- [Investing.com] Wealthfront earnings analysis: questions answered and next catalysts
-- [Investing.com] SK Hynix drops plans for $45 billion chip factory in New York
-- [Yahoo Finance] IREN Just Plunged 10% as OpenAI’s Revenue Report Hits AI Cloud Stocks. Here’s What It Means for a 66-Year-Old With $100,000 in IREN
-- [Yahoo Finance] Why are consoles, phones so expensive this holiday season?
-- [Nasdaq] Cotton Posting Midday Pressure
-- [Nasdaq] Hogs Rallying on Friday
-- [Nasdaq] Cattle Back to Weakness on Friday, as Cash Fades
+- [Yahoo Finance] Nyxoah Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency
+- [Yahoo Finance] PTC Therapeutics Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)
+- [Nasdaq] Sugar Prices Slip as Supply Concerns Ease
+- [Nasdaq] Cocoa Prices Climb on Ivory Coast Weather Woes
 - [Nasdaq] Wheat Fading Lower into Friday’s Close
-- [Nasdaq] Soybeans Falling into the Weekend
 - [Nasdaq] Corn Feeling Midday Pressure on Friday
-- [Nasdaq] Dollar Falls on Weak US Payroll Report
-- [Nasdaq] Corn Slipping Back to Start Friday
 - [Nasdaq] Sugar Prices Rebound as the Dollar Weakens
-- [Nasdaq] Ivory Coast Cocoa Crop Concerns Boost Cocoa Prices
-- [Nasdaq] Coffee Prices Slip on Brazilian Real Weakness and Ample Supplies
+- [Investing.com] Colombia stocks lower at close of trade; COLCAP down 0.20%
+- [Investing.com] Modexus shares surge on rumored $15b takeover by Samsung
+- [Yahoo Finance] Update: US Equity Indexes Drop as Mega-Cap Technology Slides Following OpenAI's Revenue Slowdown Speculation
+- [Nasdaq] Robust Supplies and Brazilian Real Weakness Push Coffee Prices Lower
+- [Investing.com] Russia stocks lower at close of trade; MOEX Russia Index down 1.58%
+- [Nasdaq] Innoviz Technologies Ltd. Announces Effectiveness of 1-for-20 Reverse Share Split
+- [Nasdaq] Noah Holdings Limited filed a monthly return with Hong Kong Exchanges and Clearing Limited
+- [Nasdaq] Tripadvisor, Inc. Filed an 8-K/A Disclosing Compensatory Arrangements for Interim Chief Financial Officer Kristen Dalton
+- [Yahoo Finance] How major US stock indexes fared Friday 12/4/2026
+- [CNBC] OpenAI tells employees it must ‘lean into the pressures’ of being public company
+- [Investing.com] S&P lowers Carter’s rating to ’BB’, cites demographic and competitive pressures
+- [Investing.com] January-effect small-cap tax-loss rebound candidates for 2027
+- [Investing.com] Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports
+- [Investing.com] Brazil stocks lower at close of trade; Bovespa down 0.08%
 - [MarketWatch] These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says
 - [CNBC] Carl Icahn's stock tumbles nearly 20% on report creditors seeking action
+- [Mining.com] Critical Metals completes pilot plant build at Tanbreez rare earth project in Greenland
 - [CNBC] Junk bond yields top 18% as CCC stress grows. What it means for fund investors
-- [MarketWatch] Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.
 - [CNBC] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed
 - [Mining.com] Kavango expands Zimbabwe gold portfolio with Nara deal
+- [OilPrice.com] Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds
 - [Mining.com] Namibia court clears hurdle to Elizabeth Bay mine restart
-- [Retail Dive] Ulta inks multiyear partnership with NFL
