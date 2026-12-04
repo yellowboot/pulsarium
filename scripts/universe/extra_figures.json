@@ -108,10 +108,10 @@
   "periodEnd": "2026-08-31"
  },
  "CRM": {
-  "revYoY": 10.8,
-  "opMarginDelta": -2.24,
-  "ttmRevB": 43.94,
-  "periodEnd": "2026-07-31"
+  "revYoY": 13.4,
+  "opMarginDelta": 1.52,
+  "ttmRevB": 45.31,
+  "periodEnd": "2026-10-31"
  },
  "LYB": {
   "revYoY": 10,
@@ -119,5 +119,5 @@
   "ttmRevB": 31.96,
   "periodEnd": "2026-09-30"
  },
- "_updated": "2026-12-03"
+ "_updated": "2026-12-04"
 }
