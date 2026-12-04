@@ -796,10 +796,17 @@
   },
   {
    "date": "2026-12-03",
-   "value": 54,
+   "value": 55,
    "label": "Neutral",
-   "headlines": 232,
-   "avg7": 62.3,
+   "headlines": 289,
+   "avg7": 62.4
+  },
+  {
+   "date": "2026-12-04",
+   "value": 52,
+   "label": "Neutral",
+   "headlines": 132,
+   "avg7": 60.4,
    "window": "in the last 12 hours"
   }
  ]
