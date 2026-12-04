@@ -6,23 +6,28 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 04.12.2026 06:37
-43 of 80 news items unmatched this run
+Generated: 04.12.2026 08:37
+40 of 80 news items unmatched this run
 
-- [Investing.com] Fear AI could break encryption sends investors chasing quantum-safe assets
 - [CNBC] Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates
-- [Investing.com] Citigroup sees further gains for European equities despite uncertain outlook
-- [Yahoo Finance] WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds
-- [Investing.com] Swiss Re sets $15 EPS target for 2027, launches $1 bln buyback
+- [Investing.com] Woolworths says 14 million Australian customers’ data exposed in cyber breach
+- [Investing.com] Crypto market value plunges below $2 trillion after big tech encryption warning
+- [Investing.com] European shares slip on tech weakness, but set for weekly gain
+- [Investing.com] Fear AI could break encryption sends investors chasing quantum-safe assets
+- [Investing.com] FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom
+- [Yahoo Finance] XRP Lending Was Days From Launch. What Happens to the Token Now?
+- [Yahoo Finance] The Pentagon Is Pouring Money Into Drones: Here’s Which Stock Wins the Defense Dollars.
+- [Yahoo Finance] Anthropic Just Got More Good News. Is the AI Stock a Buy?
+- [Investing.com] Kioxia files draft registration to list shares in US
+- [Yahoo Finance] Asian tech sinks as ChatGPT report sparks fresh AI panic
 - [Nasdaq] Hogs Rally on Thursday
 - [Nasdaq] Cattle Bounce Back on Thursday
-- [Nasdaq] Soybeans Fall as Meal Leads the Way
-- [Investing.com] Taiwan stocks lower at close of trade; Taiwan Weighted down 2.61%
-- [Investing.com] Citi Names Top Picks as European Utilities Enter a Year of Relative Winners
-- [CNBC] India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise
-- [Investing.com] Why is SK Hynix stock sliding today?
-- [Investing.com] Why is Samsung Electronics stock sliding today?
 - [CNBC] Indonesia discovers over $200 billion in rare earth reserves, Prabowo says
+- [Yahoo Finance] Nasdaq futures slide 2.6% on OpenAI funding questions; nonfarm payrolls awaited
+- [Yahoo Finance] Bytes Technology Group (LSE:BYIT) Stock Looks Discounted Despite Its 24% One Year Run
+- [Yahoo Finance] WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds
+- [Nasdaq] Soybeans Fall as Meal Leads the Way
+- [CNBC] India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise
 - [Nasdaq] Franklin Universal Trust Amends and Restates Agreement and Declaration of Trust and By-Laws
 - [Nasdaq] Templeton Emerging Markets Fund Announces Amendments to Agreement and Declaration of Trust and By-Laws
 - [Nasdaq] KULR Technology Group, Inc. Announces Court Date and Shareholder Procedures for Section 205 Action
@@ -31,24 +36,16 @@ Generated: 04.12.2026 06:37
 - [Nasdaq] Templeton Dragon Fund, Inc. Amends and Restates By-Laws
 - [Nasdaq] BlueFlare, Inc. Receives Nasdaq Staff Delisting Determination
 - [Nasdaq] Guardforce AI Co., Limited Signs Agreement to Subscribe for 60% Interest of Leyo and Completes Muyan AI Companion Robot Prototype
-- [Yahoo Finance] MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns
 - [Nasdaq] Franklin Limited Duration Income Trust Files Amendments to Articles of Incorporation or Bylaws
 - [Nasdaq] Ensysce Biosciences, Inc. Issued Letter to Stockholders Ahead of 2026 Annual Meeting
-- [Yahoo Finance] 01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades
 - [CNBC] Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says
-- [CoinDesk] Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning
-- [Yahoo Finance] Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason
-- [Yahoo Finance] Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears
-- [Yahoo Finance] With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling
 - [CNBC] U.S. lawmakers set to vote on shutting Chinese automakers out of American market
 - [MarketWatch] Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut
-- [CNBC] Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan
 - [CNBC] Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies
 - [CNBC] AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'
 - [OilPrice.com] Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure
 - [CNBC] Jensen Huang Testimony Analysis
 - [CNBC] Anthropic rises 8%, closing above $111.50 debut price
-- [MarketWatch] Anthropic shares reach a new high as cybersecurity fears spike
 - [CNBC] The big November jobs report will be released Friday. Here's what to expect
-- [CNBC] Trump signs permit reform law to speed energy projects, streamline environmental reviews
 - [Mining.com] Alaska judge upholds US Environmental Protection Agency’s Pebble mine veto
+- [Mining.com] Cleveland-Cliffs CEO hands reins to son
