@@ -805,8 +805,15 @@
    "date": "2026-12-04",
    "value": 41,
    "label": "Leaning cautious",
-   "headlines": 258,
-   "avg7": 58.9,
+   "headlines": 322,
+   "avg7": 58.9
+  },
+  {
+   "date": "2026-12-05",
+   "value": 37,
+   "label": "Leaning cautious",
+   "headlines": 190,
+   "avg7": 55.4,
    "window": "in the last 12 hours"
   }
  ]
