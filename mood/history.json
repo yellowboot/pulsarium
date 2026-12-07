@@ -817,10 +817,17 @@
   },
   {
    "date": "2026-12-06",
-   "value": 34,
+   "value": 36,
    "label": "Leaning cautious",
-   "headlines": 34,
-   "avg7": 50.7,
+   "headlines": 56,
+   "avg7": 51.0
+  },
+  {
+   "date": "2026-12-07",
+   "value": 26,
+   "label": "Cautious",
+   "headlines": 30,
+   "avg7": 45.4,
    "window": "in the last 12 hours"
   }
  ]
