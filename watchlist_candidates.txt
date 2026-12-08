@@ -6,29 +6,42 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 08.12.2026 16:17
-23 of 80 news items unmatched this run
+Generated: 08.12.2026 17:37
+36 of 80 news items unmatched this run
 
-- [Nasdaq] Soybeans Pushing Slide to Tuesday AM Trade
-- [Yahoo Finance] LeapXpert Brings AI Agents Into Client Conversations, Governed Like Employees
-- [Nasdaq] SUI Group Holdings Limited Announces Executive Transitions Effective November 30, 2026
-- [Nasdaq] Outdoor Holding Company Furnishes Investor Presentation Under Item 7.01
-- [Nasdaq] Silicom Highlights Immediate Availability of its Crypto-Agile Hardware Accelerator for Post-Quantum Migration
-- [Investing.com] Norway stocks lower at close of trade; Oslo OBX down 0.20%
-- [Investing.com] Israel stocks higher at close of trade; TA 35 up 0.88%
-- [Investing.com] Greece stocks lower at close of trade; Athens General Composite down 0.65%
-- [Nasdaq] Wheat Facing Tuesday Morning Weakness
-- [Nasdaq] Corn Showing Fractional Tuesday Losses
-- [Investing.com] J&J sees faster sales growth in 2029, near-term profit outlook falls short
-- [Yahoo Finance] The Stock Market's Feeble Rebound Is Already Fading
-- [Yahoo Finance] The NSA and OpenAI Just Validated IonQ’s Biggest Bet, So I’m Buying
-- [CNBC] Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall
+- [CNBC] Stocks rise as Dow tries to snap 3-day losing streak: Live updates
+- [Nasdaq] Cattle Look to Tuesday Trade
+- [Nasdaq] Stratum Holdings Corp. Regains Compliance with Nasdaq Stockholders’ Equity Rule
+- [Nasdaq] Holley Inc. Enters into Amendment No. 5 to Credit Agreement Increasing Revolver and Extending Maturity
+- [Nasdaq] Eightco Holdings (NASDAQ: ORBS) Announces Expanded Strategic Engagement with ARK Capital Investments
+- [Nasdaq] Dollar Pressured Ahead of the Tue/Wed FOMC Meeting
+- [Investing.com] AEVEX stock rises after winning $24.7M DHS Coast Guard contract
+- [Nasdaq] Dollar Boosted by Positive US Economic News
+- [Nasdaq] Hogs Look to Tuesday as the Cutout Firms
+- [Investing.com] U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 0.22%
+- [Nasdaq] Edible Garden Reports 51.0% Increase in Preliminary Unit Sales Results During Key 2026 Thanksgiving Period
+- [Nasdaq] Quantum Computing Inc. Announces Agreement to Support Critical U.S. Defense Technology Program
+- [Nasdaq] AIFU Inc. Announces Proposed Acquisition of Ginseng Assets to Accelerate Expansion in the Longevity and Wellness Sector
+- [Investing.com] Spain stocks lower at close of trade; IBEX 35 down 0.51%
+- [Investing.com] Portugal stocks lower at close of trade; PSI down 0.39%
+- [Investing.com] Netherlands stocks lower at close of trade; AEX down 0.05%
+- [Investing.com] Italy stocks lower at close of trade; Investing.com Italy 40 down 0.02%
+- [Investing.com] Germany stocks mixed at close of trade; DAX down 0.18%
+- [Investing.com] France stocks lower at close of trade; CAC 40 down 0.43%
+- [Investing.com] Belgium stocks higher at close of trade; BEL 20 up 0.17%
+- [Yahoo Finance] The $7,000 Investment Plan: 3 Stocks With Potential to Double by 2030
+- [Investing.com] Weatherford stock rises on deal to acquire Norway’s InflowControl
+- [Yahoo Finance] Got Children's Place gift cards? This is your last week to use them
+- [Nasdaq] Cotton Slipping Lower on Tuesday Morning.
+- [CNBC] Battered in the AI sell-off: The data center buildout is only half the story for this stock
+- [Yahoo Finance] LiteLLM Raises $24.7M Led by Kleiner Perkins to Become the Control Layer for Enterprise AI
+- [Yahoo Finance] Purpose Investments Inc. Announces 2026 Estimated Annual Income and Capital Gains Distributions for Purpose Mutual Fund Trusts
+- [Nasdaq] Moleculin Biotech, Inc. Announces Material Transfer Agreement with University of Pittsburgh and UPMC Hillman Cancer Center
+- [Nasdaq] FibroBiologics Announces Initial Safety Data from Phase 1/2 Clinical Trial of CYWC628 in Diabetic Foot Ulcers
+- [CNBC] ‘Apologize, apologize’ — a fiery Cramer on Jensen Huang’s misstep with senators
 - [CNBC] Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk
+- [CNBC] ‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike
+- [CNBC] Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall
 - [CNBC] Fed survey: After a December hike, inflation worries point to another one by spring
 - [CNBC] Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'
-- [Retail Dive] AI agents obscure advertisers’ view into customer journey data
-- [Mining.com] Albemarle pulls plug on Kemerton lithium refinery restart
-- [CNBC] LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran
-- [OilPrice.com] Papua LNG Signs Marubeni to 15-Year Supply Deal
-- [BioPharma Dive] An immune drugmaker starts up to take an ‘ambitious moonshot’
-- [OilPrice.com] Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz
+- [Retail Dive] DSW stumbles as consumers drag their feet
