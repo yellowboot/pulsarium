@@ -6,21 +6,28 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 08.12.2026 19:17
-22 of 80 news items unmatched this run
+Generated: 08.12.2026 20:37
+27 of 80 news items unmatched this run
 
+- [Investing.com] Brazil stocks lower at close of trade; Bovespa down 0.74%
 - [CNBC] Stocks rise as Dow tries to snap 3-day losing streak: Live updates
-- [Investing.com] Mizuho’s top large-cap software stock
-- [Investing.com] Wall Street rebounds as tech stocks gain, investors await pivotal Fed decision
-- [Nasdaq] Sugar Prices Retreat on Brazil Real Weakness and Increased Supplies
-- [Investing.com] FOMC decision, existing home sales, and oil inventories due Wednesday
-- [Nasdaq] Cocoa Prices Erase Early Gains on Dollar Strength
-- [Nasdaq] Crude Oil Prices Pressured by Dollar Strength and Risk-Off Sentiment
-- [Nasdaq] Cattle Look to Tuesday Trade
-- [Nasdaq] Corn Showing Fractional Tuesday Losses
+- [Yahoo Finance] 3 Dividend Stocks Behind the Drives, Storage Systems and Fiber Powering the AI Boom
+- [Yahoo Finance] Manhattan West Announces Investment in Blue Origin’s Landmark Series A
+- [Nasdaq] Cotton Fading Back on Tuesday
+- [Nasdaq] Corn Pushing Lower on Tuesday
 - [Nasdaq] Brazil Real Weakness and Ample Supplies Pressure Coffee Prices
-- [Yahoo Finance] Sector Update: Energy Stocks Rise Tuesday Afternoon
-- [Nasdaq] SCORPIO GOLD DRILLS 6.83 g/t GOLD OVER 13.26 METRES FROM 15.09 METRES, INCLUDING 98.21 g/t GOLD OVER 1.22 METRES AT THE ZANZIBAR TREND
+- [Nasdaq] Corn Showing Fractional Tuesday Losses
+- [Investing.com] Anthropic to stop users from developing new or improved code-breaking methods
+- [Yahoo Finance] Wall Street Highlights 3 Chip Stocks Despite AI Fears
+- [Nasdaq] Hogs Posting Midday Weakness on Tuesday
+- [Nasdaq] Cattle Falling Back on Tuesday
+- [Nasdaq] Wheat Posting Mixed Trade on Tuesday
+- [Nasdaq] Soybeans Posting Midday Gains on Tuesday
+- [Nasdaq] Hogs Look to Tuesday as the Cutout Firms
+- [Nasdaq] Cattle Look to Tuesday Trade
+- [Nasdaq] Wheat Facing Tuesday Morning Weakness
+- [Nasdaq] Soybeans Pushing Slide to Tuesday AM Trade
+- [Nasdaq] Sugar Prices Retreat on Brazil Real Weakness and Increased Supplies
 - [MarketWatch] Fed likely to forge ahead with rate hikes despite warnings from Wall Street
 - [MarketWatch] The right — and wrong — reasons to buy value stocks in 2027
 - [CNBC] Battered in the AI sell-off: The data center buildout is only half the story for this stock
@@ -29,5 +36,3 @@ Generated: 08.12.2026 19:17
 - [Mining.com] Chile tightens oversight of Anglo American’s Los Bronces mine
 - [CNBC] Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall
 - [CNBC] Fed survey: After a December hike, inflation worries point to another one by spring
-- [CNBC] Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'
-- [Retail Dive] DSW stumbles as consumers drag their feet
