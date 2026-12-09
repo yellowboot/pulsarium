@@ -833,8 +833,15 @@
    "date": "2026-12-08",
    "value": 49,
    "label": "Neutral",
-   "headlines": 241,
-   "avg7": 45.9,
+   "headlines": 300,
+   "avg7": 45.9
+  },
+  {
+   "date": "2026-12-09",
+   "value": 49,
+   "label": "Neutral",
+   "headlines": 133,
+   "avg7": 44.6,
    "window": "in the last 12 hours"
   }
  ]
