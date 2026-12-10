@@ -6,29 +6,33 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 10.12.2026 16:17
-23 of 80 news items unmatched this run
+Generated: 10.12.2026 17:37
+27 of 80 news items unmatched this run
 
-- [CNBC] The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt
-- [Nasdaq] Shore Bancshares, Inc. Announces Election of Kirk R. Malmberg as Director
-- [Nasdaq] Nexalin Technology, Inc. Amends Scope of Work with Curavit for Pivotal HALO™ Clarity Insomnia Trial, Revising Study Budget to $1.85 million
-- [Nasdaq] Lyell Immunopharma, Inc. Enters into a Loan and Security Agreement for Up to $175.0 Million
+- [Nasdaq] Cotton Showing Modest Thursday AM Gains
+- [Nasdaq] Corn Showing Steady Trade on Thursday Morning
+- [Yahoo Finance] US stocks tumble amid fears over AI overspending and higher interest rates
+- [Nasdaq] Sugar Prices Edge Higher on Modest Short Covering
+- [Nasdaq] Fortuna intersects 2.1 g/t gold over 29.1 meters in final results from Phase 1 drilling at Kabewest, Bambadji Project, Senegal
+- [Investing.com] Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street
+- [Investing.com] European shares extend fall as U.S. CPI fails to blunt hawkish Fed
+- [Investing.com] Barclays cuts KB Home rating, cites waning catalysts and margin risks
+- [Investing.com] Blue Owl drops sale of Stack’s Asia Pacific data centers, Bloomberg News reports
+- [Investing.com] U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 1.03%
+- [Investing.com] Spain stocks lower at close of trade; IBEX 35 down 1.15%
+- [Investing.com] Portugal stocks lower at close of trade; PSI down 0.68%
+- [Investing.com] Netherlands stocks lower at close of trade; AEX down 1.13%
+- [Investing.com] Italy stocks lower at close of trade; Investing.com Italy 40 down 1.32%
+- [Yahoo Finance] Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit
+- [Nasdaq] Commodity Index Rebalancing Supportive for Coffee Prices
+- [CNBC] Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’
+- [Nasdaq] Cocoa Prices Slip as ICE Inventories Surge
+- [CNBC] Dow drops 1,200 points as sell-off intensifies on AI buildout and interest rate worries: Live updates
+- [Nasdaq] Lee Enterprises Reports Fourth Quarter and Full Year FY26 Results
+- [Nasdaq] Elvictor Group, Inc. S-1 Registration Statement Declared Effective, Supporting Access to Up to $5 Million Equity Facility to Fund Athena Rollout
+- [CNBC] Here's the inflation breakdown for November 2026 — in one chart
+- [Mining.com] A closer look at Troilus and Hitachi’s C$455 million deal
 - [CNBC] Market volatility is surging, and rates are rising. This stock on Josh Brown's list benefits from both
-- [Yahoo Finance] Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward
-- [Yahoo Finance] Wistron Named Winner at Gartner Eye on Innovation Awards for Advanced Manufacturing - Americas
-- [Investing.com] Why is Kiniksa Pharmaceuticals stock sliding today?
-- [Nasdaq] MicroVision, Inc. Announces Record Shipments and Revenue
-- [Nasdaq] Rani Therapeutics Holdings, Inc. Enters Into License Agreement With Innovent
-- [Nasdaq] Quantum-Si Incorporated Announces Presentation at the A.G.P. Emerging Medical Technology Virtual Showcase
-- [Investing.com] Norway stocks lower at close of trade; Oslo OBX down 0.89%
-- [Investing.com] Israel stocks lower at close of trade; TA 35 down 0.13%
-- [Yahoo Finance] Data Lakehouse Market Analysis Report 2026-2036 | Benchmarks Leading Vendors by Platform Capabilities, AI Strategy, Governance, Openness and Market Position
-- [Investing.com] Why is Lionsgate Studios stock gaining today?
-- [Yahoo Finance] Harley-Davidson motorcycle spinoff files Chapter 11 bankruptcy
-- [Investing.com] Lionsgate shares jump 4% on Mediawan merger talks
-- [Investing.com] Greece stocks higher at close of trade; Athens General Composite up 1.17%
+- [CNBC] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows
 - [CNBC] Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy
 - [Mining.com] Solara scoops up US lithium assets on market recovery hopes
-- [Mining.com] AI start-up MINML raises $9 million to hunt for critical minerals
-- [OilPrice.com] Rystad Sees Global LNG Output Jumping 66 Million Tonnes in 2027
-- [OilPrice.com] Russia’s Baltic Crude Oil Exports Rise 7.3% as Refining Slumps
