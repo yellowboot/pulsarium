@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { appendFacts, companyHistory, filingUpdates, packHistory, parseReportIndex, unpackHistory, type HistoryStore, type HistoryDeps, type Report } from './history.ts'
+import { appendFacts, companyHistory, filingUpdates, packHistory, parseDailyReports, parseReportIndex, unpackHistory, type HistoryStore, type HistoryDeps, type Report } from './history.ts'
 
 class Store implements HistoryStore {
   states = new Map<string, any>()
@@ -24,6 +24,23 @@ function dependencies() {
 }
 const index = 'CIK|Company Name|Form Type|Date Filed|File Name\n1|Example|10-Q|2026-10-06|edgar/data/1/0000000001-26-000001.txt\n2|Plan|4|2026-10-06|edgar/data/2/0000000002-26-000001.txt\n1|Example|10-Q/A|2026-10-06|edgar/data/1/0000000001-26-000002.txt\n'
 
+function daily(url: string) {
+  const dateFiled = url.match(/\/index\.(\d{8})\.json$/)?.[1]
+  assert.ok(dateFiled, url)
+  return JSON.stringify(index.trim().split('\n').slice(1).map(line => {
+    const [cik, companyName, formType, , fileName] = line.split('|')
+    return { cik, companyName, formType, dateFiled, fileName }
+  }))
+}
+Deno.test('daily JSON matches quarterly reports and rejects gaps or unsafe paths', () => {
+  const text = daily('/index.20261006.json')
+  const rows = JSON.parse(text)
+  const mixed = JSON.stringify([...rows, { ...rows[0], dateFiled: '20260901' }])
+  assert.deepEqual(parseDailyReports(mixed, report.filed), parseReportIndex(index))
+  assert.throws(() => parseDailyReports(text, '2026-10-07'))
+  assert.throws(() => parseDailyReports('[]', report.filed))
+  assert.throws(() => parseDailyReports(text.replace('edgar/data/', '../'), report.filed))
+})
 Deno.test('financial filing index retains amendments and excludes unrelated forms', () => {
   const rows = parseReportIndex(index)
   assert.equal(rows.length, 2)
@@ -64,14 +81,14 @@ Deno.test('v1 empty indices are reparsed instead of retained forever', async () 
   const store = new Store()
   store.states.set('fundamentals:index-cursor', { through: '2026-10-06' })
   store.states.set('filing-index:2026-10-06', { complete: true, reports: [] })
-  const updates = await filingUpdates(store, new Date('2026-10-07T12:00:00Z'), async () => index.replaceAll('2026-10-06', '20261006'))
+  const updates = await filingUpdates(store, new Date('2026-10-07T12:00:00Z'), async url => daily(url))
   assert.equal(updates.through, '2026-10-06')
   assert.equal(store.states.get('filing-index:2026-10-06').reports.length, 2)
   assert.equal(store.states.get('fundamentals:index-cursor').version, 2)
 })
 Deno.test('completed daily indices are shared and never fetched again', async () => {
   const store = new Store(); let requests = 0
-  const read = async () => { requests++; return index }
+  const read = async (url: string) => { requests++; return daily(url) }
   const now = new Date('2026-10-07T12:00:00Z')
   const first = await filingUpdates(store, now, read)
   assert.equal(first.through, '2026-10-06')
@@ -82,19 +99,19 @@ Deno.test('completed daily indices are shared and never fetched again', async ()
 Deno.test('UTC midnight cannot freeze the SEC trading day still in progress', async () => {
   const updates = await filingUpdates(new Store(), new Date('2026-10-07T00:05:00Z'), async url => {
     assert(!url.includes('20261006'))
-    return index
+    return daily(url)
   })
   assert.equal(updates.through, '2026-10-05')
 })
 Deno.test('failed index keeps checkpoint before the gap for the next run', async () => {
   const store = new Store()
   const updates = await filingUpdates(store, new Date('2026-10-07T12:00:00Z'), async url => {
-    if (url.includes('20261001')) throw new Error('SEC 503')
-    return index
+    if (url.includes('20261001') || url.includes('full-index')) throw new Error('SEC 503')
+    return daily(url)
   })
   assert.equal(updates.through, '2026-09-30')
   assert.equal(store.states.get('fundamentals:index-cursor').through, '2026-09-30')
-  const retry = await filingUpdates(store, new Date('2026-10-07T12:00:00Z'), async () => index)
+  const retry = await filingUpdates(store, new Date('2026-10-07T12:00:00Z'), async url => daily(url))
   assert.equal(retry.through, '2026-10-06')
 })
 Deno.test('one baseline, then only unseen filings; repeat callers use permanent history', async () => {

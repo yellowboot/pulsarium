@@ -45,7 +45,10 @@ const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEnco
 const codeVersion = [...digest.slice(0, 8)].map((b) => b.toString(16).padStart(2, '0')).join('')
 type IndexEntry = { checked_at: string; latest_filed: string; full_at: string }
 const savedIndex = await history.state(INDEX_ID)
-const index: Record<string, IndexEntry> = savedIndex?.version === codeVersion ? savedIndex.companies ?? {} : {}
+// The daily JSON switch changes the source digest but not the company facts or
+// their freshness rules. Migrate the immediately preceding cache without a full read.
+const compatibleIndex = savedIndex?.version === codeVersion || savedIndex?.version === '270dbd3d2fdd16a5'
+const index: Record<string, IndexEntry> = compatibleIndex ? savedIndex.companies ?? {} : {}
 const reported = new Set(updates.reports.map((report) => String(Number(report.cik))))
 const newestSeen = new Map<string, string>()
 const loaded = new Map<string, FactsDoc>()   // histories read this run, reused by the catalog loop

@@ -54,17 +54,42 @@ def flag(value):
     return str(value).strip().lower() in ("1", "true", "yes")
 
 
+FILING_PATH = re.compile(r"edgar/data/\d+/(\d{10}-\d{2}-\d{6})\.txt")
+
+
 def index_filings(text, listed_ciks, dates=None):
+    entries = (line.split("|") for line in text.splitlines())
+    return listed_filings((parts for parts in entries if len(parts) == 5), listed_ciks, dates)
+
+
+def daily_filings(text, key, listed_ciks):
+    rows = json.loads(text)
+    if not isinstance(rows, list) or not rows:
+        raise ValueError("Empty or invalid SEC daily JSON")
+    entries = []
+    compact = key.replace("-", "")
+    for row in rows:
+        if not isinstance(row, dict) or not isinstance(row.get("formType"), str):
+            raise ValueError(f"Unexpected SEC daily index entry for {key}")
+        if row["formType"] in ("4", "4/A"):
+            cik, path = str(row.get("cik")), row.get("fileName")
+            date = str(row.get("dateFiled")).replace("-", "")
+            if not re.fullmatch(r"\d{8}", date) or not cik.isdigit() or not isinstance(path, str) or not FILING_PATH.fullmatch(path):
+                raise ValueError(f"Invalid SEC Form 4 entry for {key}")
+            if date == compact:
+                entries.append((cik, None, row["formType"], key, path))
+    return listed_filings(entries, listed_ciks)
+
+
+def listed_filings(entries, listed_ciks, dates=None):
     """The index repeats joint issuer/owner entries; accession is the key."""
     found = {}
-    for line in text.splitlines():
-        parts = line.split("|")
-        if len(parts) != 5 or parts[2] not in ("4", "4/A"):
+    for cik, _, form, date, path in entries:
+        if form not in ("4", "4/A"):
             continue
-        cik, _, form, date, path = parts
         if dates is not None and date.replace("-", "") not in dates:
             continue
-        match = re.fullmatch(r"edgar/data/\d+/(\d{10}-\d{2}-\d{6})\.txt", path)
+        match = FILING_PATH.fullmatch(path)
         if not match or not cik.isdigit() or int(cik) not in listed_ciks:
             continue
         try:
@@ -111,12 +136,9 @@ def discover_indexes(sec, store, state, listed, end):
         fallback = None
         for i, key in enumerate(days):
             if fallback is None:
-                url = SEC_ROOT + f"edgar/daily-index/{quarter}/master.{key.replace('-', '')}.idx"
+                url = SEC_ROOT + f"edgar/daily-index/{quarter}/index.{key.replace('-', '')}.json"
                 try:
-                    text = sec.get(url)
-                    if not INDEX_HEADER.search(text):
-                        raise ValueError("Unexpected SEC daily index format")
-                    rows = index_filings(text, listed, {key.replace("-", "")})
+                    rows = daily_filings(sec.get(url), key, listed)
                     if not rows:
                         raise ValueError("No listed Form 4 filings in daily index")
                 except (OSError, http.client.IncompleteRead, ValueError) as error:

@@ -474,7 +474,7 @@ function dividendFacts(source: Record<string, Concept>, items: Fact[]) {
   }
   // the rate also stands for the quarter that ends each longer period (Booking files no 3-month values after Q1)
   if (checked && rate) out = out.flatMap((i) => {
-    const quarters = Math.max(1, Math.round(days(i) / 91.3))
+    const quarters = Math.max(1, Math.round((days(i) ?? 0) / 91.3))
     const scaled = { ...i, val: i.val * quarters }
     return quarters < 2 ? [scaled] : [scaled, { ...i, start: addDays(i.end, -91) }]
   })

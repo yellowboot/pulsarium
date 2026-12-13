@@ -75,7 +75,7 @@ class IndexRecoveryTests(unittest.TestCase):
     def read(self, url):
         if url.endswith('company_tickers.json'):
             return json.dumps({'0': {'cik_str': 123}, '1': {'cik_str': 456}})
-        if url.endswith('master.20261005.idx'):
+        if url.endswith('index.20261005.json'):
             raise HTTPError(url, 403, 'AccessDenied', {}, None)
         if url.endswith('full-index/2026/QTR4/master.gz'):
             return self.archive
@@ -92,6 +92,28 @@ class IndexRecoveryTests(unittest.TestCase):
         self.assertEqual(self.sec.get.call_count, 5)
         radar.run(self.sec, self.store, 5000, self.today)
         self.assertEqual(self.sec.get.call_count, 6)
+
+    def test_daily_json_matches_quarterly_filings_and_deduplicates_owners(self):
+        source = 'edgar/data/123/0000000123-26-000002.txt'
+        row = dict(cik='123', dateFiled='20261005', formType='4/A', fileName=source)
+        daily = json.dumps([row, dict(row, cik='456'), dict(row, formType='10-Q'),
+                            dict(row, dateFiled='20261002', fileName=source.replace('000002.txt','000001.txt'))])
+        with patch.object(radar, 'stamp', return_value='fixed'):
+            self.assertEqual(radar.daily_filings(daily, '2026-10-05', {123, 456}),
+                             radar.index_filings('123|Sample|4/A|2026-10-05|' + source, {123, 456}))
+
+    def test_invalid_daily_json_uses_quarterly_instead_of_caching_an_empty_day(self):
+        for bad in ['<html>', '[]', '{}', '[{"dateFiled":"20261004","formType":"4"}]',
+                    '[{"dateFiled":"20261005","formType":"4","cik":"123","fileName":"../bad"}]']:
+            with self.subTest(bad=bad):
+                sec = Mock()
+                sec.get.side_effect = [bad, self.archive]
+                state = dict(history_from='2026-10-05', indexes=[])
+                radar.discover_indexes(sec, self.store, state, {123}, dt.date(2026, 10, 5))
+                self.assertEqual(sec.get.call_count, 2)
+                self.assertTrue(sec.get.call_args_list[0].args[0].endswith('/index.20261005.json'))
+                self.assertTrue(sec.get.call_args_list[1].args[0].endswith('/master.gz'))
+                self.assertEqual(len(self.store.records()), 1)
 
     def test_unverified_quarter_never_marks_dates_or_publishes(self):
         for archive in (self.archive.replace('October 7', 'October 6'),
@@ -338,9 +360,9 @@ class RadarTests(unittest.TestCase):
                 self.calls.append(url)
                 if url.endswith('company_tickers.json'):
                     return json.dumps({'0': {'cik_str': 123}})
-                if url.endswith('master.20261006.idx'):
-                    return 'CIK|Company Name|Form Type|Date Filed|File Name\n' \
-                        '123|Sample|4|20261006|edgar/data/123/0000000123-26-000002.txt'
+                if url.endswith('index.20261006.json'):
+                    return json.dumps([dict(cik='123', formType='4', dateFiled='20261006',
+                        fileName='edgar/data/123/0000000123-26-000002.txt')])
                 if url.endswith('0000000123-26-000002.txt'):
                     return gzip.decompress(base64.b64decode(sale_record()['payload']['ownership_xml_gzip'])).decode()
                 raise AssertionError('Unexpected download: ' + url)
@@ -360,7 +382,8 @@ class RadarTests(unittest.TestCase):
             self.assertEqual(store.records()[0], legacy)
             self.assertEqual(store.records()[1]['attempts'], 1)
             self.assertEqual(sum(u.endswith('.txt') for u in sec.calls), 1)
-            self.assertEqual(sum(u.endswith('.idx') for u in sec.calls), 1)
+            self.assertEqual(sum('/daily-index/' in u for u in sec.calls), 1)
+            self.assertFalse(any('/full-index/' in u for u in sec.calls))
             store.db.close()
 
 

@@ -58,6 +58,26 @@ export function parseReportIndex(text: string): Report[] {
   return reports
 }
 
+export function parseDailyReports(text: string, date: string): Report[] {
+  const entries = JSON.parse(text)
+  if (!Array.isArray(entries) || !entries.length) throw new Error('Empty SEC daily index')
+  const reports: Report[] = []
+  let coversDate = false
+  for (const entry of entries) {
+    if (typeof entry?.formType !== 'string' || typeof entry.dateFiled !== 'string') throw new Error('Invalid SEC daily index')
+    const filed = entry.dateFiled.replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3')
+    // EDGAR also includes notices filed on earlier dates.
+    if (filed !== date) continue
+    coversDate = true
+    if (!REPORTS.has(entry.formType)) continue
+    const accession = String(entry.fileName).match(/^edgar\/data\/\d+\/(\d{10}-\d{2}-\d{6})\.txt$/)?.[1]
+    if (!accession || !/^\d+$/.test(entry.cik)) throw new Error('Malformed SEC financial report')
+    reports.push({ cik: normalizeCik(entry.cik), accession, filed, form: entry.formType })
+  }
+  if (!coversDate) throw new Error(`SEC daily index does not cover ${date}`)
+  return reports
+}
+
 /** Only completed SEC days are cached. A failed or late index never advances
  * the checkpoint; a small overlap also protects delayed GitHub runs. */
 export async function filingUpdates(store: HistoryStore, now = new Date(), read = secFetch): Promise<Updates> {
@@ -79,8 +99,8 @@ export async function filingUpdates(store: HistoryStore, now = new Date(), read 
     if (!cached?.complete || cached.version !== INDEX_VERSION) {
       try {
         const quarter = Math.ceil(Number(date.slice(5, 7)) / 3)
-        const text = await read(`https://www.sec.gov/Archives/edgar/daily-index/${date.slice(0, 4)}/QTR${quarter}/master.${date.replaceAll('-', '')}.idx`)
-        cached = { reports: parseReportIndex(text), complete: true, version: INDEX_VERSION }
+        const text = await read(`https://www.sec.gov/Archives/edgar/daily-index/${date.slice(0, 4)}/QTR${quarter}/index.${date.replaceAll('-', '')}.json`)
+        cached = { reports: parseDailyReports(text, date), complete: true, version: INDEX_VERSION }
         await store.saveState(`filing-index:${date}`, cached)
       } catch (error) {
         // Holiday daily URLs can return 403 rather than 404. Confirm the
