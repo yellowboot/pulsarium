@@ -6,7 +6,8 @@ import importlib.util
 import json
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
+from urllib.error import HTTPError
 from pathlib import Path
 
 spec = importlib.util.spec_from_file_location('radar', Path(__file__).with_name('sec-insider-radar.py'))
@@ -51,6 +52,77 @@ def sale_record(owner='456', accession='0000000123-26-000001', after=5000):
     row['payload'] = radar.parse_filing(raw, accession, row['filed_date'], row['source_path'])
     row['payload']['owners'][0]['cik'] = owner
     return row
+
+
+class IndexRecoveryTests(unittest.TestCase):
+    header = 'CIK|Company Name|Form Type|Date Filed|Filename\n'
+    archive = ('Last Data Received: October 7, 2026\n' + header +
+               '123|Old|4|2026-10-02|edgar/data/123/0000000123-26-000001.txt\n'
+               '123|Sample|4|2026-10-05|edgar/data/123/0000000123-26-000002.txt\n'
+               '456|Owner|4|2026-10-05|edgar/data/456/0000000123-26-000002.txt\n'
+               '123|Sample|4|2026-10-07|edgar/data/123/0000000123-26-000003.txt\n')
+
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.store = radar.LocalStore(Path(directory.name) / 'history.sqlite')
+        self.addCleanup(self.store.db.close)
+        self.store.save_state(dict(history_from='2026-10-05', indexes=[], through=None))
+        self.sec = Mock()
+        self.sec.get.side_effect = self.read
+        self.today = dt.date(2026, 10, 8)
+
+    def read(self, url):
+        if url.endswith('company_tickers.json'):
+            return json.dumps({'0': {'cik_str': 123}, '1': {'cik_str': 456}})
+        if url.endswith('master.20261005.idx'):
+            raise HTTPError(url, 403, 'AccessDenied', {}, None)
+        if url.endswith('full-index/2026/QTR4/master.gz'):
+            return self.archive
+        if url.endswith('.txt'):
+            return XML
+        raise AssertionError('Unexpected URL: ' + url)
+
+    def test_denied_daily_index_recovers_once_per_quarter_and_keeps_confirmed_holiday(self):
+        result = radar.run(self.sec, self.store, 5000, self.today)
+        self.assertEqual(self.store.state()['indexes'], ['2026-10-05', '2026-10-06', '2026-10-07'])
+        self.assertEqual(result['through'], '2026-10-07')
+        self.assertEqual(result['coverage'], dict(complete=True, processed=2, discovered=2))
+        self.assertEqual(result['large'][0]['amount'], 400000)
+        self.assertEqual(self.sec.get.call_count, 5)
+        radar.run(self.sec, self.store, 5000, self.today)
+        self.assertEqual(self.sec.get.call_count, 6)
+
+    def test_unverified_quarter_never_marks_dates_or_publishes(self):
+        for archive in (self.archive.replace('October 7', 'October 6'),
+                        self.archive.split('123|Old')[0], 'Access denied'):
+            with self.subTest(archive=archive), patch.object(self.store, 'publish') as publish:
+                self.archive = archive
+                with self.assertRaises((ValueError, RuntimeError)):
+                    radar.run(self.sec, self.store, 5000, self.today)
+                publish.assert_not_called()
+                self.assertEqual(self.store.state()['indexes'], [])
+                self.assertIsNone(self.store.state()['through'])
+
+    def test_empty_week_is_not_complete_and_cannot_replace_public_snapshot(self):
+        state = dict(history_from='2026-10-05', sales_history_from='2026-10-05',
+                     indexes=['2026-10-05','2026-10-06','2026-10-07'], through='2026-10-07')
+        self.store.save_state(state)
+        result = radar.snapshot([], state, self.today)
+        self.assertFalse(result['coverage']['complete'])
+        self.assertFalse(result['sales']['coverage']['complete'])
+        with patch.object(self.store, 'publish') as publish, self.assertRaises(RuntimeError):
+            radar.run(self.sec, self.store, 5000, self.today)
+        publish.assert_not_called()
+
+    def test_failed_batch_saves_retries_without_publishing_a_partial_snapshot(self):
+        self.archive = 'Last Data Received: October 7, 2026\n' + self.header + ''.join(
+            f'123|Sample|4|2026-10-05|edgar/data/123/0000000123-26-{i:06d}.txt\n' for i in range(50))
+        self.sec.get.side_effect = lambda url: 'unavailable' if url.endswith('.txt') else self.read(url)
+        with patch.object(self.store, 'publish') as publish, self.assertRaises(RuntimeError):
+            radar.run(self.sec, self.store, 5000, self.today)
+        publish.assert_not_called()
+        self.assertEqual(len([r for r in self.store.records() if r['status'] == 'failed']), 50)
 
 
 class RadarTests(unittest.TestCase):

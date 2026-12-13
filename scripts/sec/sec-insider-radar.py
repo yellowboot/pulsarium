@@ -16,6 +16,7 @@ import base64
 import concurrent.futures
 import datetime as dt
 import gzip
+import http.client
 import json
 import math
 import os
@@ -53,7 +54,7 @@ def flag(value):
     return str(value).strip().lower() in ("1", "true", "yes")
 
 
-def index_filings(text, listed_ciks):
+def index_filings(text, listed_ciks, dates=None):
     """The index repeats joint issuer/owner entries; accession is the key."""
     found = {}
     for line in text.splitlines():
@@ -61,6 +62,8 @@ def index_filings(text, listed_ciks):
         if len(parts) != 5 or parts[2] not in ("4", "4/A"):
             continue
         cik, _, form, date, path = parts
+        if dates is not None and date.replace("-", "") not in dates:
+            continue
         match = re.fullmatch(r"edgar/data/\d+/(\d{10}-\d{2}-\d{6})\.txt", path)
         if not match or not cik.isdigit() or int(cik) not in listed_ciks:
             continue
@@ -73,6 +76,62 @@ def index_filings(text, listed_ciks):
             form_type=form, source_path=path, status="pending", attempts=0,
             payload=None, updated_at=stamp()))
     return list(found.values())
+
+
+INDEX_HEADER = re.compile(r"CIK\|Company ?Name\|Form ?Type\|Date ?Filed\|File ?Name", re.I)
+
+
+def quarterly_filings(sec, quarter, days, listed):
+    """Read one complete archive per affected quarter, restricted to missing days."""
+    text = sec.get(SEC_ROOT + f"edgar/full-index/{quarter}/master.gz")
+    received = re.search(r"Last Data Received:\s+([A-Za-z]+ \d{1,2}, \d{4})", text)
+    if not received or not INDEX_HEADER.search(text) or not re.search(r"^\d+\|[^|\n]+\|[^|\n]+\|\d{4}-?\d{2}-?\d{2}\|edgar/data/", text, re.M):
+        raise ValueError(f"Invalid SEC quarterly index for {quarter}")
+    through = dt.datetime.strptime(received[1], "%B %d, %Y").date().isoformat()
+    if through < max(days):
+        raise RuntimeError(f"SEC quarterly index through {through}, need {max(days)}; keeping previous radar")
+    by_day = {key: [] for key in days}
+    for row in index_filings(text, listed, {day.replace("-", "") for day in days}):
+        by_day[row["filed_date"]].append(row)
+    return by_day
+
+
+def discover_indexes(sec, store, state, listed, end):
+    indexed = set(state.get("indexes", []))
+    missing = {}
+    day = dt.date.fromisoformat(state["history_from"])
+    while day <= end:
+        key = day.isoformat()
+        if day.weekday() < 5 and key not in indexed:
+            quarter = f"{day.year}/QTR{(day.month - 1) // 3 + 1}"
+            missing.setdefault(quarter, []).append(key)
+        day += dt.timedelta(days=1)
+
+    for quarter, days in missing.items():
+        fallback = None
+        for i, key in enumerate(days):
+            if fallback is None:
+                url = SEC_ROOT + f"edgar/daily-index/{quarter}/master.{key.replace('-', '')}.idx"
+                try:
+                    text = sec.get(url)
+                    if not INDEX_HEADER.search(text):
+                        raise ValueError("Unexpected SEC daily index format")
+                    rows = index_filings(text, listed, {key.replace("-", "")})
+                    if not rows:
+                        raise ValueError("No listed Form 4 filings in daily index")
+                except (OSError, http.client.IncompleteRead, ValueError) as error:
+                    # A 403 can mean a holiday or a missing file. Only a covering
+                    # quarterly index can confirm an empty day. Reuse it for the rest.
+                    print(f"Index {key} unavailable ({error}); checking {quarter}", flush=True)
+                    fallback = quarterly_filings(sec, quarter, days[i:], listed)
+            if fallback is not None:
+                rows = fallback[key]
+            store.discover(rows)
+            indexed.add(key)
+            state["indexes"] = sorted(indexed)
+            state["through"] = max(indexed)
+            store.save_state(state)
+            print(f"Discovered {len(rows)} unique listed-company filings for {key}", flush=True)
 
 
 def parse_filing(text, accession, filed_date, source_path):
@@ -262,7 +321,7 @@ def snapshot(records, state, today):
     return dict(version=1, updated_at=stamp(), window_days=WINDOW_DAYS,
         history_from=state["history_from"], through=state.get("through"),
         coverage=dict(processed=done, discovered=len(relevant),
-                      complete=done == len(relevant) and bool(state.get("through"))),
+                      complete=0 < done == len(relevant) and (state.get("through") or "") >= earliest),
         clusters=clusters, large=large, qualifying_companies=len(cards),
         companies=compact_companies(cards, "buyers"),
         sales=sale_snapshot(records, state, today),
@@ -322,7 +381,7 @@ def sale_snapshot(records, state, today):
     done = sum(r["status"] == "parsed" and (r.get("payload") or {}).get("schema_version", 1) >= 2 for r in relevant)
     return dict(history_from=history_from,
         coverage=dict(processed=done, discovered=len(relevant),
-            complete=done == len(relevant) and (state.get("through") or "") >= history_from),
+            complete=0 < done == len(relevant) and (state.get("through") or "") >= max(earliest, history_from)),
         clusters=sorted((g for g in cards if g["sellers"] >= 2 and g["amount"] >= MIN_PURCHASE),
                         key=lambda g: (-g["sellers"], -g["amount"], g["symbol"]))[:5],
         large=sorted((g for g in cards if g["amount"] >= MIN_PURCHASE),
@@ -356,7 +415,10 @@ class SEC:
             req = urllib.request.Request(url, headers={"User-Agent": self.agent, "Accept-Encoding": "identity"})
             try:
                 with urllib.request.urlopen(req, timeout=30) as response:
-                    return response.read().decode("utf-8", errors="replace")
+                    data = response.read()
+                    if url.endswith(".gz"):
+                        data = gzip.decompress(data)
+                    return data.decode("utf-8", errors="replace")
             except urllib.error.HTTPError as error:
                 if error.code not in (429, 500, 502, 503, 504) or attempt == 3: raise
             except (TimeoutError, urllib.error.URLError):
@@ -458,38 +520,10 @@ def run(sec, store, max_filings, today):
     # catalogs of new accessions, never a re-download of filing history.
     tickers = json.loads(sec.get("https://www.sec.gov/files/company_tickers.json"))
     listed = {int(r["cik_str"]) for r in tickers.values()}
-    start = dt.date.fromisoformat(state["history_from"])
-    end = today - dt.timedelta(days=1)
-    day = start
-    indexed = set(state.get("indexes", []))
-    while day <= end:
-        key = day.isoformat()
-        if day.weekday() < 5 and key not in indexed:
-            url = SEC_ROOT + f"edgar/daily-index/{day.year}/QTR{(day.month - 1) // 3 + 1}/master.{day:%Y%m%d}.idx"
-            try:
-                text = sec.get(url)
-            except urllib.error.HTTPError as error:
-                if error.code in (403, 404):
-                    # Holidays/missing indexes are retried. A denied request
-                    # never advances a cursor or becomes a completed day.
-                    print(f"Index {key} unavailable (HTTP {error.code}); retaining checkpoint", flush=True)
-                    day += dt.timedelta(days=1)
-                    continue
-                raise
-            if not re.search(r"CIK\|Company ?Name\|Form ?Type\|Date ?Filed\|File ?Name", text, re.I):
-                raise ValueError("Unexpected SEC index format")
-            rows = index_filings(text, listed)
-            store.discover(rows)
-            indexed.add(key)
-            state["indexes"] = sorted(indexed)
-            state["through"] = max(indexed)
-            store.save_state(state)
-            print(f"Discovered {len(rows)} unique listed-company filings for {key}", flush=True)
-        day += dt.timedelta(days=1)
+    discover_indexes(sec, store, state, listed, today - dt.timedelta(days=1))
     recent_start = (today - dt.timedelta(days=WINDOW_DAYS - 1)).isoformat()
     records = store.records(since=recent_start)
-    # Keep this run's successfully saved delta in memory. Publishing progress
-    # and the final snapshot must not download the same window again.
+    # Keep saved batches in memory so the final snapshot needs no second read.
     current = {r["accession"]: r for r in records}
     def retry_due(record):
         if record["status"] == "parsed":
@@ -526,20 +560,21 @@ def run(sec, store, max_filings, today):
             current.update((r["accession"], r) for r in batch)
             processed += len(batch)
             print(f"Saved {processed}/{len(pending)}", flush=True)
-            if processed == 50 or processed % 500 == 0:
-                store.publish(snapshot(list(current.values()), state, today))
             if sum(r["status"] == "failed" for r in batch) >= max(10, len(batch) // 2):
                 outage = True
                 break
     state["last_run_at"] = stamp()
     store.save_state(state)
     payload = snapshot(list(current.values()), state, today)
+    # Batches are durable, but a failed download or empty window must never
+    # replace the last usable public snapshot, even temporarily.
+    empty_partial = not payload["coverage"]["complete"] and not (payload["large"] or payload["sales"]["large"])
+    if outage or not payload["coverage"]["processed"] or empty_partial:
+        raise RuntimeError("SEC download incomplete; saved progress and kept previous radar")
     store.publish(payload)
     print(json.dumps({"coverage": payload["coverage"], "clusters": len(payload["clusters"]),
         "large": len(payload["large"]), "sales": len(payload["sales"]["large"]),
         "sales_coverage": payload["sales"]["coverage"], "through": payload["through"]}), flush=True)
-    if outage:
-        raise RuntimeError("SEC download failures; saved progress and retained retryable filings")
     return payload
 
 

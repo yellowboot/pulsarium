@@ -48,7 +48,7 @@
         (selling ? 'Seller groups' : 'Buyer groups') : (selling ? 'Large sales' : 'Large buys');
     });
     rulesSummary.textContent = (selling ? 'Sales' : 'Purchases') +
-      ' total at least $100,000 per company. Reported transaction values. Updated twice daily.';
+      ' total at least $100,000 per company. Reported transaction values. Checked three times daily.';
     if (pageLink) {
       pageLink.href = selling ? '/insider-selling/' : '/insider-buying/';
       pageLink.firstChild.textContent = (selling ? 'Insider selling' : 'Insider buying') + ' this week ';
@@ -58,7 +58,11 @@
     const view = selling ? data.sales : data;
     const coverage = view?.coverage || {};
     const through = data.through ? ' · Disclosures through ' + date(data.through) : '';
-    meta.textContent = 'Last ' + data.window_days + ' days' + through;
+    const now = Date.now();
+    const delayed = now - Date.parse(data.updated_at) > 24 * 3600000 ||
+      now - Date.parse(data.through) >= data.window_days * 86400000 ||
+      (data.coverage?.complete && data.coverage.discovered === 0);
+    meta.textContent = (delayed ? 'Saved ' + data.window_days + '-day view' : 'Last ' + data.window_days + ' days') + through;
     state.hidden = false;
     if (!coverage.complete) {
       state.textContent = 'History is updating · ' + Number(coverage.processed || 0).toLocaleString('en-US') +
@@ -116,6 +120,11 @@
         article.append(sources);
         list.append(article);
       });
+    }
+    if (delayed) {
+      state.hidden = false;
+      state.textContent = cards.length ? 'SEC updates are delayed. Showing the last available data.' :
+        'SEC updates are delayed. Current results are unavailable.';
     }
     method.textContent = view?.methodology || (selling ? 'Sales are collected from new SEC disclosures.' : '');
   }
