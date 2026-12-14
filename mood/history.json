@@ -866,10 +866,17 @@
   },
   {
    "date": "2026-12-13",
-   "value": 70,
-   "label": "Optimistic",
+   "value": 62,
+   "label": "Leaning optimistic",
+   "headlines": 66,
+   "avg7": 48.0
+  },
+  {
+   "date": "2026-12-14",
+   "value": 59,
+   "label": "Leaning optimistic",
    "headlines": 41,
-   "avg7": 49.1,
+   "avg7": 50.1,
    "window": "in the last 12 hours"
   }
  ]
