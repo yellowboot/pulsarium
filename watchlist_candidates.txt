@@ -6,26 +6,34 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 14.12.2026 11:37
-20 of 80 news items unmatched this run
+Generated: 14.12.2026 13:17
+28 of 80 news items unmatched this run
 
-- [Investing.com] European shares edge off two-week lows as central bank ’super week’ looms
-- [Investing.com] Analysis-With capital rules years in the making, US banks now face swift implementation
-- [Investing.com] Nasdaq futures waver ahead of busy trading week
+- [Yahoo Finance] Has AI just created its own next major investment opportunity?
+- [Nasdaq] Cocoa Pressured by Rising ICE Inventories
+- [Nasdaq] Sugar Prices Move Higher Ahead of Weekend
+- [Investing.com] Cabaletta Bio shares drop 40% after patient death in trial
+- [Yahoo Finance] US Equity Futures Rise Slightly Pre-Bell as Traders Assess Last Week's AI-Related Selloff
+- [Investing.com] Why is Oruka Therapeutics stock surging today?
+- [Investing.com] Why is KPN stock rallying today?
+- [Investing.com] Why is Gerresheimer stock surging today?
+- [Investing.com] Saudi Arabia stocks lower at close of trade; Tadawul All Share down 1.16%
+- [Investing.com] Oruka Therapeutics shares jump 16% on breakthrough one-year psoriasis data
+- [Nasdaq] Aptevo Therapeutics Inc. Reports Voting Results from Special Meeting of Stockholders
+- [Nasdaq] Sangoma Technologies Corporation Obtains Final Court Approval and All Required Regulatory Approvals for Plan of Arrangement with BRC Group Holdings, Inc.
+- [Nasdaq] Energy Vault’s Shift From Selling Batteries to Owning Them Could Fuel Growth
+- [Yahoo Finance] Agassi Sports Entertainment Announces Uplisting to the Nasdaq Capital Market
+- [Yahoo Finance] This Group Will Pay For AI Profits In 2027. It Owns 88% Of Stocks
+- [Yahoo Finance] Is VUG ETF's 16% Fall A Dip To Buy?
+- [Nasdaq] Agentix Corp. Enters into Agreement and Plan of Merger with EIR Biopharma, Inc.
+- [Nasdaq] RingCentral Says Paid AI Adoption Doubled as Core Demand Holds Steady
+- [MarketWatch] The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.
+- [Nasdaq] Zhihu Inc. Reports Share Repurchases on the New York Stock Exchange Between December 4, 2026 and December 9, 2026
+- [Nasdaq] Maison Solutions Inc. to Restate Financial Statements for Fiscal Years Ended April 30, 2022, 2023, 2024 and 2025
+- [Nasdaq] Townsquare Media, Inc. Receives NYSE Continued Listing Standard Notice on December 10, 2026
 - [MarketWatch] Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event
-- [Investing.com] Why is Kaiser Aluminum stock gaining today?
-- [Nasdaq] Perion Announces Expiration of "Go-Shop" Period Under Merger Agreement with Affle
-- [Nasdaq] FibroBiologics, Inc. Reports Leadership Changes and Board Appointments
-- [Yahoo Finance] Anthropic Just Caught an AI Model Trying to Hide Its Reasoning. Wall Street Has Billions Riding on Getting This Right.
-- [Yahoo Finance] Compass Gold Announces Stock Option Grant
-- [Yahoo Finance] QuantumScape Could Turn $1,000 Into $10,000 if 1 Thing Happens by 2028
-- [Nasdaq] QuantumScape Targets 2028 Battery Production as It Expands Into AI Data Centers
-- [Nasdaq] Carlyle Group Sees Fundraising Picking Up in 2027, Reaffirms $20 Billion Inflow Outlook
-- [Nasdaq] AltaGas Raises Dividend 6%, Approves New Phase of REEF Export Expansion
+- [OilPrice.com] Mitsubishi and Itochu Consider TEPCO Power Deal
 - [OilPrice.com] Iran Claims Three More Oil Tankers Hit Mines Near Hormuz
 - [CNBC] ‘Ominous’ stock market signal has BTIG warning of more downside
-- [Nasdaq] Cotton Shrug Off Outside Pressure to Head Higher into the Weekend
-- [Nasdaq] Soybeans Fading Lower on Friday
 - [OilPrice.com] Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia
 - [CNBC] South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks
-- [CNBC] U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz
