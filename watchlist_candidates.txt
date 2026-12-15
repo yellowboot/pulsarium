@@ -6,27 +6,29 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 15.12.2026 08:37
-28 of 80 news items unmatched this run
+Generated: 15.12.2026 11:37
+29 of 80 news items unmatched this run
 
-- [CNBC] Stock futures are higher as investors await wholesale inflation report: Live updates
-- [Nasdaq] Crude Prices Move Higher as Saudi Oil Production Declines
-- [Nasdaq] Sugar Prices Rally as India Drops Raw Sugar Import Quota
-- [Nasdaq] Cotton Fading Back Lower on Monday
-- [Nasdaq] Wheat Falling Lower on Monday
-- [Nasdaq] Soybeans Fading Lower on Monday
+- [Nasdaq] Pacific Booker Minerals Inc. Appoints Darren Urquhart as CFO and Danica Topolewski as Corporate Secretary
+- [Nasdaq] FAVO Capital, Inc. Announces June 17, 2027 Annual Meeting Date and Stockholder Proposal Deadlines
+- [Nasdaq] PDS Biotechnology Corporation Consummates Milestone Closing for Unregistered Private Placement
+- [Investing.com] Why is Dave & Buster’s stock surging today?
+- [Nasdaq] Sugar Prices Rally as India Drops Raw Sugar Import Quotas
 - [Nasdaq] Corn Holding onto Fractional Losses at Monday’s Midday
-- [Nasdaq] MindWalk Holdings Corp. Reports October 31, 2026 Financial Results and Subsequent US$30 million Credit Facility
-- [Investing.com] London’s FTSE 100 sidelines amid muddy UK wage data, falling sterling
-- [Nasdaq] Cotton Corrects Lower on Monday
-- [Nasdaq] Cattle Hold onto Monday Gains but Pulls Back from Highs
-- [Nasdaq] Soybeans Fall on Monday
-- [Nasdaq] Dollar Rises on Hawkish Fed Comment and No US Government Shutdown
-- [Nasdaq] Nat-Gas Prices Fall Back as Forecasts Turn Mixed
-- [Investing.com] Puma dips after RBC downgrades stock as United Legwear weighs on profit, cash flow
-- [Investing.com] Ørsted wins 840 MW Taiwan offshore wind award for Dadu 1
-- [Investing.com] Deutsche Bank upgrades Nestle, L’Oreal and cuts Danone in EU Staples rejig
+- [Investing.com] Why is ASM International stock sliding today?
+- [Investing.com] Why is Cabaletta Bio stock gaining today?
+- [Investing.com] Why is Zimmer Biomet stock climbing today?
+- [Nasdaq] Cotton Fading Back Lower on Monday
 - [CNBC] Read the email threatening to end the Lakers' TV deal
+- [Nasdaq] Dollar Rises on Hawkish Fed Comment and No US Government Shutdown
+- [CNBC] Exxon told senators a proposed oil windfall tax would raise fuel costs
+- [Nasdaq] Wheat Falls on Monday, as Dollar Adds Pressure
+- [Nasdaq] Cocoa Supported by Weak Ivory Coast Cocoa Deliveries
+- [Nasdaq] Wheat Falling Lower on Monday
+- [Nasdaq] Sportsman's Warehouse Holdings, Inc. Enters into Merger Agreement with Great Outdoors Group, LLC for $3.05 per Share
+- [Nasdaq] Siebert Financial Corp. Discloses Potential Sale and Leaseback of Miami Office Building
+- [OilPrice.com] Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount
+- [OilPrice.com] Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks
 - [OilPrice.com] China’s Coal Output Hits Six-Month High as Winter Demand Surges
 - [OilPrice.com] QatarEnergy Signals LNG Supply Recovery in 2027
 - [OilPrice.com] Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks
@@ -36,4 +38,3 @@ Generated: 15.12.2026 08:37
 - [Mining.com] Copper miners on course for worst quarter since 2022 as price touches year low
 - [Mining.com] OceanaGold targets rare earth recovery from South Carolina mine water
 - [CNBC] OpenAI rolls out AI that lets users control a computer by talking to it
-- [CNBC] Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern
