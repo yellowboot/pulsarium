@@ -6,28 +6,29 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 15.12.2026 06:37
+Generated: 15.12.2026 08:37
 28 of 80 news items unmatched this run
 
-- [Nasdaq] Wheat Falls on Monday, as Dollar Adds Pressure
+- [CNBC] Stock futures are higher as investors await wholesale inflation report: Live updates
+- [Nasdaq] Crude Prices Move Higher as Saudi Oil Production Declines
+- [Nasdaq] Sugar Prices Rally as India Drops Raw Sugar Import Quota
+- [Nasdaq] Cotton Fading Back Lower on Monday
 - [Nasdaq] Wheat Falling Lower on Monday
+- [Nasdaq] Soybeans Fading Lower on Monday
 - [Nasdaq] Corn Holding onto Fractional Losses at Monday’s Midday
-- [Nasdaq] RCI Hospitality Holdings, Inc. Reports Results for 4Q26 and FY26
-- [Nasdaq] The Marzetti Company Reports Severance Agreement with Ms. Berman
-- [Nasdaq] Hogs Closes with Monday Losses
-- [Nasdaq] Corn Firms into Monday’s Close
-- [Nasdaq] Hogs Posting Mostly Lower Monday Trade
-- [Investing.com] Taiwan stocks lower at close of trade; Taiwan Weighted down 2.39%
-- [Nasdaq] Ark Restaurants Corp. Reports Financial Results for the Fourth Quarter and Fiscal Year Ended October 3, 2026
-- [Nasdaq] Orange County Bancorp, Inc. Reports Temporary Suspension of Trading Under Employee Benefit Plans
-- [CNBC] Stock futures are slightly higher as investors await wholesale inflation report: Live updates
-- [Nasdaq] Natural Alternatives International, Inc. Reports Voting Results from Annual Meeting
-- [Nasdaq] New England Realty Associates Limited Partnership Receives Preliminary Acquisition Proposal
-- [Nasdaq] Preformed Line Products Company Announces Executive Retirements and Appointments
-- [Investing.com] Jefferies names top European catering and hotels stocks
-- [Investing.com] Australia’s APA Group shares fall after $744 mln equity raising
-- [Yahoo Finance] OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO
+- [Nasdaq] MindWalk Holdings Corp. Reports October 31, 2026 Financial Results and Subsequent US$30 million Credit Facility
+- [Investing.com] London’s FTSE 100 sidelines amid muddy UK wage data, falling sterling
+- [Nasdaq] Cotton Corrects Lower on Monday
+- [Nasdaq] Cattle Hold onto Monday Gains but Pulls Back from Highs
+- [Nasdaq] Soybeans Fall on Monday
+- [Nasdaq] Dollar Rises on Hawkish Fed Comment and No US Government Shutdown
+- [Nasdaq] Nat-Gas Prices Fall Back as Forecasts Turn Mixed
+- [Investing.com] Puma dips after RBC downgrades stock as United Legwear weighs on profit, cash flow
+- [Investing.com] Ørsted wins 840 MW Taiwan offshore wind award for Dadu 1
+- [Investing.com] Deutsche Bank upgrades Nestle, L’Oreal and cuts Danone in EU Staples rejig
 - [CNBC] Read the email threatening to end the Lakers' TV deal
+- [OilPrice.com] China’s Coal Output Hits Six-Month High as Winter Demand Surges
+- [OilPrice.com] QatarEnergy Signals LNG Supply Recovery in 2027
 - [OilPrice.com] Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks
 - [CNBC] Trump Media shareholders approve merger with cash-strapped nuclear fusion company
 - [Mining.com] Santacruz lifts Bolivian reserve tonnage by 65%
@@ -36,4 +37,3 @@ Generated: 15.12.2026 06:37
 - [Mining.com] OceanaGold targets rare earth recovery from South Carolina mine water
 - [CNBC] OpenAI rolls out AI that lets users control a computer by talking to it
 - [CNBC] Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern
-- [OilPrice.com] China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t
