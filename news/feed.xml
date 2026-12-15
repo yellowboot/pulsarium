@@ -6,455 +6,455 @@
   <atom:link href="https://pulsarium.finance/news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Stock market headlines from public sources, tagged by ticker and sector.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 14 Dec 2026 21:37:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 06:37:29 +0000</lastBuildDate>
   <item>
-    <title>Oracle stock pops on earnings beat and 80% jump in cloud revenue</title>
-    <link>https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html</guid>
-    <pubDate>Mon, 14 Dec 2026 21:36:24 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.</description>
-    <category>ORCL</category>
-  </item>
-  <item>
-    <title>US stocks finish lower as early rally fizzles amid angst over AI, Fed</title>
-    <link>https://finance.yahoo.com/markets/stocks/articles/stocks-start-week-firmer-tech-144936863.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/stocks-start-week-firmer-tech-144936863.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:32:57 +0000</pubDate>
+    <title>Nvidia offers Amazon one-year payment window for AI chips, FT reports</title>
+    <link>https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 06:27:39 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Wall Street stocks tumbled Monday as worries about the artificial intelligence investment boom and higher Federal Reserve interest rates kept the market on its back foot.Besides AI, analysts have pointed to concerns about the US Federal…</description>
-    <category>FED</category>
+    <description>Investing.com-- Nvidia (NASDAQ:NVDA) has offered extended payment terms to some of its biggest customers as it seeks to sustain demand for its artificial intelligence chips while easing the financial burden of massive data centre…</description>
+    <category>NVDA</category><category>AMZN</category>
   </item>
   <item>
-    <title>Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal</title>
-    <link>https://www.investing.com/news/stock-market-news/cloudflare-stock-rises-4-on-86-billion-ai-infrastructure-deal-5085932</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/cloudflare-stock-rises-4-on-86-billion-ai-infrastructure-deal-5085932</guid>
-    <pubDate>Mon, 14 Dec 2026 21:31:35 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>NET</category>
-  </item>
-  <item>
-    <title>U.S. stocks lower at close of trade; Dow Jones Industrial Average down 1.01%</title>
-    <link>https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935</guid>
-    <pubDate>Mon, 14 Dec 2026 21:31:03 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>DJI</category>
-  </item>
-  <item>
-    <title>Mexico stocks lower at close of trade; S&amp;P/BMV IPC down 0.97%</title>
-    <link>https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-097-5085927</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-097-5085927</guid>
-    <pubDate>Mon, 14 Dec 2026 21:30:33 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Canada stocks lower at close of trade; S&amp;P/TSX Composite down 0.92%</title>
-    <link>https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-092-5085921</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-092-5085921</guid>
-    <pubDate>Mon, 14 Dec 2026 21:30:04 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Oracle’s shares jump after earnings beat and new cloud deals</title>
-    <link>https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 14 Dec 2026 21:30:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push</description>
-    <category>ORCL</category><category>GOOGL</category><category>META</category>
-  </item>
-  <item>
-    <title>Texas data centers could triple state electric grid demand and take up land nearly the size of Austin</title>
-    <link>https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html</guid>
-    <pubDate>Mon, 14 Dec 2026 21:28:44 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>The audit was ordered by outgoing Republican Gov. Greg Abbott.</description>
-    <category>ABT</category>
-  </item>
-  <item>
-    <title>Rigetti Computing vs. SoundHound AI: Here&#x27;s the Stock I&#x27;d Buy Today</title>
-    <link>https://www.fool.com/coverage/better-buy/2026/12/14/rigetti-computing-vs-soundhound-ai-here-s-the-stock-i-d-buy-today/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/coverage/better-buy/2026/12/14/rigetti-computing-vs-soundhound-ai-here-s-the-stock-i-d-buy-today/?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:28:07 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Rigetti builds quantum computers with essentially no debt, while SoundHound&#x27;s revenue jumped about 99.4% last year.</description>
-    <category>RGTI</category><category>SOUN</category>
-  </item>
-  <item>
-    <title>Judge dismisses criminal leak case against James Comey</title>
-    <link>https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html</guid>
-    <pubDate>Mon, 14 Dec 2026 21:27:42 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.</description>
-    
-  </item>
-  <item>
-    <title>How China&#x27;s DeepSeek is moving the AI goalposts</title>
-    <link>https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:27:33 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Yahoo Finance&#x27;s Deirdre Bosa takes a closer look at the latest developments with China&#x27;s open-source AI model DeepSeek.</description>
-    
-  </item>
-  <item>
-    <title>Cloudflare Will Continue To Win For Investors</title>
-    <link>https://247wallst.com/videos/cloudflare-will-continue-to-win-for-investors/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://247wallst.com/videos/cloudflare-will-continue-to-win-for-investors/?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:25:17 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>AI-driven cybersecurity threats and existential market risks take center stage in this discussion from a recent episode of The AI Investor Podcast. 24/7 Wall St. Analysts Eric Bleeker and Austin Smith spoke about what appears to have…</description>
-    <category>NET</category>
-  </item>
-  <item>
-    <title>Colombia stocks lower at close of trade; COLCAP down 0.63%</title>
-    <link>https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-063-5085917</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-063-5085917</guid>
-    <pubDate>Mon, 14 Dec 2026 21:25:06 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says</title>
-    <link>https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 14 Dec 2026 21:25:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Chipotle to remove nonstick cooking surface after online backlash</title>
-    <link>https://www.investing.com/news/stock-market-news/chipotle-to-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-reports-5085818</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/chipotle-to-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-reports-5085818</guid>
-    <pubDate>Mon, 14 Dec 2026 21:24:33 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>CMG</category>
-  </item>
-  <item>
-    <title>TSX closes red as tech rebound stifled, Fed rate fears overshadow soft Canada CPI</title>
-    <link>https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151</guid>
-    <pubDate>Mon, 14 Dec 2026 21:24:09 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>FED</category>
-  </item>
-  <item>
-    <title>Oracle stock climbs as Q2 earnings and revenue top estimates</title>
-    <link>https://www.investing.com/news/stock-market-news/oracle-stock-climbs-as-q2-earnings-and-revenue-top-estimates-5085911</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/oracle-stock-climbs-as-q2-earnings-and-revenue-top-estimates-5085911</guid>
-    <pubDate>Mon, 14 Dec 2026 21:23:54 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>ORCL</category>
-  </item>
-  <item>
-    <title>Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia</title>
-    <link>https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 14 Dec 2026 21:23:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>Bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips and server systems</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>How major US stock indexes fared Monday 12/14/2026</title>
-    <link>https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:22:15 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>stock market sank after an early rally quickly evaporated in a wobbly day of trading.2% Monday after erasing a morning gain of nearly 1%.</description>
-    
-  </item>
-  <item>
-    <title>Anthropic shares end over 1% higher as big lockup expiry looms</title>
-    <link>https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250</guid>
-    <pubDate>Mon, 14 Dec 2026 21:20:54 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Oracle forecasts third-quarter revenue above estimates on AI cloud demand</title>
-    <link>https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878</guid>
-    <pubDate>Mon, 14 Dec 2026 21:19:22 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>ORCL</category>
-  </item>
-  <item>
-    <title>Snowflake (SNOW) Is One of AI’s Clearest Software Winners</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:19:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Snowflake (SNOW) is emerging as one of the clearest software winners, as companies increasingly rely on its platform to manage the data needed to build applications and deploy artificial intelligence (AI) agents. While fears of AI…</description>
-    <category>SNOW</category>
-  </item>
-  <item>
-    <title>Stellantis stock falls as automaker cuts North American production to reduce inventories, costs</title>
-    <link>https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html</guid>
-    <pubDate>Mon, 14 Dec 2026 21:18:33 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.</description>
-    <category>STLA</category>
-  </item>
-  <item>
-    <title>US Equity Markets End Lower Amid Broad Declines</title>
-    <link>https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-211807426.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-211807426.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:18:07 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>US equity indexes ended lower Monday amid a broad-based decline ahead of Oracle&#x27;s quarterly results.</description>
-    <category>ORCL</category>
-  </item>
-  <item>
-    <title>Cocoa Supported by Weak Ivory Coast Cocoa Deliveries</title>
-    <link>https://www.nasdaq.com/articles/cocoa-supported-weak-ivory-coast-cocoa-deliveries-0</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/cocoa-supported-weak-ivory-coast-cocoa-deliveries-0</guid>
-    <pubDate>Mon, 14 Dec 2026 21:14:59 +0000</pubDate>
+    <title>Wheat Falls on Monday, as Dollar Adds Pressure</title>
+    <link>https://www.nasdaq.com/articles/wheat-falls-monday-dollar-adds-pressure</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/wheat-falls-monday-dollar-adds-pressure</guid>
+    <pubDate>Tue, 15 Dec 2026 06:16:51 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>March ICE NY cocoa (CCH27 ) on Monday closed up +124 (+2.40%), and March ICE London cocoa #7 (CAH27 ) closed up +42 (+0.98%). Cocoa prices rallied on reduced cocoa shipments from the Ivory Coast. Ivory Coast government data, released on…</description>
-    
-  </item>
-  <item>
-    <title>Cotton Fading Back Lower on Monday</title>
-    <link>https://www.nasdaq.com/articles/cotton-fading-back-lower-monday-0</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/cotton-fading-back-lower-monday-0</guid>
-    <pubDate>Mon, 14 Dec 2026 21:14:58 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>Cotton futures are falling 126 to 144 points so far on Monday. Crude oil is up 85 cents per barrel on the session to $78.05, with the US dollar index $0.296 higher on the day. Weekly CFTC data showed speculators within cotton futures…</description>
+    <description>The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. KC wheat futures were 2 ½ to 4 ½ cents in the red at the close. MPLS Spring wheat…</description>
     
   </item>
   <item>
     <title>Wheat Falling Lower on Monday</title>
     <link>https://www.nasdaq.com/articles/wheat-falling-lower-monday-3</link>
     <guid isPermaLink="false">https://www.nasdaq.com/articles/wheat-falling-lower-monday-3</guid>
-    <pubDate>Mon, 14 Dec 2026 21:14:58 +0000</pubDate>
+    <pubDate>Tue, 15 Dec 2026 06:16:51 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
     <description>The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures re down 5 to 6 cents on the session. KC wheat futures are 4 to 5 cents in the red at midday. MPLS Spring wheat futures…</description>
-    
-  </item>
-  <item>
-    <title>Soybeans Fading Lower on Monday</title>
-    <link>https://www.nasdaq.com/articles/soybeans-fading-lower-monday-0</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/soybeans-fading-lower-monday-0</guid>
-    <pubDate>Mon, 14 Dec 2026 21:14:58 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>Soybeans are showing 8 to 10 cent losses so far at Monday’s midday. The cmdtyView national average Cash Bean price is down 10 cents at $12.01 3/4. Soymeal futures are trading with losses of $3 to $3.30, with Soy Oil futures down 93…</description>
-    
-  </item>
-  <item>
-    <title>Coffee Prices Pressured by Adequate Brazilian Rainfall Last Week</title>
-    <link>https://www.nasdaq.com/articles/coffee-prices-pressured-adequate-brazilian-rainfall-last-week-0</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/coffee-prices-pressured-adequate-brazilian-rainfall-last-week-0</guid>
-    <pubDate>Mon, 14 Dec 2026 21:14:58 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>March arabica coffee (KCH26 ) on Monday closed down -2.40 (-0.88%), and January ICE robusta coffee (RMF27 ) closed down -29 (-1.10%). March arabica coffee prices closed lower on Monday, near the middle of the month-long range. Coffee…</description>
-    
-  </item>
-  <item>
-    <title>Principal says customers can view accounts after outage, but full functionality not yet restored</title>
-    <link>https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html</guid>
-    <pubDate>Mon, 14 Dec 2026 21:13:44 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.</description>
-    <category>PFG</category>
-  </item>
-  <item>
-    <title>Should you skip your employer&#x27;s 401(k)? Here&#x27;s what financial planners say</title>
-    <link>https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html</guid>
-    <pubDate>Mon, 14 Dec 2026 21:13:38 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>The recent Principal outage may have some savers questioning their 401(k) plan administrator. Money pros say it&#x27;s probably still worth contributing.</description>
-    
-  </item>
-  <item>
-    <title>The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks</title>
-    <link>https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 14 Dec 2026 21:13:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>Shares of Bristol-Myers Squibb closed 8.4% lower on Monday.</description>
-    <category>BMY</category>
-  </item>
-  <item>
-    <title>Copper miners on course for worst quarter since 2022 as price touches year low</title>
-    <link>https://www.mining.com/copper-miners-on-course-for-worst-quarter-since-2022-as-price-touches-year-low/</link>
-    <guid isPermaLink="false">https://www.mining.com/copper-miners-on-course-for-worst-quarter-since-2022-as-price-touches-year-low/</guid>
-    <pubDate>Mon, 14 Dec 2026 21:12:13 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Mining.com</source>
-    <description>Chinese smelters’ plan to cut output, a stronger dollar and rising exchange stocks are piling pressure on copper producers.</description>
-    
-  </item>
-  <item>
-    <title>Advanced Micro Devices (AMD) Pushes Brain Interface Hardware And Joins AI Rules Fight</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-pushes-211009762.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-pushes-211009762.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:10:09 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Advanced Micro Devices (NasdaqGS:AMD) agreed a new partnership with neurotech start-up Sabi to develop consumer brain computer interface hardware powered by Ryzen AI chips. The collaboration focuses on on-device neural signal…</description>
-    <category>AMD</category>
-  </item>
-  <item>
-    <title>ServiceNow Stock (NOW) Could Benefit from the AI Threat Wall Street Fears</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/servicenow-stock-now-could-benefit-210800272.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/servicenow-stock-now-could-benefit-210800272.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:08:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>ServiceNow, Inc. (NOW) stock could benefit from the very artificial intelligence (AI) threat that has weighed on its shares this year. The cloud-based digital workflow solutions company has lost nearly 50% of its market value so far in…</description>
-    <category>NOW</category>
-  </item>
-  <item>
-    <title>Risk Off Sentiment Returns to Markets. Stocks Reverse Gains And Fall Again.</title>
-    <link>https://www.ibtimes.com/stocks-fall-inflation-ai-concerns-markets-3810889?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.ibtimes.com/stocks-fall-inflation-ai-concerns-markets-3810889?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:05:31 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Chicago Federal Reserve President Austan Goolsbee had already tempered moods last Friday, saying that inflation is worsening in parts of the economy where price increases can be slow to reversed.</description>
-    <category>FED</category>
-  </item>
-  <item>
-    <title>Amdocs Accelerates the Path to Autonomous Network Engineering Powered by NVIDIA and Amdocs aOS</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/amdocs-accelerates-path-autonomous-network-210500645.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/amdocs-accelerates-path-autonomous-network-210500645.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:05:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>The companies are combining Amdocs&#x27; network engineering expertise with NVIDIA Nemotron open models and NVIDIA NeMo Helix to develop telco-specialized agents for autonomous network operationsJERSEY CITY, NJ / ACCESS Newswire / December…</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion</title>
-    <link>https://finance.yahoo.com/markets/stocks/articles/oracle-announces-strong-q2-results-210500927.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/oracle-announces-strong-q2-results-210500927.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:05:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Oracle Corporation (NYSE: ORCL) today announced Q2 FY27 results with strong revenue and profit growth. Total quarterly revenues increased 38% to $22.1 billion driven by continued strong execution in infrastructure, with early delivery…</description>
-    <category>ORCL</category>
-  </item>
-  <item>
-    <title>Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs</title>
-    <link>https://stocktwits.com/news-articles/markets/equity/elon-musk-frames-robotaxi-use-as-cheaper-alternative-to-vehicle-ownership-even-as-tesla-eyes-selling-its-cybercabs/cN5wIM1R96x?.tsrc=rss</link>
-    <guid isPermaLink="false">https://stocktwits.com/news-articles/markets/equity/elon-musk-frames-robotaxi-use-as-cheaper-alternative-to-vehicle-ownership-even-as-tesla-eyes-selling-its-cybercabs/cN5wIM1R96x?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:04:42 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Musk highlighted that robotaxis would be both more convenient and lower cost than vehicle ownership.</description>
-    <category>TSLA</category>
-  </item>
-  <item>
-    <title>Sector Update: Energy Stocks Retreat Late Afternoon</title>
-    <link>https://finance.yahoo.com/energy/articles/sector-energy-stocks-retreat-afternoon-210414436.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/energy/articles/sector-energy-stocks-retreat-afternoon-210414436.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:04:14 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Energy stocks fell late Monday afternoon, with the NYSE Energy Sector Index shedding 0.2% and the St</description>
     
   </item>
   <item>
     <title>Corn Holding onto Fractional Losses at Monday’s Midday</title>
     <link>https://www.nasdaq.com/articles/corn-holding-fractional-losses-mondays-midday</link>
     <guid isPermaLink="false">https://www.nasdaq.com/articles/corn-holding-fractional-losses-mondays-midday</guid>
-    <pubDate>Mon, 14 Dec 2026 21:03:34 +0000</pubDate>
+    <pubDate>Tue, 15 Dec 2026 06:16:51 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
     <description>Corn futures are fading lower on Monday, with contracts fractionally lower and December 2027 down 2 cents. December 2026 futures expire today. The CmdtyView national average Cash Corn price is steady at $4.07 3/4. FGIS Export…</description>
     
   </item>
   <item>
-    <title>Dollar Rises as Foreign Sentiment Towards the US Improves</title>
-    <link>https://www.nasdaq.com/articles/dollar-rises-foreign-sentiment-towards-us-improves</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/dollar-rises-foreign-sentiment-towards-us-improves</guid>
-    <pubDate>Mon, 14 Dec 2026 21:03:33 +0000</pubDate>
+    <title>Volkswagen, workers set for tense talks as German plants compete for future</title>
+    <link>https://www.investing.com/news/stock-market-news/volkswagen-workers-set-for-tense-talks-as-german-plants-compete-for-future-5086458</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/volkswagen-workers-set-for-tense-talks-as-german-plants-compete-for-future-5086458</guid>
+    <pubDate>Tue, 15 Dec 2026 06:12:22 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>VOW3</category>
+  </item>
+  <item>
+    <title>RCI Hospitality Holdings, Inc. Reports Results for 4Q26 and FY26</title>
+    <link>https://www.nasdaq.com/articles/rci-hospitality-holdings-inc-reports-results-4q26-and-fy26</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/rci-hospitality-holdings-inc-reports-results-4q26-and-fy26</guid>
+    <pubDate>Tue, 15 Dec 2026 06:08:54 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>The dollar index (DXY00 ) is up +0.33% as the 2-session US stock market rebound continued, making US stocks more attractive to foreign investors. Foreign sentiment toward the US also improved after the Senate last Friday approved the…</description>
+    <description>RCI Hospitality Holdings, Inc. reported total revenues of $71.4 million for the fourth quarter of fiscal 2026 ended September 30, 2026, compared to $70.9 million for the fourth quarter of fiscal 2025. Net income attributable to RCIHH…</description>
     
   </item>
   <item>
-    <title>Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices</title>
-    <link>https://finance.yahoo.com/m/7fc0681f-5f91-3a69-a2ae-525a7c3fb35d/tesla-hikes-prices-of-model.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/m/7fc0681f-5f91-3a69-a2ae-525a7c3fb35d/tesla-hikes-prices-of-model.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:02:23 +0000</pubDate>
+    <title>The Marzetti Company Reports Severance Agreement with Ms. Berman</title>
+    <link>https://www.nasdaq.com/articles/marzetti-company-reports-severance-agreement-ms-berman</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/marzetti-company-reports-severance-agreement-ms-berman</guid>
+    <pubDate>Tue, 15 Dec 2026 06:08:38 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>The Marzetti Company announced that on December 8, 2026, a Confidential Severance Agreement and General Release between the Company and Ms. Berman became effective in connection with Ms. Berman’s termination without cause. Pursuant to…</description>
+    
+  </item>
+  <item>
+    <title>Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company</title>
+    <link>https://www.nasdaq.com/articles/cloudflare-announces-86-billion-agreement-leading-ai-company</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/cloudflare-announces-86-billion-agreement-leading-ai-company</guid>
+    <pubDate>Tue, 15 Dec 2026 06:08:35 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>Cloudflare, Inc. announced that it has entered into a seven-year agreement valued at more than $8.6 billion with a leading U.S.-based AI company. The transaction comprises a $7.9 billion contract for CPU compute infrastructure and an…</description>
+    <category>NET</category>
+  </item>
+  <item>
+    <title>State Street explores deals for UBS businesses, FT reports</title>
+    <link>https://www.investing.com/news/stock-market-news/state-street-explores-deals-for-ubs-businesses-ft-reports-5086445</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/state-street-explores-deals-for-ubs-businesses-ft-reports-5086445</guid>
+    <pubDate>Tue, 15 Dec 2026 06:06:58 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>UBS</category><category>STT</category>
+  </item>
+  <item>
+    <title>Hogs Closes with Monday Losses</title>
+    <link>https://www.nasdaq.com/articles/hogs-closes-monday-losses</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/hogs-closes-monday-losses</guid>
+    <pubDate>Tue, 15 Dec 2026 06:04:23 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>Lean hog futures posted losses of 7 to 80 cents on the Monday session. December futures were up 85 cents on expiration. USDA’s national base hog price was reported at $33.80 in the Monday PM release up 31 cents from the day prior. The…</description>
+    
+  </item>
+  <item>
+    <title>Corn Firms into Monday’s Close</title>
+    <link>https://www.nasdaq.com/articles/corn-firms-mondays-close</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/corn-firms-mondays-close</guid>
+    <pubDate>Tue, 15 Dec 2026 06:04:23 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>Corn futures found some late session strength to shrug off midday losses, with front months fractionally to a penny higher and other contracts fractionally to 1 ½ cents lower. December 2026 futures expired on Monday. The CmdtyView…</description>
+    
+  </item>
+  <item>
+    <title>Hogs Posting Mostly Lower Monday Trade</title>
+    <link>https://www.nasdaq.com/articles/hogs-posting-mostly-lower-monday-trade</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/hogs-posting-mostly-lower-monday-trade</guid>
+    <pubDate>Tue, 15 Dec 2026 06:04:22 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>Lean hog futures are down 40 to 80 cents in most contracts at midday. December futures are up 80 cents and expire today. USDA’s national base hog price was not reported in the Monday AM release due to low volume. The CME Lean Hog Index…</description>
+    
+  </item>
+  <item>
+    <title>Taiwan stocks lower at close of trade; Taiwan Weighted down 2.39%</title>
+    <link>https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-239-5086441</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-239-5086441</guid>
+    <pubDate>Tue, 15 Dec 2026 06:00:04 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Ark Restaurants Corp. Reports Financial Results for the Fourth Quarter and Fiscal Year Ended October 3, 2026</title>
+    <link>https://www.nasdaq.com/articles/ark-restaurants-corp-reports-financial-results-fourth-quarter-and-fiscal-year-ended</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/ark-restaurants-corp-reports-financial-results-fourth-quarter-and-fiscal-year-ended</guid>
+    <pubDate>Tue, 15 Dec 2026 05:58:46 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>Ark Restaurants Corp. reported financial results for the fourth quarter and fiscal year ended October 3, 2026. Net loss attributable to Ark Restaurants Corp. for the 14 weeks ended October 3, 2026 was $(3,508,000), or $(0.97) per basic…</description>
+    
+  </item>
+  <item>
+    <title>Orange County Bancorp, Inc. Reports Temporary Suspension of Trading Under Employee Benefit Plans</title>
+    <link>https://www.nasdaq.com/articles/orange-county-bancorp-inc-reports-temporary-suspension-trading-under-employee-benefit</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/orange-county-bancorp-inc-reports-temporary-suspension-trading-under-employee-benefit</guid>
+    <pubDate>Tue, 15 Dec 2026 05:58:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>On December 14, 2026, Orange County Bancorp, Inc. delivered a notice to its executive officers and directors regarding restrictions on transactions involving the company’s common stock due to an unplanned blackout period relating to the…</description>
+    
+  </item>
+  <item>
+    <title>Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain</title>
+    <link>https://stocktwits.com/news-articles/markets/equity/nscale-reportedly-eyes-arrangements-with-google-nvidia-after-delaying-ipo-amid-financing-strain/cN5UAqnRaGK?.tsrc=rss</link>
+    <guid isPermaLink="false">https://stocktwits.com/news-articles/markets/equity/nscale-reportedly-eyes-arrangements-with-google-nvidia-after-delaying-ipo-amid-financing-strain/cN5UAqnRaGK?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 05:58:21 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Tesla stock bounced about 4% on Monday.</description>
+    <description>Reuters reported that Nscale explored a reverse merger with Ionic Digital.</description>
+    <category>NVDA</category><category>GOOGL</category>
+  </item>
+  <item>
+    <title>Nvidia offers Amazon up to a year to pay for AI chips, FT reports</title>
+    <link>https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412</guid>
+    <pubDate>Tue, 15 Dec 2026 05:54:20 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>NVDA</category><category>AMZN</category>
+  </item>
+  <item>
+    <title>Top European utility stocks for 2027, according to JP Morgan</title>
+    <link>https://www.investing.com/news/stock-market-news/top-european-utility-stocks-for-2027-according-to-jp-morgan-5086434</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/top-european-utility-stocks-for-2027-according-to-jp-morgan-5086434</guid>
+    <pubDate>Tue, 15 Dec 2026 05:53:07 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>JPM</category>
+  </item>
+  <item>
+    <title>Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters</title>
+    <link>https://finance.yahoo.com/technology/ai/articles/nvidia-halts-china-shipments-ai-055304261.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/nvidia-halts-china-shipments-ai-055304261.html?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 05:53:04 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Investing.com-- Nvidia told Chinese customers it has halted shipments of artificial intelligence chips that comply with U.S. export restrictions, Reuters reported on Tuesday, citing two people familiar with the matter.</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Stock futures are slightly higher as investors await wholesale inflation report: Live updates</title>
+    <link>https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html</guid>
+    <pubDate>Tue, 15 Dec 2026 05:50:24 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.</description>
+    
+  </item>
+  <item>
+    <title>Equinix, Inc. Subsidiary Issues $750,000,000 of 6.300% Senior Notes due 2034</title>
+    <link>https://www.nasdaq.com/articles/equinix-inc-subsidiary-issues-750000000-6300-senior-notes-due-2034</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/equinix-inc-subsidiary-issues-750000000-6300-senior-notes-due-2034</guid>
+    <pubDate>Tue, 15 Dec 2026 05:49:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>On December 14, 2026, Equinix Europe 2 Financing Corporation LLC, an indirect, wholly-owned subsidiary of Equinix, Inc., issued and sold $750,000,000 aggregate principal amount of its 6.300% Senior Notes due 2034. The notes are fully…</description>
+    <category>EQIX</category>
+  </item>
+  <item>
+    <title>Natural Alternatives International, Inc. Reports Voting Results from Annual Meeting</title>
+    <link>https://www.nasdaq.com/articles/natural-alternatives-international-inc-reports-voting-results-annual-meeting</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/natural-alternatives-international-inc-reports-voting-results-annual-meeting</guid>
+    <pubDate>Tue, 15 Dec 2026 05:49:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>Natural Alternatives International, Inc. held its Annual Meeting of Stockholders on December 11, 2026, where stockholders voted on two proposals. Laura Kay Matherly was elected as a Class III director to serve until the next annual…</description>
+    
+  </item>
+  <item>
+    <title>New England Realty Associates Limited Partnership Receives Preliminary Acquisition Proposal</title>
+    <link>https://www.nasdaq.com/articles/new-england-realty-associates-limited-partnership-receives-preliminary-acquisition</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/new-england-realty-associates-limited-partnership-receives-preliminary-acquisition</guid>
+    <pubDate>Tue, 15 Dec 2026 05:48:40 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>On December 10, 2026, the Board of Directors of New Real, Inc., the general partner of New England Realty Associates Limited Partnership, received a preliminary non-binding proposal letter from HBC Holdings, LLC, HJB 2009 Holdings, LLC,…</description>
+    
+  </item>
+  <item>
+    <title>Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks</title>
+    <link>https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Traders-Bet-on-a-Supply-Glut-Despite-Middle-East-Attacks.html</link>
+    <guid isPermaLink="false">https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Traders-Bet-on-a-Supply-Glut-Despite-Middle-East-Attacks.html</guid>
+    <pubDate>Tue, 15 Dec 2026 05:45:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
+    <description>Crude oil prices moved lower on Monday, extending a weakness caused by predictions of oversupply from investment banks and other forecasting outlets, including the International Energy Agency. Houthi attacks on Saudi Arabia, which saw…</description>
+    
+  </item>
+  <item>
+    <title>Preformed Line Products Company Announces Executive Retirements and Appointments</title>
+    <link>https://www.nasdaq.com/articles/preformed-line-products-company-announces-executive-retirements-and-appointments</link>
+    <guid isPermaLink="false">https://www.nasdaq.com/articles/preformed-line-products-company-announces-executive-retirements-and-appointments</guid>
+    <pubDate>Tue, 15 Dec 2026 05:38:41 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
+    <description>On December 9, 2026, John M. Hofstetter, Executive Vice President - U.S. Operations of Preformed Line Products Company, retired from the Company with an effective date of December 31, 2026. Concurrently, the Board of Directors of the…</description>
+    
+  </item>
+  <item>
+    <title>Nvidia shares erase all gains since Jensen Huang returned as CEO</title>
+    <link>https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html</guid>
+    <pubDate>Tue, 15 Dec 2026 05:37:05 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Jefferies names top European catering and hotels stocks</title>
+    <link>https://www.investing.com/news/stock-market-news/jefferies-names-top-european-catering-and-hotels-stocks-5086429</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/jefferies-names-top-european-catering-and-hotels-stocks-5086429</guid>
+    <pubDate>Tue, 15 Dec 2026 05:36:38 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further</title>
+    <link>https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html</guid>
+    <pubDate>Tue, 15 Dec 2026 05:34:32 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>The countries have a trade &quot;truce&quot; that had been extended through Jan. 10, though that date is fast approaching.</description>
+    
+  </item>
+  <item>
+    <title>Australia stocks lower at close of trade; S&amp;P/ASX 200 down 0.31%</title>
+    <link>https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-031-5086418</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-031-5086418</guid>
+    <pubDate>Tue, 15 Dec 2026 05:30:04 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>ASX</category>
+  </item>
+  <item>
+    <title>Jensen Huang Reportedly Sits Out Trump’s Mar-a-Lago Dinner While Elon Musk, Tim Cook, Altman May Attend</title>
+    <link>https://finance.yahoo.com/technology/articles/jensen-huang-reportedly-sits-trump-052836649.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/articles/jensen-huang-reportedly-sits-trump-052836649.html?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 05:28:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>President Donald Trump is hosting some of the technology industry’s most influential executives at an exclusive Mar-a-Lago dinner during the Group of 20 summit, but Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang is reportedly not among the…</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Australia’s APA Group shares fall after $744 mln equity raising</title>
+    <link>https://www.investing.com/news/stock-market-news/australias-apa-group-shares-fall-after-744-mln-equity-raising-5086415</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/australias-apa-group-shares-fall-after-744-mln-equity-raising-5086415</guid>
+    <pubDate>Tue, 15 Dec 2026 05:19:57 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>S&amp;P 500 Echoes Tariff Tantrum and 2018 Sell-Off: Boom or Bust Next?</title>
+    <link>https://beincrypto.com/sp-500-tariff-tantrum-2018-echo/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</link>
+    <guid isPermaLink="false">https://beincrypto.com/sp-500-tariff-tantrum-2018-echo/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 05:17:52 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The S&amp;P 500 echoes 2018 and 2025 selloffs. Jurrien Timmer&#x27;s chart maps where a boom or dot-com bust could lead.</description>
+    <category>SPY</category>
+  </item>
+  <item>
+    <title>Magnite Sees Flat DV+ in 2027, With Google Remedies and OpenAI as Potential Upside</title>
+    <link>https://www.marketbeat.com/instant-alerts/event-magnite-sees-flat-dv-in-2027-with-google-remedies-and-openai-as-potential-upside-2026-12-14/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.marketbeat.com/instant-alerts/event-magnite-sees-flat-dv-in-2027-with-google-remedies-and-openai-as-potential-upside-2026-12-14/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 05:12:18 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Magnite (NASDAQ:MGNI) expects its display, video and other advertising business to remain roughly flat in 2027, even as growth in mobile apps offsets a decline in open-web advertising, a company executive said at an investor event…</description>
+    <category>GOOGL</category>
+  </item>
+  <item>
+    <title>Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.</title>
+    <link>https://www.fool.com/investing/2026/12/14/microsoft-stock-just-fell-20-from-its-record-high-for-the-15th-time-since-1986-history-says-what-came-next/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/14/microsoft-stock-just-fell-20-from-its-record-high-for-the-15th-time-since-1986-history-says-what-came-next/?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 05:07:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The software giant&#x27;s best rebounds came before 2000, and its last three drops this size went very differently.</description>
+    <category>MSFT</category>
+  </item>
+  <item>
+    <title>Trump touts $500 billion India trade deal as &#x27;one of the biggest ever.&#x27; Here are 3 big takeaways</title>
+    <link>https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html</guid>
+    <pubDate>Tue, 15 Dec 2026 05:03:54 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Despite the enthusiastic announcements from both sides, details around the deal are scant.</description>
+    
+  </item>
+  <item>
+    <title>Satya Nadella&#x27;s Microsoft outage hit 51,000 IndiGo flyers</title>
+    <link>https://www.thestreet.com/travel/satya-nadellas-microsoft-outage-hit-51000-indigo-flyers?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.thestreet.com/travel/satya-nadellas-microsoft-outage-hit-51000-indigo-flyers?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 05:03:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>India’s largest airline canceled 287 flights after a Microsoft cloud failure. It’s the second big Microsoft outage in about a month.</description>
+    <category>MSFT</category>
+  </item>
+  <item>
+    <title>CNBC&#x27;s The China Connection newsletter: Trump and Xi haven&#x27;t solved the rare earths problem</title>
+    <link>https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html</guid>
+    <pubDate>Tue, 15 Dec 2026 04:43:03 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>China&#x27;s exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.</description>
+    
+  </item>
+  <item>
+    <title>SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal</title>
+    <link>https://finance.yahoo.com/technology/articles/spacex-faces-fresh-competition-ex-043006534.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/articles/spacex-faces-fresh-competition-ex-043006534.html?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 04:30:06 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Quick Read Amazon ordered 28 launches from Eric Schmidt’s Relativity Space as it races to build its satellite internet network and compete with SpaceX. With SpaceX prioritizing its own Starlink launches, Relativity and Rocket Lab are…</description>
+    <category>GOOGL</category><category>AMZN</category><category>SPCX</category><category>RKLB</category>
+  </item>
+  <item>
+    <title>A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio</title>
+    <link>https://247wallst.com/personal-finance/2026/12/14/a-64-year-old-retiree-went-into-2008-with-15-of-her-500000-in-gold-stocks-fell-37-her-gold-rose-and-she-finished-31298-ahead-of-an-all-stock-portfolio/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://247wallst.com/personal-finance/2026/12/14/a-64-year-old-retiree-went-into-2008-with-15-of-her-500000-in-gold-stocks-fell-37-her-gold-rose-and-she-finished-31298-ahead-of-an-all-stock-portfolio/?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 04:23:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>A 64-year-old retiree went into 2008 with 15% of her $500,000 in gold. Stocks fell 37%, her gold rose 4.9%, and she finished $31,298 ahead of an all-stock portfolio.</description>
+    
+  </item>
+  <item>
+    <title>Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead)</title>
+    <link>https://www.fool.com/investing/2026/12/14/prediction-nvidia-stock-could-go-parabolic-in-2027-but-it-has-nothing-to-do-with-artificial-intelligence-ai-hint-watch-this-other-metric-instead/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/14/prediction-nvidia-stock-could-go-parabolic-in-2027-but-it-has-nothing-to-do-with-artificial-intelligence-ai-hint-watch-this-other-metric-instead/?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 04:20:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Nvidia&#x27;s stock buyback program and explosive earnings growth could be the overlooked catalysts that send shares soaring in 2027.</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Elon Musk loves Reality View, but the feature he promised is late</title>
+    <link>https://www.thestreet.com/automotive/elon-musk-loves-reality-view-but-the-feature-he-promised-is-late?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.thestreet.com/automotive/elon-musk-loves-reality-view-but-the-feature-he-promised-is-late?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 04:07:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Musk’s latest post praises Tesla’s new driving screen. Owners still can’t steer with it.</description>
     <category>TSLA</category>
   </item>
   <item>
-    <title>Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump</title>
-    <link>https://finance.yahoo.com/m/ebb3e580-feb6-3f92-88bb-f6abd82eef85/tesla-sets-up-supercharger.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/m/ebb3e580-feb6-3f92-88bb-f6abd82eef85/tesla-sets-up-supercharger.html?.tsrc=rss</guid>
-    <pubDate>Mon, 14 Dec 2026 21:01:58 +0000</pubDate>
+    <title>‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks, SpaceX Privileges</title>
+    <link>https://finance.yahoo.com/economy/policy/articles/things-review-texas-democrats-reportedly-040504038.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/economy/policy/articles/things-review-texas-democrats-reportedly-040504038.html?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 04:05:04 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Tesla opened two new Supercharger stations in Austin, Texas reserved for robotaxis. The stock jumped about 4.5% on Monday, brushing off last weeks slump after calling off the SpaceX merger.</description>
+    <description>Elon Musk’s companies Tesla Inc. (NASDAQ:TSLA) and Space Exploration Technologies Corp. (NASDAQ:SPCX) could face tougher scrutiny in Texas. Texas Democrats Target Musk’s Corporate Benefits According to a Reuters review of state records,…</description>
     <category>TSLA</category><category>SPCX</category>
   </item>
   <item>
-    <title>‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?</title>
-    <link>https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 14 Dec 2026 21:01:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”</description>
+    <title>OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO</title>
+    <link>https://finance.yahoo.com/media-advertising/articles/openai-taps-chinese-ad-firms-040003128.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/media-advertising/articles/openai-taps-chinese-ad-firms-040003128.html?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 04:00:03 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>OpenAI has begun tapping Chinese advertising firms in an effort to boost revenue ahead of a closely watched stock market debut next year.</description>
     
   </item>
   <item>
-    <title>CNBC Points Pro: Which Bilt housing rewards option is best for me?</title>
-    <link>https://www.cnbc.com/select/which-bilt-housing-rewards-option-is-best-for-me/</link>
-    <guid isPermaLink="false">https://www.cnbc.com/select/which-bilt-housing-rewards-option-is-best-for-me/</guid>
-    <pubDate>Mon, 14 Dec 2026 21:00:32 +0000</pubDate>
+    <title>Australia Hit by Wave of Cyberattacks</title>
+    <link>https://finance.yahoo.com/video/australia-hit-wave-cyberattacks-035800321.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/video/australia-hit-wave-cyberattacks-035800321.html?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 03:58:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Australia is grappling with a series of cyberattacks, crippling operations everywhere from banks to supermarkets during a key holiday season. Bloomberg&#x27;s Karen Leigh and Michael Heath, along with Queensland University of Technology…</description>
+    
+  </item>
+  <item>
+    <title>Coca-Cola Has Raised Its Dividend 64 Years in a Row. Here&#x27;s Where I Think the Payout Will Be in 5 Years.</title>
+    <link>https://www.fool.com/investing/2026/12/14/coca-cola-has-raised-its-dividend-64-years-in-a-row-here-s-where-i-think-the-payout-will-be-in-5-years/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/14/coca-cola-has-raised-its-dividend-64-years-in-a-row-here-s-where-i-think-the-payout-will-be-in-5-years/?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 03:33:01 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The streak looks safe, but the size of the next five raises is what matters to anyone buying today.</description>
+    <category>KO</category>
+  </item>
+  <item>
+    <title>Asia stocks fall as chipmakers slide, AI concerns outweigh Oracle beat</title>
+    <link>https://finance.yahoo.com/markets/stocks/articles/asia-stocks-fall-chipmakers-slide-033148654.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/asia-stocks-fall-chipmakers-slide-033148654.html?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 03:31:48 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Investing.com-- Asian share markets fell on Tuesday with semiconductor stocks leading declines, as persistent concerns over artificial intelligence valuations and spending weighed on investor sentiment, offsetting a positive earnings…</description>
+    <category>ORCL</category>
+  </item>
+  <item>
+    <title>China&#x27;s economy shows continued weakness in November as key economic indicators disappoint</title>
+    <link>https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html</guid>
+    <pubDate>Tue, 15 Dec 2026 03:30:00 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>If you&#x27;re approved for a Bilt card before January 2027, you&#x27;ll have two options for earning housing rewards. Here&#x27;s how to pick the right one.</description>
+    <description>China&#x27;s investment slump continued in November, with key economic indicators faring worse than expected in the world&#x27;s second largest economy.</description>
     
   </item>
   <item>
-    <title>CISA installed partially-untested cybersecurity tools at 96 agencies, watchdog finds</title>
-    <link>https://www.defenseone.com/threats/2026/12/cisa-test-cybersecurity-tools/417777/</link>
-    <guid isPermaLink="false">https://www.defenseone.com/threats/2026/12/cisa-test-cybersecurity-tools/417777/</guid>
-    <pubDate>Mon, 14 Dec 2026 21:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Defense One</source>
-    <description>DHS&#x27;s inspector general said this risks &quot;leaving critical systems vulnerable&quot; and &quot;requiring costly corrective actions.&quot;</description>
-    
+    <title>Dow Jones Futures: S&amp;P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings</title>
+    <link>https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 03:26:11 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Dow Jones Futures: The S&amp;P 500, Nasdaq and Nvidia stock sold off Monday, while Anthropic, SpaceX and Tesla rallied.</description>
+    <category>NVDA</category><category>ORCL</category><category>TSLA</category><category>SPCX</category><category>SPY</category><category>DJI</category>
   </item>
   <item>
-    <title>Who Owns Serica, the £2.8 Billon Buyer of BP’s North Sea Business?</title>
-    <link>https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html</link>
-    <guid isPermaLink="false">https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html</guid>
-    <pubDate>Mon, 14 Dec 2026 21:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
-    <description>After six decades of oil-rich history drilling in the North Sea, BP has announced plans to sell up and move out of the waters with which it was once synonymous. Serica Energy will pay almost £3bn to take the place of one of the FTSE…</description>
-    <category>BP</category>
+    <title>Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company</title>
+    <link>https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-trims-nvda-stock-for-second-week-doubles-down-on-this-gene-editing-company/cN5UF8lRaG4?.tsrc=rss</link>
+    <guid isPermaLink="false">https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-trims-nvda-stock-for-second-week-doubles-down-on-this-gene-editing-company/cN5UF8lRaG4?.tsrc=rss</guid>
+    <pubDate>Tue, 15 Dec 2026 03:25:04 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>ARK Investment Management sold 42,518 Nvidia shares worth $5.3 million, while buying 333,808 shares in Crispr Therapeutics AG worth $13.2 million on Monday.</description>
+    <category>NVDA</category>
   </item>
   <item>
-    <title>Legend Biotech Announces New CARVYKTI® Data at ASH 2026</title>
-    <link>https://www.nasdaq.com/articles/legend-biotech-announces-new-carvyktir-data-ash-2026</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/legend-biotech-announces-new-carvyktir-data-ash-2026</guid>
-    <pubDate>Mon, 14 Dec 2026 20:59:19 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>Legend Biotech Corporation announced new CARVYKTI data presented at the 68th American Society of Hematology Annual Meeting. Findings from studies including CARTITUDE-4 and CITADEL highlight efficacy, safety, and treatment optimization…</description>
-    
-  </item>
-  <item>
-    <title>Elutia Receives FDA Clearance for Unity (NXT-41) on Schedule</title>
-    <link>https://www.nasdaq.com/articles/elutia-receives-fda-clearance-unity-nxt-41-schedule</link>
-    <guid isPermaLink="false">https://www.nasdaq.com/articles/elutia-receives-fda-clearance-unity-nxt-41-schedule</guid>
-    <pubDate>Mon, 14 Dec 2026 20:59:18 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Nasdaq</source>
-    <description>Elutia Inc. announced that the U.S. Food and Drug Administration has granted 510(k) clearance for Unity, its engineered extracellular matrix and the foundation of NXT-41x, Elutia&#x27;s antibiotic-eluting surgical matrix for plastic and…</description>
+    <title>Read the email threatening to end the Lakers&#x27; TV deal</title>
+    <link>https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html</guid>
+    <pubDate>Tue, 15 Dec 2026 03:17:51 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.</description>
     
   </item>
 </channel>

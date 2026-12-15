@@ -875,8 +875,15 @@
    "date": "2026-12-14",
    "value": 55,
    "label": "Neutral",
-   "headlines": 259,
-   "avg7": 49.6,
+   "headlines": 295,
+   "avg7": 49.6
+  },
+  {
+   "date": "2026-12-15",
+   "value": 46,
+   "label": "Neutral",
+   "headlines": 138,
+   "avg7": 49.1,
    "window": "in the last 12 hours"
   }
  ]
