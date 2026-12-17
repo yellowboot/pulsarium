@@ -889,15 +889,15 @@
    "date": "2026-12-16",
    "value": 57,
    "label": "Leaning optimistic",
-   "headlines": 314,
+   "headlines": 315,
    "avg7": 50.4
   },
   {
    "date": "2026-12-17",
-   "value": 62,
+   "value": 56,
    "label": "Leaning optimistic",
-   "headlines": 108,
-   "avg7": 52.9,
+   "headlines": 94,
+   "avg7": 52.0,
    "window": "in the last 12 hours"
   }
  ]
