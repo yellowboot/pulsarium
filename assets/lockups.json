@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-18",
- "about": "Lock-ups of US IPOs that raised $1B+ (base deal) since 2025-11-18 whose lock-ups are still running (a company leaves once all its shares are free), typed by hand from each final prospectus (424B4) and later filings. A step's date is the FIRST day the shares may be sold (a 'period ending N days after the prospectus' frees them on the next trading day). pct = share of all shares outstanding after the IPO.",
+ "about": "Lock-ups of US IPOs that raised $1B+ (base deal) since 2025-11-18 (lock-ups that ended long ago are taken off), typed by hand from each final prospectus (424B4) and later filings. A step's date is the FIRST day the shares may be sold (a 'period ending N days after the prospectus' frees them on the next trading day). pct = share of all shares outstanding after the IPO.",
  "companies": [
   {
    "ticker": "SPCX",
@@ -224,6 +224,97 @@
     }
    ],
    "note": "Priced Nov 18, 2026 at $83, above the $70–78 range, with the offering upsized to 980M shares. Release dates and share counts (\"up to\") are from the final prospectus of Nov 18, 2026. Steps tied to results get their dates once Anthropic announces its report days."
+  },
+  {
+   "ticker": "CBRS",
+   "name": "Cerebras Systems",
+   "exchange": "Nasdaq",
+   "ipo_date": "2026-05-13",
+   "price": 185,
+   "raised": 5550000000,
+   "outstanding": 219610345,
+   "sec": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
+   "steps": [
+    {
+     "date": "2026-05-14",
+     "label": "7.5% for employees on the first trading day",
+     "kind": "time",
+     "shares": 2500000,
+     "pct": 1.1
+    },
+    {
+     "date": "2026-05-15",
+     "label": "Another 7.5% for employees (price test met)",
+     "kind": "price",
+     "shares": 2500000,
+     "pct": 1.1,
+     "trigger": "The first-day close of $311.07 was above the trigger of $246.05"
+    },
+    {
+     "date": "2026-06-25",
+     "label": "Release after the Q1 results",
+     "kind": "earnings",
+     "shares": 27700000,
+     "pct": 12.6
+    },
+    {
+     "date": "2026-08-14",
+     "label": "Release after the Q2 results",
+     "kind": "earnings",
+     "shares": 36400000,
+     "pct": 16.6
+    },
+    {
+     "date": "2026-08-19",
+     "label": "Scheduled release",
+     "kind": "time",
+     "shares": 14600000,
+     "pct": 6.7
+    },
+    {
+     "date": "2026-09-02",
+     "label": "Scheduled release",
+     "kind": "time",
+     "shares": 14600000,
+     "pct": 6.7
+    },
+    {
+     "date": "2026-09-16",
+     "label": "Scheduled release",
+     "kind": "time",
+     "shares": 14600000,
+     "pct": 6.7
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Scheduled release",
+     "kind": "time",
+     "shares": 19400000,
+     "pct": 8.8
+    },
+    {
+     "date": "2026-10-14",
+     "label": "Scheduled release",
+     "kind": "time",
+     "shares": 19400000,
+     "pct": 8.8
+    },
+    {
+     "date": "2026-10-28",
+     "label": "Scheduled release",
+     "kind": "time",
+     "shares": 19400000,
+     "pct": 8.8
+    },
+    {
+     "date": "2026-11-09",
+     "label": "Lock-up ends: all remaining shares",
+     "kind": "time",
+     "shares": null,
+     "pct": null,
+     "trigger": "180 days after the prospectus came before the Q3 results (Nov 12)"
+    }
+   ]
   },
   {
    "ticker": "CSQR",
