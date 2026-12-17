@@ -947,9 +947,9 @@ def lockup_calendar() -> dict:
         '<header class="page-head feature-head"><span class="eyebrow">IPO lock-ups · US listings that raised $1B+</span>'
         "<h1>Lock-up calendar</h1>"
         '<p class="lead">After an IPO, founders, employees and early investors usually promise not to sell for a while. '
-        "This calendar shows when those promises end for every US IPO of the past year that raised $1 billion or more: "
+        "This calendar shows the lock-ups still running for US IPOs that raised $1 billion or more: "
         "the date, the size and the exact terms from each company's prospectus.</p></header>"
-        f'<section class="lu" data-src="/assets/lockups.json?v=2">'
+        f'<section class="lu" data-src="/assets/lockups.json?v=3">'
         '<div hidden><div class="lu-sec-title"><h2>The calendar</h2><span>One row per IPO · a bigger padlock frees a bigger share</span></div>'
         f'<div class="panel lu-chart"><div class="lu-scroll"><div class="lu-grid"></div></div>{legend}'
         '<div class="lu-tip" role="tooltip"></div></div></div>'
@@ -966,7 +966,8 @@ def lockup_calendar() -> dict:
              "releases, but the date alone says nothing about where a stock goes next."),
         ])
         + steps("How this calendar is built", [
-            ("The list", "US IPOs priced since November 2025 that raised at least $1 billion before the over-allotment option."),
+            ("The list", "US IPOs priced since November 2025 that raised at least $1 billion before the over-allotment option. "
+             "A company leaves the list once all its shares are free."),
             ("The terms", "Read by hand from each company's final prospectus (Form 424B4) on SEC EDGAR, plus later filings for "
              "early releases and waivers. Every card links to its source."),
             ("The dates", "A step tied to an earnings report gets its date once the company announces when it reports; until "
@@ -980,8 +981,8 @@ def lockup_calendar() -> dict:
     dataset = {
         "@context": "https://schema.org", "@type": "Dataset",
         "name": "IPO lock-up expiration calendar: US IPOs that raised $1 billion or more",
-        "description": "Lock-up release steps of every US IPO since November 2025 that raised at least $1 billion before the "
-                       "over-allotment option: for each step the first day the shares may be sold, the number of shares and "
+        "description": "Lock-up release steps of US IPOs since November 2025 that raised at least $1 billion before the "
+                       "over-allotment option, while their lock-ups run: for each step the first day the shares may be sold, the number of shares and "
                        "their share of the company, and the trigger, read from the final prospectus (Form 424B4) on SEC EDGAR.",
         "url": "https://pulsarium.finance/lock-up-calendar/",
         "keywords": ["IPO lock-up", "lock-up expiration", "lock-up calendar", "IPO"] + names_ld[:6],
@@ -996,7 +997,7 @@ def lockup_calendar() -> dict:
     return {
         "path": "/lock-up-calendar/", "crumb": "Lock-up calendar",
         "title": "IPO Lock-up Expiration Calendar: " + ", ".join(names_ld[:2]) + " & More",
-        "description": "When do IPO shares unlock? Lock-up expiration dates for every US IPO since late 2025 that raised $1B+ "
+        "description": "When do IPO shares unlock? Upcoming lock-up expiration dates for US IPOs since late 2025 that raised $1B+ "
                        "(" + ", ".join(names_ld[:4]) + "): each release, its size and the prospectus terms.",
         "body": body,
         "head": '<link rel="stylesheet" href="/assets/lockups.css?v=2">\n<script src="/assets/lockups.js?v=2" defer></script>\n'
