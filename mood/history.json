@@ -896,8 +896,15 @@
    "date": "2026-12-17",
    "value": 66,
    "label": "Leaning optimistic",
-   "headlines": 204,
-   "avg7": 53.4,
+   "headlines": 263,
+   "avg7": 53.4
+  },
+  {
+   "date": "2026-12-18",
+   "value": 70,
+   "label": "Optimistic",
+   "headlines": 105,
+   "avg7": 57.1,
    "window": "in the last 12 hours"
   }
  ]
