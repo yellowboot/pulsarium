@@ -908,10 +908,17 @@
   },
   {
    "date": "2026-12-19",
-   "value": 47,
+   "value": 48,
    "label": "Neutral",
-   "headlines": 27,
-   "avg7": 57.3,
+   "headlines": 52,
+   "avg7": 57.4
+  },
+  {
+   "date": "2026-12-20",
+   "value": 63,
+   "label": "Leaning optimistic",
+   "headlines": 22,
+   "avg7": 57.6,
    "window": "in the last 12 hours"
   }
  ]
