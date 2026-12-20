@@ -767,7 +767,7 @@ def why_pulsarium() -> dict:
 
 def earnings_season() -> dict:
     """Earnings reports since Oct 12, 2026 as one interactive picture (every refresh adds the new reports): assets/market-map.js draws it from
-    assets/season-q3-2026.js (a dated snapshot, Oct 12 - Dec 11, 2026, refreshed by hand); the figures in the text are the same snapshot."""
+    assets/season-q3-2026.js (a dated snapshot, Oct 12 - Dec 18, 2026, refreshed by hand); the figures in the text are the same snapshot."""
     def chips(attr: str, items: list) -> str:
         return "".join(f'<button type="button" class="chip" {attr}="{value}">{esc(label)}</button>' for value, label in items)
     picture = f"""<section class="panel market-map mm-full" data-season="full" aria-label="Interactive picture of earnings reports since October 12, 2026" hidden>
@@ -779,25 +779,25 @@ def earnings_season() -> dict:
       <div class="mm-group"><span>Highlight</span><div class="mm-controls" role="group" aria-label="Which companies are lit">{chips("data-season-filter", [("all", "All"), ("beatfell", "Beat and fell"), ("move10", "Moved 10%+"), ("giants", "The six giants")])}</div></div>
     </div>
   </div>
-  <p class="mm-note">Up = the stock rose, down = it fell. The thicker the line, the larger the company. Reports from Oct 12 to Dec 11, 2026.</p>
+  <p class="mm-note">Up = the stock rose, down = it fell. The thicker the line, the larger the company. Reports from Oct 12 to Dec 18, 2026.</p>
 </section>"""
     body = (
         '<header class="page-head feature-head"><span class="eyebrow">Earnings reports · since&nbsp;Oct&nbsp;12</span>'
-        "<h1>839 stocks on the day after their earnings reports</h1>"
+        "<h1>852 stocks on the day after their earnings reports</h1>"
         '<p class="lead">One line is one company worth $10 billion or more. It points up if the stock rose on its first '
         "trading day after the report and down if it fell. Regroup the lines by date, by result or by sector, and point at "
         "any line to see the company.</p></header>"
         + picture
         + features("What the season showed", [
-            ("53% rose, 47% fell", "Of 839 companies worth $10 billion or more, 443 closed higher on the first trading day after their report and 393 closed lower."),
-            ("A beat was almost a coin flip", "655 of 836 companies beat profit forecasts. 361 of them rose and 291 fell anyway. Of the 150 that missed, 65 rose."),
-            ("The six giants all fell", "Apple, Microsoft, Alphabet, Amazon, Meta and Tesla each closed lower the day after reporting. Of 65 companies worth $200 billion or more, 40% rose."),
-            ("Staples and energy took it hardest", "75% of consumer staples companies and 62% of energy companies fell; in technology, 55%. Utilities did best: 61% rose. Sectors as labelled by Nasdaq."),
+            ("53% rose, 47% fell", "Of 852 companies worth $10 billion or more, 450 closed higher on the first trading day after their report and 399 closed lower."),
+            ("A beat was almost a coin flip", "665 of 849 companies beat profit forecasts. 367 of them rose and 295 fell anyway. Of the 152 that missed, 66 rose."),
+            ("The six giants all fell", "Apple, Microsoft, Alphabet, Amazon, Meta and Tesla each closed lower the day after reporting. Of 67 companies worth $200 billion or more, 37% rose."),
+            ("Staples and energy took it hardest", "71% of consumer staples companies and 62% of energy companies fell; in technology, 55%. Utilities did best: 61% rose. Sectors as labelled by Nasdaq."),
             ("One in six moved 10% or more", "The biggest one-day moves: JFrog +35.3%, Glaukos +33.6%, AppLovin +31.0%; Reddit −29.2%, Intel −28.6%, ServiceNow −26.9%."),
-            ("The market over the same weeks", "The S&amp;P 500 fell 9.5% between October 12 and December 11, 2026. Nvidia beat forecasts on November 17 and fell 2.9% the next day."),
+            ("The market over the same weeks", "The S&amp;P 500 fell 6.5% between October 12 and December 18, 2026. Nvidia beat forecasts on November 17 and fell 2.9% the next day."),
         ])
         + steps("How it was counted", [
-            ("The reports", "4,572 earnings reports on Nasdaq's public earnings calendar between October 12 and December 11, 2026. The picture shows the 839 companies worth $10 billion or more with a known release time."),
+            ("The reports", "4,638 earnings reports on Nasdaq's public earnings calendar between October 12 and December 18, 2026. The picture shows the 852 companies worth $10 billion or more with a known release time."),
             ("The move", "Close to close on the first trading day after the report: the same day for a report before the open, the next day for a report after the close."),
             ("Beat or missed", "Reported profit per share against the published forecast, as listed in public earnings calendars. This page is a dated snapshot and is not investment advice."),
         ])
@@ -805,12 +805,12 @@ def earnings_season() -> dict:
     )
     return {
         "path": "/earnings-season/", "crumb": "Earnings season",
-        "title": "Earnings Season in One Picture — 839 Stocks After Their Reports",
-        "description": "An interactive picture of earnings reports since October 12, 2026: 839 companies worth $10 billion or more, "
+        "title": "Earnings Season in One Picture — 852 Stocks After Their Reports",
+        "description": "An interactive picture of earnings reports since October 12, 2026: 852 companies worth $10 billion or more, "
                        "each stock's move on the first trading day after its report. 78% beat forecasts; 44% of those fell.",
         "body": body,
         "head": '<link rel="stylesheet" href="/assets/market-map.css?v=5">\n'
-                '<script src="/assets/season-q3-2026.js?v=5" defer></script>\n<script src="/assets/market-map.js?v=5" defer></script>\n',
+                '<script src="/assets/season-q3-2026.js?v=6" defer></script>\n<script src="/assets/market-map.js?v=5" defer></script>\n',
     }
 
 
