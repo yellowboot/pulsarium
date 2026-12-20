@@ -6,19 +6,19 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 20.12.2026 03:37
-20 of 80 news items unmatched this run
+Generated: 20.12.2026 15:17
+19 of 80 news items unmatched this run
 
-- [Yahoo Finance] Why Pasqal Holding Stock Soared 54.1% This Week
-- [Yahoo Finance] Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI
-- [Yahoo Finance] Fluence Energy (FLNC) Rockets 31% Higher In Just 5 Days. Here’s What Happened
-- [Yahoo Finance] Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts.
-- [Investing.com] Russia stocks lower at close of trade; MOEX Russia Index unchanged
-- [Investing.com] Vietjet to take 14 new planes including first A330neo jets
+- [Yahoo Finance] Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027
+- [CNBC] Airlines bet on the rich like never before to fuel profits for years to come
+- [CNBC] Running shoes are booming. Wall Street isn't sold
+- [MarketWatch] Stocks just surged out of correction territory — why that’s actually bad news for the bulls
+- [Investing.com] Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29%
+- [Investing.com] OpenAI faces harsher demands from lenders, FT reports
+- [Investing.com] Street Calls of the Week
 - [MarketWatch] Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA
 - [CNBC] How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI
 - [OilPrice.com] Australia’s Largest Untapped Gas Resource Faces a Funding Crunch
-- [CNBC] Anthropic expands Claude safeguards on AI research
 - [CNBC] Anthropic soars 12% to close above $2 trillion market cap for the first time
 - [CNBC] Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound
 - [Defense One] Pentagon’s promises, Congress' inaction have arms makers in limbo
@@ -27,5 +27,4 @@ Generated: 20.12.2026 03:37
 - [Mining.com] Alberta proposes two-year lithium royalty holiday
 - [Mining.com] Wheaton’s Gold X2 deal opens door to $500 million stream
 - [OilPrice.com] Houthis Claim Attacks on Two Saudi Oil Refineries
-- [CNBC] Airlines bet on the rich like never before to fuel profits for years to come
 - [Mining.com] Radiation near Congo cobalt mines exceeds legal limits
