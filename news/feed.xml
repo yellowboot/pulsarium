@@ -6,23 +6,374 @@
   <atom:link href="https://pulsarium.finance/news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Stock market headlines from public sources, tagged by ticker and sector.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 21 Dec 2026 20:37:54 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 21:37:40 +0000</lastBuildDate>
   <item>
-    <title>Stocks rise to start holiday week as tech shares continue comeback: Live updates</title>
+    <title>House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout</title>
+    <link>https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html</guid>
+    <pubDate>Mon, 21 Dec 2026 21:34:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Amid Nvidia CEO Jensen Huang&#x27;s scandal, lawmakers renewed a push to crack down on China&#x27;s access to advanced AI chips.</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers</title>
+    <link>https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories</guid>
+    <pubDate>Mon, 21 Dec 2026 21:32:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>A joint venture between AT&amp;T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.</description>
+    <category>SPCX</category><category>T</category><category>VZ</category><category>TMUS</category><category>ASTS</category>
+  </item>
+  <item>
+    <title>Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches</title>
+    <link>https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories</guid>
+    <pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.</description>
+    <category>GOOGL</category>
+  </item>
+  <item>
+    <title>Freight sector outlook for 2027: XPO, CSX, and rail stocks after the cycle turn</title>
+    <link>https://finance.yahoo.com/markets/stocks/articles/freight-sector-outlook-2027-xpo-212617160.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/freight-sector-outlook-2027-xpo-212617160.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:26:17 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Investing.com -- The freight market has moved from a late downcycle to early recovery, and the consensus view is that 2027 is the year this matures. Jefferies says transport stocks rose 24% through November 2026, against 7% for the S&amp;P…</description>
+    <category>CSX</category><category>XPO</category>
+  </item>
+  <item>
+    <title>Ero Copper faces extended Brazil mine shutdown</title>
+    <link>https://www.mining.com/ero-copper-faces-extended-brazil-mine-shutdown/</link>
+    <guid isPermaLink="false">https://www.mining.com/ero-copper-faces-extended-brazil-mine-shutdown/</guid>
+    <pubDate>Mon, 21 Dec 2026 21:26:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Mining.com</source>
+    <description>The shutdown, now approaching four weeks, threatens to derail production growth at one of Ero’s key assets.</description>
+    
+  </item>
+  <item>
+    <title>Anthropic vs. Palantir: Which Valuation Is Harder to Justify?</title>
+    <link>https://www.fool.com/investing/2026/12/21/anthropic-vs-palantir-which-valuation-is-harder-to-justify/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/21/anthropic-vs-palantir-which-valuation-is-harder-to-justify/?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:25:01 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Which of these hypergrowth stocks has a more sustainable valuation?</description>
+    <category>PLTR</category>
+  </item>
+  <item>
+    <title>Senate Democrat Cantwell raises concerns about proposed US railroad merger</title>
+    <link>https://www.investing.com/news/stock-market-news/senate-democrat-cantwell-raises-concerns-about-proposed-us-railroad-merger-5098931</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/senate-democrat-cantwell-raises-concerns-about-proposed-us-railroad-merger-5098931</guid>
+    <pubDate>Mon, 21 Dec 2026 21:24:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>SpaceX launches 16th Starship, aiming for first ’tower-catch’ of entire vehicle</title>
+    <link>https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905</guid>
+    <pubDate>Mon, 21 Dec 2026 21:24:20 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>SPCX</category>
+  </item>
+  <item>
+    <title>Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor</title>
+    <link>https://finance.yahoo.com/markets/stocks/articles/cantor-fitzgerald-downgrades-four-ai-212100044.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/cantor-fitzgerald-downgrades-four-ai-212100044.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:21:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Investing.com -- On Monday, Dec 21, 2026, Cantor Fitzgerald downgraded four AI-infrastructure names in one morning. The cause was financing and execution risk at each company, not a market-wide AI sell-off. The S&amp;P 500 has gained 0.6%…</description>
+    <category>SPY</category>
+  </item>
+  <item>
+    <title>Why I’m Bearish on Anthropic (ANT) Despite Claude’s Growth</title>
+    <link>https://finance.yahoo.com/technology/ai/articles/why-m-bearish-anthropic-ant-212100671.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/why-m-bearish-anthropic-ant-212100671.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:21:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>I’m Bearish on Anthropic (ANT) despite Claude’s growth because I think investors are overly optimistic about how profitable the company can ultimately become. To see why, consider that Claude’s developer grew revenue nearly 47% from Q2…</description>
+    
+  </item>
+  <item>
+    <title>S&amp;P 500 rises for a fourth session as tech stocks extend rally</title>
     <link>https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html</link>
     <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html</guid>
-    <pubDate>Mon, 21 Dec 2026 20:35:34 +0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 21:20:45 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
     <description>The moves kicked off a holiday-shortened trading week after all the major averages rallied in the final three days of last week.</description>
+    <category>SPY</category>
+  </item>
+  <item>
+    <title>Russia stocks lower at close of trade; MOEX Russia Index down 2.02%</title>
+    <link>https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-202-5098908</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-202-5098908</guid>
+    <pubDate>Mon, 21 Dec 2026 21:20:03 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>How major US stock indexes fared Monday 12/21/2026</title>
+    <link>https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:18:54 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>stocks rose again and tacked more onto their big rally from the end of last week.7% Monday for its fourth straight gain, which is its longest winning streak since it set its record in early October.</description>
+    
+  </item>
+  <item>
+    <title>FTC suing Roblox for misleading parents on child safety</title>
+    <link>https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903</guid>
+    <pubDate>Mon, 21 Dec 2026 21:18:43 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>RBLX</category>
+  </item>
+  <item>
+    <title>Amazon&#x27;s nuclear deal lights up Vistra and X-Energy stocks</title>
+    <link>https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:16:24 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Amazon bankrolls early work on 12 small reactors in Pennsylvania.</description>
+    <category>AMZN</category><category>VST</category>
+  </item>
+  <item>
+    <title>TSX closes green despite gold slump as investors await U.S. inflation data</title>
+    <link>https://www.investing.com/news/stock-market-news/tsx-futures-advance-amid-base-metals-strength-us-inflation-data-awaited-5098383</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/tsx-futures-advance-amid-base-metals-strength-us-inflation-data-awaited-5098383</guid>
+    <pubDate>Mon, 21 Dec 2026 21:16:09 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Stock markets rise on AI bounceback as US mulls export controls</title>
+    <link>https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:13:54 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Stock markets rose Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility, while investors brushed off US moves to restrict chip exports.&quot;Last week&#x27;s moves demonstrated again how AI sentiment…</description>
+    
+  </item>
+  <item>
+    <title>Congress passes bill to ban prediction market event contracts on terrorism, death, war &amp; military operations</title>
+    <link>https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html</guid>
+    <pubDate>Mon, 21 Dec 2026 21:13:10 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.</description>
+    
+  </item>
+  <item>
+    <title>US Justice Department sues to shut down Rhode Island supervised drug use center</title>
+    <link>https://www.investing.com/news/stock-market-news/us-justice-department-sues-to-shut-down-rhode-island-supervised-drug-use-center-5098853</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/us-justice-department-sues-to-shut-down-rhode-island-supervised-drug-use-center-5098853</guid>
+    <pubDate>Mon, 21 Dec 2026 21:12:38 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations</title>
+    <link>https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-211008547.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-211008547.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:10:08 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The Morning Bull - Australian Market Morning Update Tuesday, 22 Dec 2026 Australian shares are set for a mildly positive open, with sentiment anchored to the global rates story rather than local headlines. The key driver is a firm US…</description>
+    <category>FED</category><category>ASX</category>
+  </item>
+  <item>
+    <title>Stocks close higher to start the holiday week</title>
+    <link>https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:09:43 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Stocks close higher Monday, kicking off the holiday-shortened trading week on a positive note as Wall Street&#x27;s Santa Claus rally gains momentum. Yahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras…</description>
+    
+  </item>
+  <item>
+    <title>Wall Street ends higher, kicking off penultimate week of 2026 on a positive note</title>
+    <link>https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353</guid>
+    <pubDate>Mon, 21 Dec 2026 21:08:32 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays</title>
+    <link>https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html</guid>
+    <pubDate>Mon, 21 Dec 2026 21:07:17 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.</description>
+    <category>UST10Y</category>
+  </item>
+  <item>
+    <title>Wall St posts fourth day of gains as Alphabet, Meta climb</title>
+    <link>https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760</guid>
+    <pubDate>Mon, 21 Dec 2026 21:06:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    <category>GOOGL</category><category>META</category>
+  </item>
+  <item>
+    <title>“Not Yet a Leading Model”: Musk Pours Cold Water on Grok 4.8 Before It Even Releases</title>
+    <link>https://www.tikr.com/blog/not-yet-a-leading-model-musk-pours-cold-water-on-grok-4-8-before-it-even-releases?ref=yahoofinance&amp;tlnk=yf-261221-qjf42685&amp;.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.tikr.com/blog/not-yet-a-leading-model-musk-pours-cold-water-on-grok-4-8-before-it-even-releases?ref=yahoofinance&amp;tlnk=yf-261221-qjf42685&amp;.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:06:29 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Key TakeawaysOn Dec. 17, Elon Musk said Grok 4.</description>
+    
+  </item>
+  <item>
+    <title>Jensen Huang Tells Nvidia ‘I Let You Down,’ But is Also “All In”</title>
+    <link>https://app.moby.co/home/news/news-jensen-huang-tells-nvidia-i-let-you-down-but-is-also-all-in?utm_source=yahoo_finance&amp;utm_medium=rss&amp;.tsrc=rss</link>
+    <guid isPermaLink="false">https://app.moby.co/home/news/news-jensen-huang-tells-nvidia-i-let-you-down-but-is-also-all-in?utm_source=yahoo_finance&amp;utm_medium=rss&amp;.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:05:05 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>His apology to staff runs 7 sentences before the memo moves on to Vera Rubin</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Tech Stocks Rebound For the Fourth Straight Session. Markets Rose Again.</title>
+    <link>https://www.ibtimes.com/stocks-rise-bank-america-oversold-signal-ai-risks-3811156?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.ibtimes.com/stocks-rise-bank-america-oversold-signal-ai-risks-3811156?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:05:01 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>U.S. stocks extended their late-December rebound, with the S&amp;P 500 outperforming as Bank of America identified an oversold signal, while AI and cybersecurity risks continued to concern investors.</description>
+    <category>BAC</category><category>SPY</category>
+  </item>
+  <item>
+    <title>$500 a Month in Tesla Stock Starting in January: Here&#x27;s What It Could Grow to in 10 Years</title>
+    <link>https://www.fool.com/investing/2026/12/21/500-a-month-in-tesla-stock-starting-in-january-heres-what-it-could-grow-to-in-10-years/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/21/500-a-month-in-tesla-stock-starting-in-january-heres-what-it-could-grow-to-in-10-years/?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:05:01 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Gradually investing in Tesla through dollar-cost averaging could help smooth volatility, but it’s unclear whether the EV maker’s growth pivot will yield strong, satisfactory, or weak returns.</description>
+    <category>TSLA</category>
+  </item>
+  <item>
+    <title>SpaceX shares hit Trump Accounts on Monday, earlier than expected</title>
+    <link>https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html</guid>
+    <pubDate>Mon, 21 Dec 2026 21:04:44 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Trump Account holders have started to receive the first widespread distribution of SpaceX shares.</description>
+    <category>SPCX</category>
+  </item>
+  <item>
+    <title>The Santa Claus Rally Arrived Early. What History Says Comes Next.</title>
+    <link>https://www.fool.com/investing/2026/12/21/santa-claus-rally-arrived-early-what-history-says-comes-next/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/21/santa-claus-rally-arrived-early-what-history-says-comes-next/?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:04:23 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Stocks have started to rally heading into the new year.</description>
+    
+  </item>
+  <item>
+    <title>UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target</title>
+    <link>https://stocktwits.com/news-articles/markets/equity/uber-stock-faces-concerns-over-terminal-value-as-waymo-tesla-roll-out-robotaxis-faster-analyst-slashes-price-target/cNdQmMQRaES?.tsrc=rss</link>
+    <guid isPermaLink="false">https://stocktwits.com/news-articles/markets/equity/uber-stock-faces-concerns-over-terminal-value-as-waymo-tesla-roll-out-robotaxis-faster-analyst-slashes-price-target/cNdQmMQRaES?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:03:57 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Truist Securities cut its price target on the ride-hailing giant’s stock to $94 from $112.</description>
+    <category>TSLA</category><category>UBER</category><category>TFC</category>
+  </item>
+  <item>
+    <title>Sector Update: Energy Stocks Gain Monday</title>
+    <link>https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-210335088.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-210335088.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:03:35 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Energy stocks rose Monday with the NYSE Energy Sector Index advancing 1.6% and the State Street Ener</description>
+    <category>STT</category>
+  </item>
+  <item>
+    <title>Why Did Nvidia Bring Back Jensen Huang? Its Board Just Told Congress</title>
+    <link>https://247wallst.com/investing/2026/12/21/why-did-nvidia-bring-back-jensen-huang-its-board-just-told-congress/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://247wallst.com/investing/2026/12/21/why-did-nvidia-bring-back-jensen-huang-its-board-just-told-congress/?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:02:13 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>A private letter to one senator reveals what NVIDIA&#x27;s directors feared when their founder walked out. Now Washington wants more answers, and the board&#x27;s own reversal has left investors guessing what else was said behind closed doors.</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Tesla lands $40M state grant for $8B chipmaking expansion at Austin Gigafactory</title>
+    <link>https://finance.yahoo.com/technology/articles/tesla-lands-40m-state-grant-210000783.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/articles/tesla-lands-40m-state-grant-210000783.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 21:00:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Elon Musk and 1 Tesla Road (Getty, Google Maps)Elon Musk’s Tesla locked in public incentives to assist with its massive semiconductor research and fabrication facility, dubbed Giga Texas, that’s set to rise as an expansion of the…</description>
+    <category>GOOGL</category><category>TSLA</category>
+  </item>
+  <item>
+    <title>Pentagon lifts Yukon tungsten backing to $29.5 million</title>
+    <link>https://www.mining.com/pentagon-lifts-yukon-tungsten-backing-to-29-5-million/</link>
+    <guid isPermaLink="false">https://www.mining.com/pentagon-lifts-yukon-tungsten-backing-to-29-5-million/</guid>
+    <pubDate>Mon, 21 Dec 2026 21:00:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Mining.com</source>
+    <description>The new funding will support groundwater monitoring, geotechnical investigations and engineering design.</description>
+    
+  </item>
+  <item>
+    <title>Big Oil Resists Spending Spree Despite Record 2026 Windfall</title>
+    <link>https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html</link>
+    <guid isPermaLink="false">https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html</guid>
+    <pubDate>Mon, 21 Dec 2026 21:00:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
+    <description>The biggest international oil companies remain cautious about splurging the billions of dollars of extra cash they have amassed in 2026, one of the most turbulent years for global oil markets ever. ExxonMobil, Chevron, BP, Shell, and…</description>
+    <category>XOM</category><category>CVX</category><category>SHEL</category><category>BP</category>
+  </item>
+  <item>
+    <title>Update: US Equity Indexes Rise as Communication Services Offsets Declines in Chipmakers</title>
+    <link>https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-205914974.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-205914974.html?.tsrc=rss</guid>
+    <pubDate>Mon, 21 Dec 2026 20:59:14 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>(Updates with index/price moves and company NEWS from the first paragraph.) US equity indexes ros</description>
+    
+  </item>
+  <item>
+    <title>Which sector faces the clearest downside risk among US sectors in 2027?</title>
+    <link>https://www.investing.com/news/stock-market-news/which-sector-faces-the-clearest-downside-risk-among-us-sectors-in-2027-93CH-5098832</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/which-sector-faces-the-clearest-downside-risk-among-us-sectors-in-2027-93CH-5098832</guid>
+    <pubDate>Mon, 21 Dec 2026 20:57:49 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
     
   </item>
   <item>
     <title>Anthropic and OpenAI announce new models as safety debate intensifies</title>
     <link>https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html</link>
     <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html</guid>
-    <pubDate>Mon, 21 Dec 2026 20:32:30 +0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 20:57:21 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
     <description>The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.</description>
+    
+  </item>
+  <item>
+    <title>Software buyout targets for 2027: 12 US names that fit the take-private profile</title>
+    <link>https://www.investing.com/news/stock-market-news/software-buyout-targets-for-2027-12-us-names-that-fit-the-takeprivate-profile-93CH-5098831</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/software-buyout-targets-for-2027-12-us-names-that-fit-the-takeprivate-profile-93CH-5098831</guid>
+    <pubDate>Mon, 21 Dec 2026 20:56:29 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>California sues DraftKings, accuses it of running illegal sports gambling platform</title>
+    <link>https://www.cnbc.com/2026/12/21/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform.html</guid>
+    <pubDate>Mon, 21 Dec 2026 20:34:34 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>The lawsuit seeks a court order ending DraftKings&#x27; operation of daily fantasy sports games in California as well as financial penalties, restitution and more.</description>
     
   </item>
   <item>
@@ -33,6 +384,15 @@
     <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
     <description>Medical imaging diagnostics and remote patient monitoring lead demand for localized AI processing across hospitals, diagnostic centers and embedded and point-of-care devices, with North America the leading market.Dublin, Dec. 21, 2026…</description>
     <category>NVDA</category><category>GEHC</category>
+  </item>
+  <item>
+    <title>U.S. Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case</title>
+    <link>https://www.cnbc.com/2026/12/21/olympian-alleges-wrongful-prosecution-in-reflecting-pool-case.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/olympian-alleges-wrongful-prosecution-in-reflecting-pool-case.html</guid>
+    <pubDate>Mon, 21 Dec 2026 20:26:44 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>The pool&#x27;s troubled refurbishment created political headaches for Trump, who repeatedly sought to blame vandals for issues with the Reflecting Pool.</description>
+    
   </item>
   <item>
     <title>US lender Capital One to buy Cars.com in $993 million auto-finance push</title>
@@ -96,366 +456,6 @@
     <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
     <description>All AI glitter isn&#x27;t gold.</description>
     <category>META</category>
-  </item>
-  <item>
-    <title>Global AI Leaders Alliance Names the 2026 Top Global Enterprise AI Leaders at Its Annual Summit in New York</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/global-ai-leaders-alliance-names-201700314.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/global-ai-leaders-alliance-names-201700314.html?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:17:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>NEW YORK, December 21, 2026--2026 Top Global Enterprise AI Leaders List was announced by Global AI Leaders Alliance in NYC, recognising CIOs at worlds most AI mature organisations</description>
-    
-  </item>
-  <item>
-    <title>Some Oracle executives want to shrink workforce below 100,000, report says</title>
-    <link>https://www.investing.com/news/stock-market-news/some-oracle-executives-want-to-shrink-workforce-below-100000-report-says-5098781</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/some-oracle-executives-want-to-shrink-workforce-below-100000-report-says-5098781</guid>
-    <pubDate>Mon, 21 Dec 2026 20:12:27 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>ORCL</category>
-  </item>
-  <item>
-    <title>Musk Said Kids Would Get SpaceX Shares “a Few Days Before Christmas.” He Delivered. Holders Shouldn’t Expect It to Stop</title>
-    <link>https://www.tikr.com/blog/musk-said-kids-would-get-spacex-shares-a-few-days-before-christmas-he-delivered-holders-shouldnt-expect-it-to-stop?ref=yahoofinance&amp;tlnk=yf-261221-cc3vpv33&amp;.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.tikr.com/blog/musk-said-kids-would-get-spacex-shares-a-few-days-before-christmas-he-delivered-holders-shouldnt-expect-it-to-stop?ref=yahoofinance&amp;tlnk=yf-261221-cc3vpv33&amp;.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:11:55 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Key TakeawaysSpaceX shares started arriving in children’s Trump Accounts on Dec. 21, two per child: one from SpaceX and one from Elon Musk.</description>
-    <category>SPCX</category>
-  </item>
-  <item>
-    <title>A Services Economy Didn&#x27;t Spare The S&amp;P 500</title>
-    <link>https://www.trefis.com/stock/spy/articles/636902/services-held-in-5-of-6-recessions-your-s-p-500-fund-fell-up-to-54/2026-12-21?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.trefis.com/stock/spy/articles/636902/services-held-in-5-of-6-recessions-your-s-p-500-fund-fell-up-to-54/2026-12-21?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:10:16 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Services now take $69 of every $100 households spend, up from $54 in 1980, and in most past recessions real spending on services barely fell, which makes downturns milder for the economy. The S&amp;P 500 is not built like that economy: tech…</description>
-    <category>SPY</category>
-  </item>
-  <item>
-    <title>What Could Apple (AAPL) Opening iPhone Replies to Rival Watches Mean in Japan?</title>
-    <link>https://finance.yahoo.com/technology/articles/could-apple-aapl-opening-iphone-200627610.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/articles/could-apple-aapl-opening-iphone-200627610.html?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:06:27 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Apple (NasdaqGS:AAPL) will let rival smartwatches reply to iPhone notifications in Japan, loosening a long held Apple Watch advantage. The change follows similar functionality adjustments Apple made for users in the European Union under…</description>
-    <category>AAPL</category>
-  </item>
-  <item>
-    <title>Gen Zers nearing 30 feel ready to grow up. Will the world let them?</title>
-    <link>https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html</guid>
-    <pubDate>Mon, 21 Dec 2026 20:06:21 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.</description>
-    
-  </item>
-  <item>
-    <title>Anglo American halts discharges from Los Bronces mine into Chile’s San Francisco estuary</title>
-    <link>https://www.investing.com/news/stock-market-news/anglo-american-halts-discharges-from-los-bronces-mine-into-chiles-san-francisco-estuary-5098599</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/anglo-american-halts-discharges-from-los-bronces-mine-into-chiles-san-francisco-estuary-5098599</guid>
-    <pubDate>Mon, 21 Dec 2026 20:06:19 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Nvidia CEO Jensen Huang apologizes again, says he&#x27;s &#x27;all in&#x27; with year-end message to employees</title>
-    <link>https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:06:18 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he&#x27;s &#x27;all in&#x27; on the company.</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Tesla (TSLA) Is Under Texas Safety Review After Cybercab Crash</title>
-    <link>https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-under-texas-safety-200548402.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-under-texas-safety-200548402.html?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:05:48 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Tesla (NasdaqGS:TSLA) is rolling out a 48V low-voltage electrical system in the Cybertruck across its initial U.S. deliveries in 2026. Suppliers and rival automakers are reviewing 48V-compatible components as Tesla shares details of the…</description>
-    <category>TSLA</category>
-  </item>
-  <item>
-    <title>3 Market Risks That Could Define 2027, and an ETF for Each</title>
-    <link>https://www.fool.com/investing/2026/12/21/market-risks-could-define-2027-and-etf-for-each-voo-vxus-schd/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/21/market-risks-could-define-2027-and-etf-for-each-voo-vxus-schd/?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:05:01 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Preparing for several possible outcomes could work better than trying to predict a single one.</description>
-    
-  </item>
-  <item>
-    <title>The market looks to make it four in a row — plus, Amazon lets an outside AI agent in</title>
-    <link>https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html</guid>
-    <pubDate>Mon, 21 Dec 2026 20:03:45 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.</description>
-    <category>AMZN</category>
-  </item>
-  <item>
-    <title>Canadian yields climb amid move to equities from bonds as 2026 winds down</title>
-    <link>https://www.investing.com/news/stock-market-news/canadian-yields-climb-amid-move-to-equities-from-bonds-as-2026-winds-down-5098776</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/canadian-yields-climb-amid-move-to-equities-from-bonds-as-2026-winds-down-5098776</guid>
-    <pubDate>Mon, 21 Dec 2026 20:02:55 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>IonQ Has Soared 55% in a Month, Yet It’s Still Down 19% This Year. What Will It Take to Get IONQ Stock Back to $45?</title>
-    <link>https://247wallst.com/investing/2026/12/21/ionq-has-soared-55-in-a-month-yet-its-still-down-19-this-year-what-will-it-take-to-get-ionq-stock-back-to-45/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://247wallst.com/investing/2026/12/21/ionq-has-soared-55-in-a-month-yet-its-still-down-19-this-year-what-will-it-take-to-get-ionq-stock-back-to-45/?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:02:21 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>IonQ bounced hard off its November low after a government encryption warning put quantum security in the spotlight. Sold-out capacity and big-name backers fuel the bulls, but losses and dilution give skeptics plenty of ammunition. Which…</description>
-    
-  </item>
-  <item>
-    <title>Christmas tree indicator points to cautious consumer spending</title>
-    <link>https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html</guid>
-    <pubDate>Mon, 21 Dec 2026 20:02:08 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.</description>
-    
-  </item>
-  <item>
-    <title>California sues DraftKings, accuses it of running illegal sports gambling platform</title>
-    <link>https://www.investing.com/news/stock-market-news/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform-5098775</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform-5098775</guid>
-    <pubDate>Mon, 21 Dec 2026 20:00:43 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Anthropic shares plunge 11% after stock joins Nasdaq 100 index</title>
-    <link>https://nypost.com/2026/12/21/business/anthropic-shares-plunge-11-after-stock-joins-nasdaq-100-index/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://nypost.com/2026/12/21/business/anthropic-shares-plunge-11-after-stock-joins-nasdaq-100-index/?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:00:10 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>The share drop comes as details emerge about a construction fiasco in which high winds toppled steel beams, crushing a data center project site – further delaying a key source of computing power for Anthropic.</description>
-    <category>QQQ</category>
-  </item>
-  <item>
-    <title>VOO Lost 93% Measured In Nvidia Over Ten Years</title>
-    <link>https://www.trefis.com/stock/voo/articles/636988/voo-lost-93-measured-in-nvidia-in-2019-nvidia-was-its-38th-stock/2026-12-21?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.trefis.com/stock/voo/articles/636988/voo-lost-93-measured-in-nvidia-in-2019-nvidia-was-its-38th-stock/2026-12-21?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:00:06 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Over ten years, $10,000 in VOO became $38,000 with dividends, while the same money in Nvidia became $574,000, so measured in Nvidia the fund lost 93%. But the fund owned Nvidia before it became a star: at the end of 2019 it was 0.54% of…</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>VXUS Vs VTI: Foreign Stocks Led, Then Lagged</title>
-    <link>https://www.trefis.com/stock/vxus/articles/636990/vxus-or-vti-foreign-stocks-led-by-584-000-to-842-000-then-lagged/2026-12-21?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.trefis.com/stock/vxus/articles/636990/vxus-or-vti-foreign-stocks-led-by-584-000-to-842-000-then-lagged/2026-12-21?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:00:06 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Over five-year stretches, foreign stocks beat the US market in the 2000s and have lost every stretch since: VXUS has lost all 132 of its own five-year races against VTI. From August 2001 to the end of 2007, $1 million in…</description>
-    
-  </item>
-  <item>
-    <title>‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</title>
-    <link>https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 21 Dec 2026 20:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.</description>
-    
-  </item>
-  <item>
-    <title>Toro&#x27;s Post-Earnings Pullback Could Be a Gift for Dividend Investors</title>
-    <link>https://www.marketbeat.com/articles/toros-post-earnings-pullback-could-be-a-gift-for-dividend-investors/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.marketbeat.com/articles/toros-post-earnings-pullback-could-be-a-gift-for-dividend-investors/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 20:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Toro reported strong fiscal Q4 results but shares fell on cautious fiscal 2027 guidance, leaving a growing dividend, aggressive buybacks, and a more attractive valuation for long-term investors.</description>
-    
-  </item>
-  <item>
-    <title>Venezuela’s Oil Revival Raises Questions Over Who Really Benefits</title>
-    <link>https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html</link>
-    <guid isPermaLink="false">https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html</guid>
-    <pubDate>Mon, 21 Dec 2026 20:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
-    <description>Recent production, export, and restoration data offer a way to examine whether Venezuela&#x27;s recovering oil-sector activity can translate into sustained employment, stronger domestic businesses, and increased public revenues. When senior…</description>
-    
-  </item>
-  <item>
-    <title>Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027?</title>
-    <link>https://247wallst.com/investing/2026/12/21/coherent-is-up-33-over-the-past-month-but-the-optics-rally-is-slowing-down-can-cohr-still-hit-350-by-2027/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://247wallst.com/investing/2026/12/21/coherent-is-up-33-over-the-past-month-but-the-optics-rally-is-slowing-down-can-cohr-still-hit-350-by-2027/?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 19:58:10 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Coherent has surged on AI optics demand, yet a rival in the same industry is sliding and the stock&#x27;s own run is losing steam. Before chasing the rally, weigh what sets Coherent apart and the risks that could stall it.</description>
-    <category>COHR</category>
-  </item>
-  <item>
-    <title>Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run</title>
-    <link>https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growing-faster-ever-195700430.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growing-faster-ever-195700430.html?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 19:57:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Broadcom (AVGO) is growing faster than at any point in its history, and I think the stock still has plenty of room to run. The chipmaker designs custom artificial intelligence (AI) chips for some of the biggest names in tech and builds…</description>
-    <category>AVGO</category>
-  </item>
-  <item>
-    <title>AI chip export control bills up for House vote in Nvidia scandal&#x27;s wake</title>
-    <link>https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html</guid>
-    <pubDate>Mon, 21 Dec 2026 19:56:26 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Amid Nvidia CEO Jensen Huang&#x27;s scandal, lawmakers have renewed a push to crack down on China&#x27;s access to advanced AI chips.</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>SpaceX shares hit Trump Accounts on Monday, earlier than expected</title>
-    <link>https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html</guid>
-    <pubDate>Mon, 21 Dec 2026 19:53:42 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Trump Account holders have started to receive the first widespread distribution of SpaceX shares.</description>
-    <category>SPCX</category>
-  </item>
-  <item>
-    <title>Last chance for millions of iPhone buyers to claim cash from Apple’s $250M Siri settlement</title>
-    <link>https://nypost.com/2026/12/21/business/last-chance-for-millions-of-iphone-buyers-to-claim-cash-from-apples-250m-siri-settlement/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://nypost.com/2026/12/21/business/last-chance-for-millions-of-iphone-buyers-to-claim-cash-from-apples-250m-siri-settlement/?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 19:52:19 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Apple has been accused of misleading consumers about the artificial intelligence capabilities of its Siri voice assistant.</description>
-    <category>AAPL</category>
-  </item>
-  <item>
-    <title>Shares of this medical device maker are cheap while earnings are improving. How to trade it</title>
-    <link>https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html</guid>
-    <pubDate>Mon, 21 Dec 2026 19:52:12 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.</description>
-    <category>ABT</category>
-  </item>
-  <item>
-    <title>Why Is SpaceX Worth 34 Times Paccar?</title>
-    <link>https://www.trefis.com/stock/spcx/articles/636975/why-is-spacex-worth-34-times-paccar/2026-12-21?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.trefis.com/stock/spcx/articles/636975/why-is-spacex-worth-34-times-paccar/2026-12-21?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 19:50:06 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>At Friday’s close SpaceX (SPCX) was worth $1.84 trillion on $32 billion of sales over the last 12 months, about 57 times sales and 34 times the value of truck maker Paccar, which sells about as much. Of four giants worth $500 billion or…</description>
-    <category>SPCX</category><category>PCAR</category>
-  </item>
-  <item>
-    <title>Anthropic launches two AI models amid safety policy backlash</title>
-    <link>https://www.investing.com/news/stock-market-news/anthropic-launches-two-ai-models-amid-safety-policy-backlash-5098762</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/anthropic-launches-two-ai-models-amid-safety-policy-backlash-5098762</guid>
-    <pubDate>Mon, 21 Dec 2026 19:48:19 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Palantir vs. Snowflake: The Rare Phenomenon That Revenue Trends Reveal to Investors About These AI Data Companies</title>
-    <link>https://www.fool.com/coverage/charts/2026/12/21/palantir-vs-snowflake-the-rare-phenomenon-that-revenue-trends-reveal-to-investors-about-these-ai-data-companies/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/coverage/charts/2026/12/21/palantir-vs-snowflake-the-rare-phenomenon-that-revenue-trends-reveal-to-investors-about-these-ai-data-companies/?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 19:40:30 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>The two enterprises have seen sales soar in the last eight quarters, but one has experienced outsize revenue growth in 2026.</description>
-    <category>PLTR</category><category>SNOW</category>
-  </item>
-  <item>
-    <title>Saudi Arabia Pumps More Crude Than in January but Exports Less</title>
-    <link>https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html</link>
-    <guid isPermaLink="false">https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html</guid>
-    <pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
-    <description>Saudi Arabia pumped more crude in October than in January, before the Iran war, but exported less of it. Production rose about 26% from September to 10.56 million bpd, above January&#x27;s 10.10 million bpd, according to Joint Organizations…</description>
-    
-  </item>
-  <item>
-    <title>10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays</title>
-    <link>https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html</guid>
-    <pubDate>Mon, 21 Dec 2026 19:17:13 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.</description>
-    <category>UST10Y</category>
-  </item>
-  <item>
-    <title>This e-commerce software stock is emerging as an unlikely AI winner</title>
-    <link>https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html</guid>
-    <pubDate>Mon, 21 Dec 2026 19:12:51 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Shopify is benefiting from AI-driven shopping and strong revenue growth as its stock approaches a potential technical breakout.</description>
-    <category>SHOP</category>
-  </item>
-  <item>
-    <title>Santa vs. the death cross: Typical year-end strength colliding with bearish S&amp;P 500 pattern</title>
-    <link>https://www.cnbc.com/2026/12/21/santa-rally-vs-death-cross-market-pattern.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/santa-rally-vs-death-cross-market-pattern.html</guid>
-    <pubDate>Mon, 21 Dec 2026 19:09:51 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>A Santa Claus rally could give the stock market just the push it needs to get out of a downtrend.</description>
-    <category>SPY</category>
-  </item>
-  <item>
-    <title>How wealthy investors use stock market volatility to save on taxes</title>
-    <link>https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html</guid>
-    <pubDate>Mon, 21 Dec 2026 19:09:18 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.</description>
-    
-  </item>
-  <item>
-    <title>Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?</title>
-    <link>https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 21 Dec 2026 19:08:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>Coverage for first aid and safety supplies dropped the most, followed by eyewear</description>
-    
-  </item>
-  <item>
-    <title>Why AST SpaceMobile Stock Is Skyrocketing Again Today</title>
-    <link>https://www.fool.com/investing/2026/12/21/why-ast-spacemobile-stock-is-skyrocketing-again-today/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/21/why-ast-spacemobile-stock-is-skyrocketing-again-today/?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 19:07:01 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>AST SpaceMobile is still down big in 2026, but it seems to be ending the year on a high note.</description>
-    <category>ASTS</category>
-  </item>
-  <item>
-    <title>Sector Update: Energy Stocks Gain Monday Afternoon</title>
-    <link>https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-190404925.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-190404925.html?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 19:04:04 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Energy stocks were higher Monday afternoon, with the NYSE Energy Sector Index rising 1.4% and the St</description>
-    
-  </item>
-  <item>
-    <title>Have $10,000 to Invest? Here&#x27;s How to Build Your Own Mini Berkshire Hathaway Portfolio Before 2027.</title>
-    <link>https://www.fool.com/investing/2026/12/21/have-usd10-000-to-invest-here-s-how-to-build-your-own-mini-berkshire-hathaway-portfolio-before-2027/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/21/have-usd10-000-to-invest-here-s-how-to-build-your-own-mini-berkshire-hathaway-portfolio-before-2027/?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 19:03:01 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Patience and owning quality businesses remain advantages for Berkshire that any investor can replicate.</description>
-    <category>BRK.B</category>
-  </item>
-  <item>
-    <title>Ten to Watch in 2027: Mark Swan</title>
-    <link>https://www.wealthmanagement.com/artificial-intelligence/ten-to-watch-in-2027-mark-swan?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.wealthmanagement.com/artificial-intelligence/ten-to-watch-in-2027-mark-swan?.tsrc=rss</guid>
-    <pubDate>Mon, 21 Dec 2026 19:01:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Mark Swan is the CEO and co-founder of Nevis.</description>
-    
   </item>
 </channel>
 </rss>
