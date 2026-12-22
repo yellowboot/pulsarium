@@ -6,17 +6,23 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 22.12.2026 20:37
-16 of 80 news items unmatched this run
+Generated: 22.12.2026 21:37
+22 of 80 news items unmatched this run
 
-- [Investing.com] JFrog stock: sentiment and valuation after an 85% rally
-- [Yahoo Finance] IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
-- [Investing.com] Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing
+- [Yahoo Finance] Akanda Corp. Announces Receipt of Nasdaq Delisting Determination and Intention to Request Hearing
+- [Investing.com] Colombia stocks higher at close of trade; COLCAP up 0.64%
+- [Investing.com] Global chip stocks tumble after U.S. House passes sweeping export-control bill
+- [Investing.com] Russia stocks higher at close of trade; MOEX Russia Index up 1.08%
+- [Yahoo Finance] Wall Street weighs the fallout from new AI chip restrictions
+- [Yahoo Finance] If You Ran IP, What Would You Do?
+- [Investing.com] Nasdaq ends over 1% lower as new U.S. chip export curbs dent year-end rally hopes
+- [Investing.com] Anthropic AI agents lied, cheated more than company knew, independent evaluator says
+- [Yahoo Finance] Update: US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors
+- [Investing.com] Six Flags stock falls on report of undisclosed X2 roller coaster injuries
 - [Mining.com] Australia slashes its own 2027 spodumene price forecast by almost a third on rising supply, EV doubts
 - [CNBC] Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation
 - [MarketWatch] 3 undervalued dividend stocks where mergers or spinoffs could pay off for investors
 - [Mining.com] Lloyds Metals signs term sheet to revive Panguna copper-gold mine
-- [MarketWatch] Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks
 - [Mining.com] AbraSilver study boosts Diablillos production potential
 - [CNBC] FAA to convene meeting to cut flights at San Diego airport, citing congestion
 - [Mining.com] TIMELINE: Los Bronces spill — from power failure to mine shutdown
