@@ -6,28 +6,32 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 22.12.2026 17:38
-22 of 80 news items unmatched this run
+Generated: 22.12.2026 19:17
+26 of 80 news items unmatched this run
 
-- [CNBC] Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation
-- [Investing.com] Court limits Texas lawsuit over Tylenol’s alleged autism risk
-- [Investing.com] Why is Space Exploration Technologies stock sliding today?
-- [Investing.com] U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.45%
-- [Investing.com] Spain stocks higher at close of trade; IBEX 35 up 0.84%
-- [Yahoo Finance] MP Materials (MP) Stock Looks Above Fair Value Following Its 78% Run
+- [CNBC] Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation
+- [Yahoo Finance] Why Anthropic Stock Just Dropped Again
+- [Investing.com] GDP, jobless claims, and PCE among key data due Wednesday
+- [Yahoo Finance] Stifel Says AI Chip Boom Is Slowing but Not Breaking
+- [Yahoo Finance] CFO Stefan Murry Sold About $147,000 of Applied Optoelectronics Stock This Month. Today It’s Sinking 10% as China Chip Curbs Hit Optical Stocks
+- [Yahoo Finance] WidePoint Soars on Contract Re-Award
+- [Yahoo Finance] An Activist Investor Just Took a Big Stake in Flowers Foods. Is the Stock Finally a Buy?
+- [Yahoo Finance] Sector Update: Tech Stocks Fall Tuesday Afternoon
+- [Investing.com] Chile files criminal complaint against Anglo American executives for environmental damage
+- [Yahoo Finance] Carnival Can Grow Without Building a Single New Ship
+- [Yahoo Finance] Congress Could Slam the Brakes on the AI Boom in 2027. Here's What That Means for These 3 Stocks.
+- [Yahoo Finance] Target Stock Just Fell 4.6% With No News. Is the Big Run Over?
+- [Investing.com] Court orders US to reconsider 2024 Washington DC flight award to Alaska Airlines
+- [MarketWatch] 3 undervalued dividend stocks where mergers or spinoffs could pay off for investors
+- [Investing.com] Nasdaq sheds over 1.5% as new U.S. chip export curbs dent year-end rally hopes
+- [Investing.com] Piper Sandler names top picks in biotech for 2027
 - [Mining.com] Lloyds Metals signs term sheet to revive Panguna copper-gold mine
-- [CNBC] Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market
-- [CNBC] Baird’s favorite stocks for 2027 include chip and data center plays that could more than double
 - [MarketWatch] Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks
 - [Mining.com] AbraSilver study boosts Diablillos production potential
 - [CNBC] FAA to convene meeting to cut flights at San Diego airport, citing congestion
 - [Mining.com] TIMELINE: Los Bronces spill — from power failure to mine shutdown
 - [Mining.com] Congo clears eight miners to resume copper shipments
-- [CNBC] Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites
+- [OilPrice.com] American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan
 - [CNBC] OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027
 - [BioPharma Dive] Vertex’s muscular dystrophy drug receives mixed reception on Wall Street
 - [Retail Dive] Signet Jewelers’ chief operating, financial officer to exit
-- [Retail Dive] Canada Goose hires chief commercial officer
-- [OilPrice.com] Brent Surges to $94 in Pre-Christmas Rally
-- [OilPrice.com] Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter
-- [Mining.com] Anglo American CEO arrives in Chile to face spill crisis
