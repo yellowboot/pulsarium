@@ -6,20 +6,28 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 23.12.2026 11:37
-24 of 80 news items unmatched this run
+Generated: 23.12.2026 13:17
+29 of 80 news items unmatched this run
 
-- [Yahoo Finance] If I Were Starting a Dividend Portfolio From Zero Today, This Is the ETF I'd Buy First
-- [Yahoo Finance] Stock markets diverge as Trump weighs chip bills veto
-- [Investing.com] Analysis-Fertilizer maker CF faces dimmer outlook after Iran war windfall
-- [Yahoo Finance] Dan Ives Names 5 Favorite Tech Stocks for 2027
-- [Investing.com] Why is TomTom stock surging today?
-- [Investing.com] TomTom launches €15 mln share buyback program; shares jump 5%
-- [Investing.com] Major chip-gear makers facing revenue risks from tighter US curbs on China
-- [Investing.com] Kering drops to 10-year low as investors lose patience with Gucci turnaround
-- [Investing.com] New US chip bill threatens to widen tech war pain to suppliers, allies
-- [Investing.com] Raymond James sees improving European airline pricing, favours this stock
-- [Investing.com] California proposes $2.5 million penalty on Waymo over transporting minors
+- [Yahoo Finance] Dan Ives sees Anthropic stock hitting $200, but there's a catch
+- [Yahoo Finance] US Equity Futures Edge Upward, Oil Declines Following Trump Comments on Chip Rules, Iran War
+- [CNBC] Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more
+- [MarketWatch] Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm
+- [Investing.com] FTSE 100 today: Stocks jump as miners, banks rally; business mood improves
+- [Yahoo Finance] Stock Futures Rise Ahead of Key Inflation Data
+- [Yahoo Finance] Trim Or Add To Your Transocean Position Now?
+- [Investing.com] Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.52%
+- [Yahoo Finance] This AI Crypto Token Is Up 1,700% This Year. But Is It a Buy?
+- [Investing.com] TSX futures edge higher ahead of key U.S. inflation data
+- [Yahoo Finance] The 1 Consumer Stock I'd Buy With $250 Even If the Market Fell 10% Tomorrow
+- [Investing.com] Why is MP Materials stock rallying today?
+- [Investing.com] Why is Energy Fuels stock rallying today?
+- [Investing.com] Why is USA Rare Earth stock surging today?
+- [Investing.com] BofA’s Top Picks for 2027 have Growth, Deal Firepower and a Dash of Takeover Buzz
+- [CNBC] A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race
+- [Mining.com] Climate risks could cut Chile copper projects value by 58%
+- [MarketWatch] Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1
+- [OilPrice.com] European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz
 - [OilPrice.com] Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz
 - [OilPrice.com] Woodside Ships First LNG From $12.5 Billion Scarborough Project
 - [OilPrice.com] Oil Prices Fall as Trump Signals No Immediate Strikes on Iran
@@ -30,6 +38,3 @@ Generated: 23.12.2026 11:37
 - [Mining.com] Lloyds Metals signs term sheet to revive Panguna copper-gold mine
 - [Mining.com] AbraSilver study boosts Diablillos production potential
 - [OilPrice.com] BAAJA Puts Utilities’ Profit Machine Under Pressure
-- [OilPrice.com] US Petroleum Inventories See Big Gains
-- [Mining.com] TIMELINE: Los Bronces spill — from power failure to mine shutdown
-- [Mining.com] Congo clears eight miners to resume copper shipments
