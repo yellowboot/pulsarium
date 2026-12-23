@@ -6,27 +6,27 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 23.12.2026 17:38
-31 of 80 news items unmatched this run
+Generated: 23.12.2026 19:17
+29 of 80 news items unmatched this run
 
-- [Yahoo Finance] Congress Targets China's Access To AI Chips. Beijing Could Hit Back With An Outright Rare Earth Export Ban.
-- [Yahoo Finance] Tersis Technologies Selects ApexX.id to Strengthen Identity and Access Controls for Its Next Stage as a Public Company
-- [Investing.com] European stocks rise as oil price slide lifts travel stocks
-- [Investing.com] Anthropic AI agents lied, cheated more than company knew, independent evaluator says
-- [Yahoo Finance] Planet Labs (PL) Stock Looks Fully Valued On Future Cash Flow
-- [Investing.com] FTSE 100 today: Stocks rally as miners, banks rally; business mood improves
-- [Investing.com] U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.94%
-- [Investing.com] Spain stocks higher at close of trade; IBEX 35 up 0.85%
-- [Investing.com] Portugal stocks higher at close of trade; PSI up 1.41%
-- [Investing.com] Netherlands stocks higher at close of trade; AEX up 0.65%
-- [Investing.com] Italy stocks higher at close of trade; Investing.com Italy 40 up 0.99%
-- [Investing.com] Germany stocks higher at close of trade; DAX up 1.44%
-- [Yahoo Finance] The Next Big Stock Market Winner May Not Be Who You Think
-- [MarketWatch] Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war
+- [Investing.com] Wall Street jumps as strong consumer spending offsets hotter inflation fears
+- [Yahoo Finance] Sector Update: Energy Stocks Edge Higher in Afternoon Trading
+- [Yahoo Finance] Robust Free Cash Flow and Growing Dividend Trajectory Lifted Plains GP Holdings, L.P. (PAGP) in Q3
+- [Investing.com] Weekly jobless claims headline thin pre-Christmas trading Thursday
+- [Investing.com] Exclusive-Sports streamer DAZN explores sale, other options, sources say
+- [Yahoo Finance] Rising Power Demand and Pipeline Expansion Fuel DT Midstream (DTM) Growth Outlook
+- [Yahoo Finance] INNIO N.V. (INIO): Position Divested Following Post-IPO Pullback
+- [Investing.com] US rare earth miners rally after Reuters report on China export curbs
+- [Investing.com] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
+- [Yahoo Finance] Why The Metals Company Stock Rocketed Higher Today
+- [Investing.com] Almonty Industries surges as Sangdong mine hits steady-state
 - [CNBC] U.S. new home sales drop to more than four-year low in November
+- [Investing.com] Mizuho names top healthcare REIT picks for 2027
+- [MarketWatch] Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027
+- [MarketWatch] As Trump signs farm bill into law, there’s a boost in it for grocery stocks
+- [Mining.com] Seabridge regains KSM approval, faces new legal challenge
 - [CNBC] This consumer stock just went through a dramatic momentum shift. How to trade it from here
 - [CNBC] Trump leaves open whether he’ll sign AI chip export control bill
-- [CNBC] New Anthropic models impress Wall Street even as AI adoption, revenue growth slows
 - [Mining.com] Nevada King extends gold mineralization at Atlanta
 - [Mining.com] McEwen opens Stock Mine, targets tripling gold production
 - [CNBC] A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race
@@ -38,5 +38,3 @@ Generated: 23.12.2026 17:38
 - [OilPrice.com] EIA Shows US Petroleum Inventories Resume Their Climb
 - [BioPharma Dive] Compass’ closely watched psychedelic medicine to get speedy FDA review
 - [OilPrice.com] PJM Watchdog Wants Data Center Hookups Stopped Immediately
-- [BioPharma Dive] Where does Duchenne drug research go from here?
-- [OilPrice.com] China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill
