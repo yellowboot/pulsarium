@@ -936,16 +936,16 @@
   },
   {
    "date": "2026-12-23",
-   "value": 61,
+   "value": 60,
    "label": "Leaning optimistic",
-   "headlines": 230,
-   "avg7": 59.9
+   "headlines": 231,
+   "avg7": 59.7
   },
   {
    "date": "2026-12-24",
-   "value": 66,
+   "value": 67,
    "label": "Leaning optimistic",
-   "headlines": 94,
+   "headlines": 63,
    "avg7": 59.9,
    "window": "in the last 12 hours"
   }
