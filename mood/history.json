@@ -938,7 +938,7 @@
    "date": "2026-12-23",
    "value": 60,
    "label": "Leaning optimistic",
-   "headlines": 232,
+   "headlines": 233,
    "avg7": 59.7
   },
   {
@@ -950,10 +950,10 @@
   },
   {
    "date": "2026-12-25",
-   "value": 40,
+   "value": 44,
    "label": "Leaning cautious",
-   "headlines": 40,
-   "avg7": 55.7,
+   "headlines": 51,
+   "avg7": 56.3,
    "window": "in the last 12 hours"
   }
  ]
