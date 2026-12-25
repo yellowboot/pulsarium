@@ -6,9 +6,11 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 25.12.2026 06:37
-31 of 80 news items unmatched this run
+Generated: 25.12.2026 08:37
+32 of 80 news items unmatched this run
 
+- [Investing.com] Japan stocks lower at close of trade; Nikkei 225 down 0.59%
+- [Yahoo Finance] Mortgage Rates Above 7%, Slumping Home Sales and Squeezed Buyers: Why 2027 Could Be Another Tough Year for Housing
 - [Investing.com] Why is Japan Tobacco stock rising today?
 - [Investing.com] Why is Toyo Engineering stock surging today?
 - [CNBC] China stocks head for worst week in two months as tighter US chip curbs hit sentiment
@@ -21,7 +23,6 @@ Generated: 25.12.2026 06:37
 - [Investing.com] Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat
 - [Yahoo Finance] Asian markets mixed as US-China trade truce offsets chip tensions
 - [CNBC] Copper faces a $332 billion mining investment gap even as prices slide
-- [Yahoo Finance] ‘I’ll Sign It’: Trump Says US Will ‘Guard’ Elite Chips, as China Vows ‘Resolute Countermeasures’ Against Export Control Bill
 - [CNBC] Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end
 - [CNBC] Oil slips as Trump eases Iran fears, but set for big annual gain
 - [CNBC] From squishies to PAW Patrol, three ways investors can play the toy boom in 2027
