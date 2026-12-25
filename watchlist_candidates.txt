@@ -6,19 +6,22 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 24.12.2026 21:37
-29 of 80 news items unmatched this run
+Generated: 25.12.2026 06:37
+31 of 80 news items unmatched this run
 
-- [Investing.com] Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%
-- [Investing.com] Colombia stocks higher at close of trade; COLCAP up 1.02%
-- [Investing.com] Russia stocks lower at close of trade; MOEX Russia Index down 0.35%
-- [Yahoo Finance] Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound
-- [Yahoo Finance] 2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever
-- [Investing.com] US state attorneys general urge regulators to reject Dave’s bank charter bid
-- [Yahoo Finance] Beloved toy retailer's comeback draws cheers from billionaire twins
-- [Investing.com] Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China
-- [Investing.com] KPMG global bosses approve bailout of Australian business, FT reports
-- [Investing.com] Anthropic stock soars past $2 trillion as its AI agents put each other to work
+- [Investing.com] Why is Japan Tobacco stock rising today?
+- [Investing.com] Why is Toyo Engineering stock surging today?
+- [CNBC] China stocks head for worst week in two months as tighter US chip curbs hit sentiment
+- [Yahoo Finance] 1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen
+- [Investing.com] Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk
+- [Yahoo Finance] Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg
+- [Yahoo Finance] 5 Stocks Jim Cramer Has Warned Are Too Expensive
+- [Yahoo Finance] Dutch Bros’ 250-Shop Expansion Plan Comes With a Risk Jim Cramer Has Flagged
+- [Yahoo Finance] Jim Cramer Favored Two Restaurant Rivals Despite Shake Shack’s Growth
+- [Investing.com] Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat
+- [Yahoo Finance] Asian markets mixed as US-China trade truce offsets chip tensions
+- [CNBC] Copper faces a $332 billion mining investment gap even as prices slide
+- [Yahoo Finance] ‘I’ll Sign It’: Trump Says US Will ‘Guard’ Elite Chips, as China Vows ‘Resolute Countermeasures’ Against Export Control Bill
 - [CNBC] Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end
 - [CNBC] Oil slips as Trump eases Iran fears, but set for big annual gain
 - [CNBC] From squishies to PAW Patrol, three ways investors can play the toy boom in 2027
@@ -37,4 +40,3 @@ Generated: 24.12.2026 21:37
 - [Mining.com] Nevada King extends gold mineralization at Atlanta
 - [Mining.com] McEwen opens Stock Mine, targets tripling gold production
 - [OilPrice.com] LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027
-- [OilPrice.com] China Eyes Rare Earth Export Ban as U.S. Chip War Escalates
