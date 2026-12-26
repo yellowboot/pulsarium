@@ -954,6 +954,14 @@
    "label": "Leaning optimistic",
    "headlines": 104,
    "avg7": 58.0
+  },
+  {
+   "date": "2026-12-26",
+   "value": 49,
+   "label": "Neutral",
+   "headlines": 17,
+   "avg7": 58.0,
+   "window": "in the last 12 hours"
   }
  ]
 }
