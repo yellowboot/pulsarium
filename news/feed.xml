@@ -6,14 +6,383 @@
   <atom:link href="https://pulsarium.finance/news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Stock market headlines from public sources, tagged by ticker and sector.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 28 Dec 2026 16:17:51 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 17:37:47 +0000</lastBuildDate>
   <item>
     <title>From AI bets to oil shocks: Turbulent 2026 in six charts</title>
     <link>https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html</link>
     <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html</guid>
-    <pubDate>Mon, 28 Dec 2026 16:16:31 +0000</pubDate>
+    <pubDate>Mon, 28 Dec 2026 17:31:11 +0000</pubDate>
     <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
     <description>A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.</description>
+    
+  </item>
+  <item>
+    <title>Grid Constraints Threaten UK Truck and Bus Electrification Goals</title>
+    <link>https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html</link>
+    <guid isPermaLink="false">https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html</guid>
+    <pubDate>Mon, 28 Dec 2026 17:30:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
+    <description>Delays to connecting to the grid are stifling the UK’s push to boost heavy transport electrification as transport companies lament years of wait times for grid connections and call on the government to give truck and bus fleet operators…</description>
+    
+  </item>
+  <item>
+    <title>Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show</title>
+    <link>https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903</guid>
+    <pubDate>Mon, 28 Dec 2026 17:24:33 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase &amp; more</title>
+    <link>https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html</guid>
+    <pubDate>Mon, 28 Dec 2026 17:23:45 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Follow along as CNBC highlights the biggest moves of the day.</description>
+    <category>NVDA</category><category>CRWV</category><category>COIN</category>
+  </item>
+  <item>
+    <title>Are Magnificent Seven Stocks Cheap Right Now? (Hint: There&#x27;s Only One)</title>
+    <link>https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 17:20:02 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Only one stock is priced at a lower point than the S&amp;P 500.</description>
+    <category>SPY</category>
+  </item>
+  <item>
+    <title>Skies over Cuba empty after US strikes, airspace bans</title>
+    <link>https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482</guid>
+    <pubDate>Mon, 28 Dec 2026 17:18:56 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount</title>
+    <link>https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 17:18:22 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>As Anthropic (ANT) trades near record highs and Nvidia (NVDA) stages a comeback, fresh warnings over OpenAI (OPAI.PVT)&#x27;s stalled revenue growth, Geoffrey Hinton&#x27;s Chornobyl-scale disaster caution, and Microsoft (MSFT) CEO Satya…</description>
+    <category>NVDA</category><category>MSFT</category>
+  </item>
+  <item>
+    <title>Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds</title>
+    <link>https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html</guid>
+    <pubDate>Mon, 28 Dec 2026 17:16:45 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Microsoft Corporation (MSFT): Accelerating Backlog and Enterprise Demand Reaffirm AI Monetization Thesis</title>
+    <link>https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-accelerating-backlog-171527360.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-accelerating-backlog-171527360.html?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 17:15:27 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Generation Investment Management, an investment management firm, released its third-quarter 2026 investor letter for “Global Equity Strategy.” The letter can be downloaded here. The letter examined shifting market leadership and quality…</description>
+    <category>MSFT</category>
+  </item>
+  <item>
+    <title>Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island</title>
+    <link>https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html</guid>
+    <pubDate>Mon, 28 Dec 2026 17:13:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Trump called the strike on Cuba a &quot;complete success,&quot; but suggested that further U.S. military action was still on the table.</description>
+    
+  </item>
+  <item>
+    <title>Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid</title>
+    <link>https://app.moby.co/home/news/news-imperial-brands-finally-warms-to-big-tobaccos-takeover-bid?utm_source=yahoo_finance&amp;utm_medium=rss&amp;.tsrc=rss</link>
+    <guid isPermaLink="false">https://app.moby.co/home/news/news-imperial-brands-finally-warms-to-big-tobaccos-takeover-bid?utm_source=yahoo_finance&amp;utm_medium=rss&amp;.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 17:10:33 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Four rejected offers and several billion pounds later, Altria and Japan Tobacco have finally found a price that Imperial Brands is willing to entertain.</description>
+    <category>MO</category>
+  </item>
+  <item>
+    <title>Spain stocks higher at close of trade; IBEX 35 up 0.03%</title>
+    <link>https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-003-5104899</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-003-5104899</guid>
+    <pubDate>Mon, 28 Dec 2026 17:08:30 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Chip stocks are booming, but are they predictable?</title>
+    <link>https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 17:08:20 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron…</description>
+    <category>NVDA</category><category>MU</category><category>INTC</category>
+  </item>
+  <item>
+    <title>Portugal stocks lower at close of trade; PSI down 0.22%</title>
+    <link>https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-022-5104898</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-022-5104898</guid>
+    <pubDate>Mon, 28 Dec 2026 17:08:05 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Netherlands stocks higher at close of trade; AEX up 0.59%</title>
+    <link>https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-059-5104897</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-059-5104897</guid>
+    <pubDate>Mon, 28 Dec 2026 17:07:36 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>US removes CXMT from Pentagon’s list of Chinese military companies, notice shows</title>
+    <link>https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896</guid>
+    <pubDate>Mon, 28 Dec 2026 17:07:14 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Italy stocks higher at close of trade; Investing.com Italy 40 up 0.37%</title>
+    <link>https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-037-5104895</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-037-5104895</guid>
+    <pubDate>Mon, 28 Dec 2026 17:07:09 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Update: US Equity Indexes Fall as Big Tech Heads Lower After Trump Clears Path for Chip Controls</title>
+    <link>https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-big-170706930.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-big-170706930.html?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 17:07:06 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>(Updates with index/price moves and company news from the first paragraph.) US equity indexes fel</description>
+    
+  </item>
+  <item>
+    <title>Global banks focusing tech resources on cyber defenses as AI fuels hacking threats</title>
+    <link>https://www.investing.com/news/stock-market-news/global-banks-focusing-tech-resources-oncyber-defenses-as-ai-fuels-hacking-threats-5104355</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/global-banks-focusing-tech-resources-oncyber-defenses-as-ai-fuels-hacking-threats-5104355</guid>
+    <pubDate>Mon, 28 Dec 2026 17:06:59 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Germany stocks higher at close of trade; DAX up 0.52%</title>
+    <link>https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-052-5104893</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-052-5104893</guid>
+    <pubDate>Mon, 28 Dec 2026 17:06:16 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life</title>
+    <link>https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories</guid>
+    <pubDate>Mon, 28 Dec 2026 17:06:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.</description>
+    
+  </item>
+  <item>
+    <title>France stocks higher at close of trade; CAC 40 up 0.23%</title>
+    <link>https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-023-5104892</link>
+    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-023-5104892</guid>
+    <pubDate>Mon, 28 Dec 2026 17:05:32 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
+    <description></description>
+    
+  </item>
+  <item>
+    <title>If the U.S. Enters a Recession in 2027, This Is My Top ETF Recommendation</title>
+    <link>https://www.fool.com/investing/2026/12/28/if-the-us-enters-a-recession-in-2027-this-is-my-top-etf-recommendation/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/28/if-the-us-enters-a-recession-in-2027-this-is-my-top-etf-recommendation/?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 17:05:01 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Preparing for a recession without overhauling your portfolio.</description>
+    
+  </item>
+  <item>
+    <title>One Small-Cap Stock That Could Outperform the S&amp;P 500 Through 2030</title>
+    <link>https://247wallst.com/investing/2026/12/28/one-small-cap-stock-that-could-outperform-the-sp-500-through-2030/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://247wallst.com/investing/2026/12/28/one-small-cap-stock-that-could-outperform-the-sp-500-through-2030/?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 17:04:19 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Credo has doubled its revenue and beaten earnings nine quarters running, yet its stock has lost more than half its value in three months. Why is the market punishing a company that keeps winning, and what does one giant customer have to…</description>
+    <category>SPY</category>
+  </item>
+  <item>
+    <title>War and Sanctions Are Driving Iran Into the Arms of the Taliban</title>
+    <link>https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html</link>
+    <guid isPermaLink="false">https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html</guid>
+    <pubDate>Mon, 28 Dec 2026 17:00:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
+    <description>Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation. Tehran still does not officially recognize the…</description>
+    
+  </item>
+  <item>
+    <title>Nvidia may be a coiled spring. Here&#x27;s how Mike Khouw is trading it</title>
+    <link>https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html</guid>
+    <pubDate>Mon, 28 Dec 2026 16:59:21 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>Nvidia could be the surprise &#x27;contrarian&#x27; pick of 2027</description>
+    <category>NVDA</category>
+  </item>
+  <item>
+    <title>Why Nvidia, Intel, and crypto stocks are sliding as chip standoff &#x27;gets ugly&#x27;</title>
+    <link>https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:58:21 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines…</description>
+    <category>NVDA</category><category>INTC</category><category>HOOD</category><category>UAL</category><category>COIN</category><category>MSTR</category><category>RCL</category><category>CCL</category>
+  </item>
+  <item>
+    <title>Nasdaq and S&amp;P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets</title>
+    <link>https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-falls-cuba-165709158.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-falls-cuba-165709158.html?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:57:09 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Nasdaq Leads Market Decline as Nvidia and AMD Lose Ground Amid Fresh Trade Tensions</description>
+    <category>NVDA</category><category>AMD</category><category>SPY</category>
+  </item>
+  <item>
+    <title>Stocks under pressure from strikes on Cuba, US chip export ban</title>
+    <link>https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:56:13 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Stocks mostly retreated Monday after US President Donald Trump ordered airstrikes against Cuba, stoking geopolitical uncertainty hours after he said he would allow sweeping US limits on chip exports that could ratchet up tensions with…</description>
+    
+  </item>
+  <item>
+    <title>Can Take-Two (TTWO) Stock Jump 30%?</title>
+    <link>https://www.trefis.com/stock/ttwo/articles/638924/can-take-two-ttwo-stock-jump-30/2026-12-28?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.trefis.com/stock/ttwo/articles/638924/can-take-two-ttwo-stock-jump-30/2026-12-28?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:55:47 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Take-Two Interactive Software, the publisher of Grand Theft Auto, closed at about $211 on Thursday, December 24, about 12% below its highest close of the past month. Before you buy, it helps to know how big this fall is and how far the…</description>
+    <category>TTWO</category>
+  </item>
+  <item>
+    <title>The retirement cost families aren’t talking about</title>
+    <link>https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories</link>
+    <guid isPermaLink="false">https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories</guid>
+    <pubDate>Mon, 28 Dec 2026 16:55:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
+    <description>The difference between healthcare and long-term care may not become clear until you’re living through it.</description>
+    
+  </item>
+  <item>
+    <title>SpaceX Chip Buildout to Drive Nvidia&#x27;s 2027 Upside, Wedbush Says</title>
+    <link>https://finance.yahoo.com/technology/articles/spacex-chip-buildout-drive-nvidia-165324525.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/articles/spacex-chip-buildout-drive-nvidia-165324525.html?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:53:24 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>SpaceX (SPCX) could deliver substantial 2027 upside for Nvidia (NVDA) with the rocket and satellite</description>
+    <category>NVDA</category><category>SPCX</category>
+  </item>
+  <item>
+    <title>FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted</title>
+    <link>https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html</guid>
+    <pubDate>Mon, 28 Dec 2026 16:52:31 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.</description>
+    <category>AAL</category>
+  </item>
+  <item>
+    <title>Warren Buffett&#x27;s Playbook for Stock Market Crashes: How to Apply It to AI Stocks</title>
+    <link>https://www.fool.com/investing/2026/12/28/warren-buffetts-playbook-for-stock-market-crashes-how-to-apply-it-to-ai-stocks/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/28/warren-buffetts-playbook-for-stock-market-crashes-how-to-apply-it-to-ai-stocks/?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:50:01 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Buffett&#x27;s investment mistakes may be just as valuable as his successes for investors navigating an AI stock sell-off.</description>
+    
+  </item>
+  <item>
+    <title>Stock market sinks after U.S. airstrikes against Cuba</title>
+    <link>https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:47:34 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Market reaction is muted compared with the start of the Iran war, with one analyst citing the &quot;absence of energy supply risk.&quot;</description>
+    
+  </item>
+  <item>
+    <title>US intelligence flagged Cuba’s drone program before Havana strike, DNI says</title>
+    <link>https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/</link>
+    <guid isPermaLink="false">https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/</guid>
+    <pubDate>Mon, 28 Dec 2026 16:46:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Defense One</source>
+    <description>A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation.</description>
+    
+  </item>
+  <item>
+    <title>Anglo American’s Copper Crisis Is Spilling Into 2027</title>
+    <link>https://app.moby.co/home/news/news-anglo-americans-copper-crisis-is-spilling-into-2027?utm_source=yahoo_finance&amp;utm_medium=rss&amp;.tsrc=rss</link>
+    <guid isPermaLink="false">https://app.moby.co/home/news/news-anglo-americans-copper-crisis-is-spilling-into-2027?utm_source=yahoo_finance&amp;utm_medium=rss&amp;.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:44:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>The mining giant has extended the shutdown of its Los Bronces copper mine indefinitely as authorities investigate repeated discharges into a river system supplying Santiago, putting one of its most important copper assets at risk…</description>
+    
+  </item>
+  <item>
+    <title>Top Midday Stories: US Military Attacks Cuba; Google Adds Gemini Safeguards to Prevent AI-Assisted Attacks</title>
+    <link>https://finance.yahoo.com/technology/ai/articles/top-midday-stories-us-military-164400934.html?.tsrc=rss</link>
+    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/top-midday-stories-us-military-164400934.html?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:44:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>All three major US stock indexes were down in late-morning trading Monday, as geopolitical tensions</description>
+    <category>GOOGL</category>
+  </item>
+  <item>
+    <title>Why XRP Is Falling Today</title>
+    <link>https://www.fool.com/investing/2026/12/28/why-xrp-is-falling-today/?.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/28/why-xrp-is-falling-today/?.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:43:01 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>With the latest round of pullbacks, XRP is down more than 55% in 2026.</description>
+    
+  </item>
+  <item>
+    <title>Musk: Tesla’s FSD Is “Too Paranoid About Railway Crossings.” Robotaxi Bulls Should Want That Fix Fast</title>
+    <link>https://www.tikr.com/blog/musk-teslas-fsd-is-too-paranoid-about-railway-crossings-robotaxi-bulls-should-want-that-fix-fast?ref=yahoofinance&amp;tlnk=yf-261228-5jq24x8f&amp;.tsrc=rss</link>
+    <guid isPermaLink="false">https://www.tikr.com/blog/musk-teslas-fsd-is-too-paranoid-about-railway-crossings-robotaxi-bulls-should-want-that-fix-fast?ref=yahoofinance&amp;tlnk=yf-261228-5jq24x8f&amp;.tsrc=rss</guid>
+    <pubDate>Mon, 28 Dec 2026 16:41:27 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
+    <description>Key TakeawaysElon Musk said Tesla’s FSD v15. 2 is “too paranoid” at railroad crossings and that a fix is coming, after one owner’s car sat stuck at a crossing for over nine minutes.</description>
+    <category>TSLA</category>
+  </item>
+  <item>
+    <title>Powerful storms bring heavy rain and snow to the U.S. East and West coasts</title>
+    <link>https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html</link>
+    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html</guid>
+    <pubDate>Mon, 28 Dec 2026 16:32:43 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
+    <description>The flight-tracking service FlightAware reported more than 800 cancellations and more than 1,100 delays in the U.S. on Monday.</description>
+    
+  </item>
+  <item>
+    <title>Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline</title>
+    <link>https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html</link>
+    <guid isPermaLink="false">https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html</guid>
+    <pubDate>Mon, 28 Dec 2026 16:30:00 +0000</pubDate>
+    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
+    <description>The state energy firms of Nigeria and Algeria are progressing work to reach a final investment decision in 2027 on a proposed major Trans-Saharan Gas Pipeline expected to cost $13 billion. NNPC of Nigeria and Algeria’s Sonatrach are…</description>
     
   </item>
   <item>
@@ -62,15 +431,6 @@
     <category>AMZN</category>
   </item>
   <item>
-    <title>Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase &amp; more</title>
-    <link>https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html</guid>
-    <pubDate>Mon, 28 Dec 2026 16:02:35 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Follow along as CNBC highlights the biggest moves of the day.</description>
-    <category>NVDA</category><category>CRWV</category><category>COIN</category>
-  </item>
-  <item>
     <title>Singapore charges Megaspeed over Nvidia chips: Why this probe &#x27;will continue to unravel&#x27; in Congress</title>
     <link>https://finance.yahoo.com/video/singapore-charges-megaspeed-over-nvidia-chips-why-this-probe-will-continue-to-unravel-in-congress-160157936.html?.tsrc=rss</link>
     <guid isPermaLink="false">https://finance.yahoo.com/video/singapore-charges-megaspeed-over-nvidia-chips-why-this-probe-will-continue-to-unravel-in-congress-160157936.html?.tsrc=rss</guid>
@@ -96,366 +456,6 @@
     <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
     <description>Shares of Western miners are moving higher in premarket trading in New York after President Trump signaled Sunday that he would allow the Export Controls Modernization Act (ECMA), otherwise known as the Nvidia chip bill, to become law…</description>
     <category>NVDA</category>
-  </item>
-  <item>
-    <title>Would You Welcome an AI Data Center Next Door for $2,000 a Year? One Town Is Balking at $10,000</title>
-    <link>https://www.benzinga.com/markets/prediction-markets/26/12/64454175/ai-data-center-household-dividends?utm_source=yahooFinance&amp;utm_campaign=partner_feed&amp;utm_medium=referral&amp;.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.benzinga.com/markets/prediction-markets/26/12/64454175/ai-data-center-household-dividends?utm_source=yahooFinance&amp;utm_campaign=partner_feed&amp;utm_medium=referral&amp;.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:58:36 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>A developer has offered every household in one Pennsylvania town $10,000 to win support for an AI data center campus, and some residents are balking. Yet two-thirds of Americans say they’d back a data center within 10 miles of home...</description>
-    
-  </item>
-  <item>
-    <title>Norway stocks higher at close of trade; Oslo OBX up 0.54%</title>
-    <link>https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5104837</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5104837</guid>
-    <pubDate>Mon, 28 Dec 2026 15:55:57 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Musk Tells Tesla Holders to “Believe the Exponential.” Its Robotaxi Revenue Has to Catch Up to the Stock</title>
-    <link>https://www.tikr.com/blog/musk-tells-tesla-holders-to-believe-the-exponential-its-robotaxi-revenue-has-to-catch-up-to-the-stock?ref=yahoofinance&amp;tlnk=yf-261228-c723wpwg&amp;.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.tikr.com/blog/musk-tells-tesla-holders-to-believe-the-exponential-its-robotaxi-revenue-has-to-catch-up-to-the-stock?ref=yahoofinance&amp;tlnk=yf-261228-c723wpwg&amp;.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:55:46 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Key TakeawaysElon Musk answered a longtime Tesla bear’s switch to bullish with “Believe the exponential,” as Tesla’s Texas robotaxi registrations reached 2,862. One investor’s estimate puts the robotaxi fleet at about $300 million of…</description>
-    <category>TSLA</category>
-  </item>
-  <item>
-    <title>Israel stocks lower at close of trade; TA 35 down 0.32%</title>
-    <link>https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-032-5104836</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-032-5104836</guid>
-    <pubDate>Mon, 28 Dec 2026 15:55:31 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Greece stocks higher at close of trade; Athens General Composite up 0.65%</title>
-    <link>https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-065-5104835</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-065-5104835</guid>
-    <pubDate>Mon, 28 Dec 2026 15:55:03 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island</title>
-    <link>https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html</guid>
-    <pubDate>Mon, 28 Dec 2026 15:54:58 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Trump called the strike on Cuba a &quot;complete success,&quot; but suggested that further U.S. military action was still on the table.</description>
-    
-  </item>
-  <item>
-    <title>BYD Fires Back at Ford CEO Over Major EV Warning</title>
-    <link>https://finance.yahoo.com/economy/policy/articles/byd-fires-back-ford-ceo-155254444.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/economy/policy/articles/byd-fires-back-ford-ceo-155254444.html?.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:52:54 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Ford&#x27;s reliance on Chinese technology reveals an uncomfortable contradiction.</description>
-    <category>F</category><category>BYDDY</category>
-  </item>
-  <item>
-    <title>Broadcom Growth Potential &#x27;Transformational&#x27; Amid Rising Custom AI Chip Demand, Tigress Financial Says</title>
-    <link>https://finance.yahoo.com/technology/ai/articles/broadcom-growth-potential-apos-transformational-155116129.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/broadcom-growth-potential-apos-transformational-155116129.html?.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:51:16 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Broadcom (AVGO) has &quot;transformational&quot; growth potential as increasing spending on artificial intelli</description>
-    <category>AVGO</category>
-  </item>
-  <item>
-    <title>Losing $4,200 a Truck vs. a $1.55T Robotaxi Cult: Pick Rivian’s Turnaround or Tesla’s Hype</title>
-    <link>https://247wallst.com/investing/2026/12/28/losing-4200-a-truck-vs-a-1-55t-robotaxi-cult-pick-rivians-turnaround-or-teslas-hype/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://247wallst.com/investing/2026/12/28/losing-4200-a-truck-vs-a-1-55t-robotaxi-cult-pick-rivians-turnaround-or-teslas-hype/?.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:46:39 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Rivian bleeds cash on every truck it delivers while Tesla pours its profits into robots, chips and driverless cabs. One stock prices in a repair job, the other a revolution, and only one of those bets leaves room for error.</description>
-    <category>TSLA</category><category>RIVN</category>
-  </item>
-  <item>
-    <title>Trump Refused To Sign AI Chip Export Bill. But Nvidia&#x27;s Blackwell Chip Sales To China Still Face a Ban From Jan. 1.</title>
-    <link>https://www.ibtimes.com/trump-semiconductor-export-controls-nvidia-chips-china-3811334?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.ibtimes.com/trump-semiconductor-export-controls-nvidia-chips-china-3811334?.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:46:35 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>The legislation passed Congress unanimously despite Trump&#x27;s warnings that tighter semiconductor export restrictions could trigger a trade war with China.</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>After Its CEO Reversal, Could NVIDIA Stock Swing Big?</title>
-    <link>https://www.trefis.com/stock/nvda/articles/639071/after-its-ceo-reversal-could-nvidia-stock-swing-big/2026-12-28?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.trefis.com/stock/nvda/articles/639071/after-its-ceo-reversal-could-nvidia-stock-swing-big/2026-12-28?.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:40:05 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>NVIDIA&#x27;s board said on November 17 that it did not intend to bring back its chief executive, who had resigned on November 12. On November 23, the company reinstated him. A reversal like that at the top makes the next year harder to call…</description>
-    <category>NVDA</category>
-  </item>
-  <item>
-    <title>Conduent stock surges on $225M receivables facility deal</title>
-    <link>https://www.investing.com/news/stock-market-news/conduent-stock-surges-on-225m-receivables-facility-deal-5104827</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/conduent-stock-surges-on-225m-receivables-facility-deal-5104827</guid>
-    <pubDate>Mon, 28 Dec 2026 15:39:49 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>Markets face two new threats as a wild year draws to a close</title>
-    <link>https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 28 Dec 2026 15:39:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.</description>
-    
-  </item>
-  <item>
-    <title>Waymo’s Last Valuation Now Matches All of Uber. Time to Buy Uber Stock?</title>
-    <link>https://247wallst.com/investing/2026/12/28/waymos-last-valuation-now-matches-all-of-uber-time-to-buy-uber-stock/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://247wallst.com/investing/2026/12/28/waymos-last-valuation-now-matches-all-of-uber-time-to-buy-uber-stock/?.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:38:46 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>A private robotaxi upstart now carries the same price tag as the ride-hailing giant it threatens, and Uber&#x27;s cash flow keeps growing anyway. Wall Street is repricing something bigger than earnings, and insiders are weighing in.</description>
-    <category>UBER</category>
-  </item>
-  <item>
-    <title>Musk: The Speed of Light “Guarantees a Vast Number of Super Intelligences.” No Single AI Lab Gets to Win</title>
-    <link>https://www.tikr.com/blog/musk-the-speed-of-light-guarantees-a-vast-number-of-super-intelligences-no-single-ai-lab-gets-to-win?ref=yahoofinance&amp;tlnk=yf-261228-8c224763&amp;.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.tikr.com/blog/musk-the-speed-of-light-guarantees-a-vast-number-of-super-intelligences-no-single-ai-lab-gets-to-win?ref=yahoofinance&amp;tlnk=yf-261228-8c224763&amp;.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:38:33 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Key TakeawaysElon Musk replied to Naval Ravikant on X that the speed of light “guarantees a vast number of super intelligences. ” He was rejecting the idea that the first lab to reach superintelligence can shut out everyone else.</description>
-    
-  </item>
-  <item>
-    <title>Africa forecast: States raise the price of mining access</title>
-    <link>https://www.mining.com/africa-forecast-states-raise-the-price-of-mining-access/</link>
-    <guid isPermaLink="false">https://www.mining.com/africa-forecast-states-raise-the-price-of-mining-access/</guid>
-    <pubDate>Mon, 28 Dec 2026 15:35:56 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Mining.com</source>
-    <description>African governments aim for bigger mine stakes and local processing by 2027, but lack of infrastructure may hinder revenue.</description>
-    
-  </item>
-  <item>
-    <title>How Did the US Stock Market React to Trump’s Attack on Cuba?</title>
-    <link>https://beincrypto.com/us-stock-market-trump-cuba-attack/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</link>
-    <guid isPermaLink="false">https://beincrypto.com/us-stock-market-trump-cuba-attack/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:35:37 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>US stocks fell after Trump’s attack on Cuba, with cruise shares dropping 5% as energy stocks gained and China chip restrictions weighed on tech.</description>
-    
-  </item>
-  <item>
-    <title>The Best Quantum Computing Stock to Buy With $500 Right Now</title>
-    <link>https://www.fool.com/investing/2026/12/28/the-best-quantum-computing-stock-to-buy-with-500-right-now/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://www.fool.com/investing/2026/12/28/the-best-quantum-computing-stock-to-buy-with-500-right-now/?.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:35:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Pure-play quantum stocks can swing wildly, but I think $500 in Alphabet buys a stake in a leading quantum research effort backed by one of the most profitable businesses in tech.</description>
-    <category>GOOGL</category>
-  </item>
-  <item>
-    <title>Why is ASML stock rallying today?</title>
-    <link>https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826</guid>
-    <pubDate>Mon, 28 Dec 2026 15:34:23 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>ASML</category>
-  </item>
-  <item>
-    <title>Michael Burry Sends Stark Warning on Netflix Stock</title>
-    <link>https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-stark-warning-153357963.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-stark-warning-153357963.html?.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:33:57 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>Michael Burry Backs Broadcom While Casting Sharp Doubts on Netflix</description>
-    <category>AVGO</category><category>NFLX</category>
-  </item>
-  <item>
-    <title>AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run?</title>
-    <link>https://247wallst.com/investing/2026/12/28/amds-10-year-return-is-extraordinary-can-ai-fuel-another-run/?.tsrc=rss</link>
-    <guid isPermaLink="false">https://247wallst.com/investing/2026/12/28/amds-10-year-return-is-extraordinary-can-ai-fuel-another-run/?.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:33:02 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>AMD&#x27;s record quarter still sent the stock tumbling, and the AI orders keep stacking up. One chip rollout, a cash flow slide, and a swelling inventory pile will decide whether the next leg higher arrives or stalls.</description>
-    <category>AMD</category>
-  </item>
-  <item>
-    <title>Dell, Tesla among market cap stock movers on Monday</title>
-    <link>https://www.investing.com/news/stock-market-news/dell-tesla-among-market-cap-stock-movers-on-monday-93CH-5104823</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/dell-tesla-among-market-cap-stock-movers-on-monday-93CH-5104823</guid>
-    <pubDate>Mon, 28 Dec 2026 15:31:10 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>DELL</category><category>TSLA</category>
-  </item>
-  <item>
-    <title>BC-Most Active Stocks</title>
-    <link>https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153026811.html?.tsrc=rss</link>
-    <guid isPermaLink="false">https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153026811.html?.tsrc=rss</guid>
-    <pubDate>Mon, 28 Dec 2026 15:30:26 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Yahoo Finance</source>
-    <description>NEW YORK (AP) — prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change HUACHEN AI PKG MGMT TECHN.</description>
-    <category>QQQ</category><category>PKG</category>
-  </item>
-  <item>
-    <title>Why is Alphabet stock sliding today?</title>
-    <link>https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5104817</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5104817</guid>
-    <pubDate>Mon, 28 Dec 2026 15:30:11 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>GOOGL</category>
-  </item>
-  <item>
-    <title>Turkey stocks lower at close of trade; BIST 100 down 0.27%</title>
-    <link>https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-027-5104812</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-027-5104812</guid>
-    <pubDate>Mon, 28 Dec 2026 15:30:03 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    
-  </item>
-  <item>
-    <title>U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982</title>
-    <link>https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html</link>
-    <guid isPermaLink="false">https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html</guid>
-    <pubDate>Mon, 28 Dec 2026 15:30:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
-    <description>The U.S. has drained its emergency oil reserve to the lowest level in more than four decades, and the companies that borrowed the crude may not have to return most of it until 2028 or later. The Strategic Petroleum Reserve (SPR) held…</description>
-    
-  </item>
-  <item>
-    <title>Why is Cerebras Systems stock sliding today?</title>
-    <link>https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5104809</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5104809</guid>
-    <pubDate>Mon, 28 Dec 2026 15:28:21 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>CBRS</category>
-  </item>
-  <item>
-    <title>Strategy pauses Bitcoin buying, repurchases $243M of preferred shares</title>
-    <link>https://www.investing.com/news/stock-market-news/strategy-pauses-bitcoin-buying-repurchases-243m-of-preferred-shares-5104807</link>
-    <guid isPermaLink="false">https://www.investing.com/news/stock-market-news/strategy-pauses-bitcoin-buying-repurchases-243m-of-preferred-shares-5104807</guid>
-    <pubDate>Mon, 28 Dec 2026 15:23:28 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">Investing.com</source>
-    <description></description>
-    <category>BTC</category><category>MSTR</category>
-  </item>
-  <item>
-    <title>This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline</title>
-    <link>https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 28 Dec 2026 15:23:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>You’re not too late yet, but it’s time to get those RMDs done and make charitable donations</description>
-    
-  </item>
-  <item>
-    <title>Here&#x27;s when it may make sense to reduce your 401(k) contributions</title>
-    <link>https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html</guid>
-    <pubDate>Mon, 28 Dec 2026 15:15:10 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.</description>
-    
-  </item>
-  <item>
-    <title>These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb</title>
-    <link>https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 28 Dec 2026 15:15:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>Go West? Maybe. Go to a military town? Think about it.</description>
-    
-  </item>
-  <item>
-    <title>FAA bars U.S. commercial flights from Cuba airspace after attack</title>
-    <link>https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html</guid>
-    <pubDate>Mon, 28 Dec 2026 15:08:28 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.</description>
-    <category>AAL</category>
-  </item>
-  <item>
-    <title>Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.</title>
-    <link>https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 28 Dec 2026 15:01:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.</description>
-    <category>GS</category>
-  </item>
-  <item>
-    <title>‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</title>
-    <link>https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.</description>
-    
-  </item>
-  <item>
-    <title>Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy</title>
-    <link>https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.</description>
-    
-  </item>
-  <item>
-    <title>The 10 Biggest Energy Stories of 2026</title>
-    <link>https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html</link>
-    <guid isPermaLink="false">https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html</guid>
-    <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">OilPrice.com</source>
-    <description>Few years have demonstrated the complexities of the global energy system quite like 2026. In January, the U.S. Energy Information Administration (EIA) forecast that Brent crude oil would average $56 per barrel this year. By December,…</description>
-    
-  </item>
-  <item>
-    <title>Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research</title>
-    <link>https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html</guid>
-    <pubDate>Mon, 28 Dec 2026 14:45:27 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Wolfe Research screened stocks poised to benefit from stock repurchases in 2027.</description>
-    <category>GM</category><category>DIS</category>
-  </item>
-  <item>
-    <title>Trump says U.S. launched a ‘precision strike’ against Cuba</title>
-    <link>https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html</guid>
-    <pubDate>Mon, 28 Dec 2026 14:34:41 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>Trump said a military facility was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.</description>
-    
-  </item>
-  <item>
-    <title>The Federal Reserve is the &#x27;most dangerous enemy&#x27; of the U.S., Trump says, calling for lower rates</title>
-    <link>https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html</link>
-    <guid isPermaLink="false">https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html</guid>
-    <pubDate>Mon, 28 Dec 2026 14:33:25 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">CNBC</source>
-    <description>&quot;The Federal Reserve, not China, Russia, or anyone else, is our Country&#x27;s biggest and most dangerous enemy&quot;: Trump</description>
-    <category>FED</category>
-  </item>
-  <item>
-    <title>The year’s most popular Moneyist letter came from a Walmart worker in his 70s</title>
-    <link>https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories</link>
-    <guid isPermaLink="false">https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories</guid>
-    <pubDate>Mon, 28 Dec 2026 14:32:00 +0000</pubDate>
-    <source url="https://pulsarium.finance/news/feed.xml">MarketWatch</source>
-    <description>Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.</description>
-    <category>WMT</category>
   </item>
 </channel>
 </rss>

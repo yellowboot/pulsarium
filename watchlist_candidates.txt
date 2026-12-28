@@ -6,15 +6,21 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 28.12.2026 16:17
-19 of 80 news items unmatched this run
+Generated: 28.12.2026 17:37
+24 of 80 news items unmatched this run
 
-- [Investing.com] Norway stocks higher at close of trade; Oslo OBX up 0.54%
-- [Investing.com] Israel stocks lower at close of trade; TA 35 down 0.32%
-- [Investing.com] Greece stocks higher at close of trade; Athens General Composite up 0.65%
-- [Investing.com] Conduent stock surges on $225M receivables facility deal
-- [Yahoo Finance] How Did the US Stock Market React to Trump’s Attack on Cuba?
-- [Investing.com] Turkey stocks lower at close of trade; BIST 100 down 0.27%
+- [Investing.com] Spain stocks higher at close of trade; IBEX 35 up 0.03%
+- [Investing.com] Portugal stocks lower at close of trade; PSI down 0.22%
+- [Investing.com] Netherlands stocks higher at close of trade; AEX up 0.59%
+- [Investing.com] US removes CXMT from Pentagon’s list of Chinese military companies, notice shows
+- [Investing.com] Italy stocks higher at close of trade; Investing.com Italy 40 up 0.37%
+- [Yahoo Finance] Update: US Equity Indexes Fall as Big Tech Heads Lower After Trump Clears Path for Chip Controls
+- [Investing.com] Germany stocks higher at close of trade; DAX up 0.52%
+- [Investing.com] France stocks higher at close of trade; CAC 40 up 0.23%
+- [Yahoo Finance] Stocks under pressure from strikes on Cuba, US chip export ban
+- [Yahoo Finance] Stock market sinks after U.S. airstrikes against Cuba
+- [Yahoo Finance] Anglo American’s Copper Crisis Is Spilling Into 2027
+- [Yahoo Finance] Why XRP Is Falling Today
 - [CNBC] Trump says he will let export control bill become law without his signature
 - [Mining.com] Gold giant Navoi starts $730 million Muruntau plant
 - [CNBC] Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1
@@ -27,4 +33,3 @@ Generated: 28.12.2026 16:17
 - [CNBC] Japan’s megabanks are betting billions on India’s credit boom
 - [OilPrice.com] Oil Prices Hold Steady as US Pushes for Direct Talks With Iran
 - [Defense One] Defense Business Brief: MARTAC’s 2027 goals; AUKUS + fast attack sub delays; and happy holidays!
-- [OilPrice.com] World’s Largest Wind Farm Begins Operations in North Sea
