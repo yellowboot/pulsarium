@@ -6,17 +6,20 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 29.12.2026 20:37
-18 of 80 news items unmatched this run
+Generated: 29.12.2026 21:37
+20 of 80 news items unmatched this run
 
-- [Investing.com] A.D.A.M. Innovations files for Nasdaq IPO under ticker ADMI
-- [Investing.com] US judge blocks Kalshi, Coinnbase stock perpetuals
-- [Yahoo Finance] Europe's Quantum Rule Puts D-Wave Machine Sales At Risk
-- [Yahoo Finance] Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year
-- [Investing.com] Canadian stock movers: oil shares climb as gold miners and cannabis names retreat
-- [Yahoo Finance] Why Is The Market Ignoring Snap Stock's Cash Yield?
-- [Investing.com] Italy fines cable makers $232.6M for price-fixing cartel
-- [Investing.com] FOMC minutes and oil inventories among key data due Wednesday
+- [Investing.com] Mexico stocks lower at close of trade; S&P/BMV IPC down 0.29%
+- [Investing.com] Canada stocks higher at close of trade; S&P/TSX Composite up 0.21%
+- [Investing.com] Brazil stocks higher at close of trade; Bovespa up 0.74%
+- [Investing.com] Colombia stocks lower at close of trade; COLCAP down 0.37%
+- [Investing.com] Russia stocks higher at close of trade; MOEX Russia Index up 0.38%
+- [Yahoo Finance] Arrive AI Launches Global "Elon, Give Dan 37 Seconds" Campaign
+- [Yahoo Finance] Sector Update: Energy Stocks Gain Late Afternoon
+- [Yahoo Finance] Compass’ Coldwell Banker faces suit alleging “junk fee” to Florida homesellers
+- [Yahoo Finance] Sector Update: Tech Stocks Fall Late Afternoon
+- [Yahoo Finance] Beloved children's retailer shuts some of its California stores
+- [Investing.com] Cinemark vs. AMC: outlook and fundamentals for movie theater stocks
 - [MarketWatch] Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?
 - [Mining.com] Sherritt shares nearly double after US strikes Cuba
 - [Mining.com] Peru smelter pollution plaintiffs secure $150 million payout after two-decade legal battle
@@ -26,4 +29,3 @@ Generated: 29.12.2026 20:37
 - [OilPrice.com] Dangote Refinery Increasingly Relies on Domestic Nigerian Crude
 - [OilPrice.com] Hormuz Tensions Keep Brent Above $90 Into Year-End
 - [OilPrice.com] Iraq Trucks Crude to Syria as Hormuz Attacks Mount
-- [OilPrice.com] Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring
