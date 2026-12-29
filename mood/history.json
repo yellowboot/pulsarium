@@ -971,17 +971,17 @@
   },
   {
    "date": "2026-12-28",
-   "value": 43,
+   "value": 42,
    "label": "Leaning cautious",
-   "headlines": 190,
-   "avg7": 54.0
+   "headlines": 191,
+   "avg7": 53.9
   },
   {
    "date": "2026-12-29",
-   "value": 52,
+   "value": 51,
    "label": "Neutral",
-   "headlines": 82,
-   "avg7": 53.9,
+   "headlines": 97,
+   "avg7": 53.6,
    "window": "in the last 12 hours"
   }
  ]
