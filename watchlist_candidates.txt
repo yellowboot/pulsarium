@@ -6,17 +6,21 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 29.12.2026 06:37
-21 of 80 news items unmatched this run
+Generated: 29.12.2026 08:37
+24 of 80 news items unmatched this run
 
-- [Investing.com] Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs
-- [Investing.com] Taiwan stocks higher at close of trade; Taiwan Weighted up 2.43%
-- [Investing.com] U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh
-- [Investing.com] US removes CXMT from Pentagon’s list of Chinese military companies, notice shows
-- [Investing.com] Why is CXMT stock climbing today?
-- [Investing.com] CXMT shares rise after U.S. removes it from Chinese military blacklist
-- [Investing.com] Hong Kong home prices fall for second straight month
+- [Investing.com] FTSE 100 today: Stocks rise after Christmas break as oil firms
+- [Investing.com] European shares hover at 7-week highs amid tech caution, Fed cues
+- [Investing.com] Nissan to recall over 196,000 US vehicles over rear view camera glitch
+- [Yahoo Finance] PostPeer Announces Agent Skills 1.2.0 to Help AI Agents Publish and Manage Social Media
+- [Investing.com] Japan stocks higher at close of trade; Nikkei 225 up 1.31%
+- [Investing.com] Why is Ahnlab stock sliding today?
+- [Investing.com] Why is SK Hynix stock rallying today?
+- [Investing.com] Why is Alkaidsemi (Shanghai) Technologies stock surging today?
+- [Investing.com] Why is Central Global stock crashing today?
 - [Yahoo Finance] Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports
+- [OilPrice.com] Argentina Set to Resume Oil Imports Despite Record Production
+- [OilPrice.com] Another Qatari LNG Carrier Hit in the Strait of Hormuz
 - [OilPrice.com] Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz
 - [Mining.com] Sherritt shares nearly double after US strikes Cuba
 - [CNBC] Oil prices edge lower, shaking off U.S. strike on Cuba
@@ -29,4 +33,3 @@ Generated: 29.12.2026 06:37
 - [Mining.com] Gold giant Navoi starts $730 million Muruntau plant
 - [OilPrice.com] U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump
 - [CNBC] Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1
-- [OilPrice.com] U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982
