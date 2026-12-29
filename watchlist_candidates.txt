@@ -6,15 +6,17 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 29.12.2026 17:37
+Generated: 29.12.2026 19:17
 19 of 80 news items unmatched this run
 
-- [Investing.com] Why is Arbutus Biopharma stock plunging today?
-- [Investing.com] U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 0.05%
-- [Investing.com] Spain stocks higher at close of trade; IBEX 35 up 0.07%
-- [Investing.com] Portugal stocks higher at close of trade; PSI up 0.54%
-- [Investing.com] Netherlands stocks higher at close of trade; AEX up 0.11%
-- [Investing.com] Italy stocks higher at close of trade; Investing.com Italy 40 up 0.39%
+- [Yahoo Finance] Update: Equity Markets Fall Intraday Amid Communication Services Slump
+- [Investing.com] FOMC minutes and oil inventories among key data due Wednesday
+- [Yahoo Finance] Sector Update: Energy Stocks Rise Tuesday Afternoon
+- [Yahoo Finance] Tradr Announces Liquidation of 11 Leveraged ETFs
+- [Yahoo Finance] Sector Update: Consumer Stocks Decline Tuesday Afternoon
+- [Investing.com] Why is Under Armour stock gaining today?
+- [Yahoo Finance] Saudi Prince Alwaleed Sells $2 Billion in Global Stocks
+- [Yahoo Finance] Sector Update: Tech Stocks Fall Tuesday Afternoon
 - [MarketWatch] Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?
 - [Mining.com] Sherritt shares nearly double after US strikes Cuba
 - [Mining.com] Peru smelter pollution plaintiffs secure $150 million payout after two-decade legal battle
@@ -26,5 +28,3 @@ Generated: 29.12.2026 17:37
 - [OilPrice.com] Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring
 - [OilPrice.com] Argentina Set to Resume Oil Imports Despite Record Production
 - [OilPrice.com] Another Qatari LNG Carrier Hit in the Strait of Hormuz
-- [OilPrice.com] Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz
-- [Mining.com] Eagle’s slide nearly wipes out Noble Plains premium
