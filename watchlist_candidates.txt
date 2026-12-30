@@ -6,20 +6,23 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 30.12.2026 06:37
-21 of 80 news items unmatched this run
+Generated: 30.12.2026 08:37
+22 of 80 news items unmatched this run
 
-- [Investing.com] Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed
-- [Investing.com] Taiwan stocks higher at close of trade; Taiwan Weighted up 0.79%
-- [Yahoo Finance] 2 Consumer Stocks Down More Than 50% to Buy Now and Hold for the Next Decade
+- [Investing.com] Why is RS stock plunging today?
+- [Investing.com] Why is Saipem stock climbing today?
+- [Investing.com] RS Group flags cyber incident hitting EMEA and Asia Pacific ops; shares tumble
+- [Investing.com] European shares extend gains to 9th session, shrugging off cyberattack jitters
+- [Investing.com] Orron Energy stock jumps after capex guidance hike on 4 GW German grid deal
+- [Investing.com] Kia to recall about 93,000 US vehicles over instrument panel display failure
+- [Investing.com] Saipem stock edges higher after $3B EPCI contract win in Africa
+- [Investing.com] Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims
 - [CNBC] Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits
-- [Investing.com] U.S. stock futures tick higher ahead of Fed minutes
-- [Investing.com] India’s Vedanta group targets $50 billion revenue, $20 billion profit over next two years
-- [Investing.com] South Korea blocks Naver’s $11 billion takeover of crypto exchange operator
-- [Investing.com] S. Korea blocks Naver’s $11 bln takeover of top crypto exchange operator
+- [Yahoo Finance] 5 AI Infrastructure Stocks With Massive Upside in 2027
+- [Yahoo Finance] President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold
+- [Yahoo Finance] 2 Consumer Stocks Down More Than 50% to Buy Now and Hold for the Next Decade
 - [CNBC] China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
 - [CNBC] Claude Desktop privacy backlash tests Anthropic’s safety pitch
-- [Yahoo Finance] Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027
 - [OilPrice.com] Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks
 - [OilPrice.com] API Sees US Crude Inventories Surging
 - [OilPrice.com] Analysts Question Cuba's Threat to U.S. Oil and LNG Exports
@@ -28,5 +31,3 @@ Generated: 30.12.2026 06:37
 - [OilPrice.com] Colombia Turns to More Imported LNG as Domestic Production Falls
 - [CNBC] China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target
 - [OilPrice.com] Brent Near $90, Russian Oil Below $50 as Discounts Hit Records
-- [OilPrice.com] Dangote Refinery Increasingly Relies on Domestic Nigerian Crude
-- [OilPrice.com] Hormuz Tensions Keep Brent Above $90 Into Year-End
