@@ -6,21 +6,23 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 29.12.2026 21:37
-20 of 80 news items unmatched this run
+Generated: 30.12.2026 06:37
+21 of 80 news items unmatched this run
 
-- [Investing.com] Mexico stocks lower at close of trade; S&P/BMV IPC down 0.29%
-- [Investing.com] Canada stocks higher at close of trade; S&P/TSX Composite up 0.21%
-- [Investing.com] Brazil stocks higher at close of trade; Bovespa up 0.74%
-- [Investing.com] Colombia stocks lower at close of trade; COLCAP down 0.37%
-- [Investing.com] Russia stocks higher at close of trade; MOEX Russia Index up 0.38%
-- [Yahoo Finance] Arrive AI Launches Global "Elon, Give Dan 37 Seconds" Campaign
-- [Yahoo Finance] Sector Update: Energy Stocks Gain Late Afternoon
-- [Yahoo Finance] Compass’ Coldwell Banker faces suit alleging “junk fee” to Florida homesellers
-- [Yahoo Finance] Sector Update: Tech Stocks Fall Late Afternoon
-- [Yahoo Finance] Beloved children's retailer shuts some of its California stores
-- [Investing.com] Cinemark vs. AMC: outlook and fundamentals for movie theater stocks
-- [MarketWatch] Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?
+- [Investing.com] Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed
+- [Investing.com] Taiwan stocks higher at close of trade; Taiwan Weighted up 0.79%
+- [Yahoo Finance] 2 Consumer Stocks Down More Than 50% to Buy Now and Hold for the Next Decade
+- [CNBC] Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits
+- [Investing.com] U.S. stock futures tick higher ahead of Fed minutes
+- [Investing.com] India’s Vedanta group targets $50 billion revenue, $20 billion profit over next two years
+- [Investing.com] South Korea blocks Naver’s $11 billion takeover of crypto exchange operator
+- [Investing.com] S. Korea blocks Naver’s $11 bln takeover of top crypto exchange operator
+- [CNBC] China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
+- [CNBC] Claude Desktop privacy backlash tests Anthropic’s safety pitch
+- [Yahoo Finance] Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027
+- [OilPrice.com] Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks
+- [OilPrice.com] API Sees US Crude Inventories Surging
+- [OilPrice.com] Analysts Question Cuba's Threat to U.S. Oil and LNG Exports
 - [Mining.com] Sherritt shares nearly double after US strikes Cuba
 - [Mining.com] Peru smelter pollution plaintiffs secure $150 million payout after two-decade legal battle
 - [OilPrice.com] Colombia Turns to More Imported LNG as Domestic Production Falls
@@ -28,4 +30,3 @@ Generated: 29.12.2026 21:37
 - [OilPrice.com] Brent Near $90, Russian Oil Below $50 as Discounts Hit Records
 - [OilPrice.com] Dangote Refinery Increasingly Relies on Domestic Nigerian Crude
 - [OilPrice.com] Hormuz Tensions Keep Brent Above $90 Into Year-End
-- [OilPrice.com] Iraq Trucks Crude to Syria as Hormuz Attacks Mount

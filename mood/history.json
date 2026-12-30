@@ -978,10 +978,17 @@
   },
   {
    "date": "2026-12-29",
-   "value": 47,
+   "value": 50,
    "label": "Neutral",
-   "headlines": 159,
-   "avg7": 53.0,
+   "headlines": 187,
+   "avg7": 53.4
+  },
+  {
+   "date": "2026-12-30",
+   "value": 39,
+   "label": "Leaning cautious",
+   "headlines": 83,
+   "avg7": 50.4,
    "window": "in the last 12 hours"
   }
  ]
