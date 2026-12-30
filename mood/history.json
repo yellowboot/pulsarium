@@ -980,15 +980,15 @@
    "date": "2026-12-29",
    "value": 50,
    "label": "Neutral",
-   "headlines": 187,
+   "headlines": 189,
    "avg7": 53.4
   },
   {
    "date": "2026-12-30",
-   "value": 40,
-   "label": "Leaning cautious",
-   "headlines": 65,
-   "avg7": 50.6,
+   "value": 51,
+   "label": "Neutral",
+   "headlines": 54,
+   "avg7": 52.1,
    "window": "in the last 12 hours"
   }
  ]
