@@ -6,22 +6,22 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 31.12.2026 20:37
-27 of 80 news items unmatched this run
+Generated: 31.12.2026 21:37
+24 of 80 news items unmatched this run
 
+- [Investing.com] Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%
+- [Investing.com] Canada stocks lower at close of trade; S&P/TSX Composite down 0.41%
+- [Investing.com] Colombia stocks lower at close of trade; COLCAP unchanged
+- [Yahoo Finance] US Equity Indexes End Lower This Week as Geopolitical Risks, Rate Concerns Mount
+- [Yahoo Finance] Prospects of Renewed Attacks on Iran Are Rising. Oil Jumped and Stocks Fell to Close the Year.
+- [Yahoo Finance] EuroDry Ltd. Announces Publication of 2025 Environmental, Social and Governance (ESG) Report
+- [Yahoo Finance] A Sobering New Year’s Toast: $1,000 in the Maker of Jack Daniel’s Five Years Ago Is Worth Less Than $500
+- [CNBC] Kalshi held in contempt for violating Washington state gambling law injunction
+- [Investing.com] FAA finalizes deal for potential stake in AI startup Air Space Intelligence
 - [Yahoo Finance] Update: US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban
-- [Investing.com] FAA signs new tech deal with Air Space Intelligence
-- [Yahoo Finance] IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock
-- [Yahoo Finance] Sector Update: Energy Stocks Mixed Late Afternoon
-- [Yahoo Finance] Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide
-- [Yahoo Finance] Sector Update: Tech Stocks Fall Late Afternoon
-- [Yahoo Finance] Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal
-- [Investing.com] Kalshi held in contempt for violating Washington state gambling law injunction
-- [Investing.com] Wall Street slides on final day of 2026 as oil prices, yields surge
-- [Investing.com] FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports
+- [CNBC] Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes
 - [CNBC] Copper prices jump the most since July 2025 after Trump’s 15% tariff
-- [Investing.com] Why is Norwegian Cruise Line stock sliding today?
-- [CNBC] Energy investing outlook for 2027: Four themes to watch
+- [CNBC] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says
 - [Mining.com] Sandvik to invest €80 million in Tampere factory expansion
 - [CNBC] Trump signs legislation to ban Chinese cars through at least 2042
 - [CNBC] Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs
@@ -33,6 +33,3 @@ Generated: 31.12.2026 20:37
 - [CNBC] Restaurant bankruptcies hit record high in 2026
 - [Retail Dive] DXL calls off merger with plus-apparel conglomerate FullBeauty
 - [Mining.com] Anglo American commits $100 million to urgent Chile relief
-- [Mining.com] Fennell group eyes $69 million for Nunavut gold hunt
-- [OilPrice.com] China’s Diesel Exports Set for 40% Jump in January
-- [Mining.com] Gold prices to average $4,200 in 2027, ease by 2030: report
