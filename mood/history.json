@@ -985,24 +985,24 @@
   },
   {
    "date": "2026-12-30",
-   "value": 48,
+   "value": 49,
    "label": "Neutral",
    "headlines": 206,
-   "avg7": 51.7
+   "avg7": 51.9
   },
   {
    "date": "2026-12-31",
    "value": 51,
    "label": "Neutral",
    "headlines": 175,
-   "avg7": 49.7
+   "avg7": 49.9
   },
   {
    "date": "2027-01-01",
-   "value": 40,
+   "value": 42,
    "label": "Leaning cautious",
-   "headlines": 49,
-   "avg7": 47.4,
+   "headlines": 51,
+   "avg7": 47.9,
    "window": "in the last 12 hours"
   }
  ]
