@@ -999,10 +999,10 @@
   },
   {
    "date": "2027-01-01",
-   "value": 42,
-   "label": "Leaning cautious",
-   "headlines": 51,
-   "avg7": 47.9,
+   "value": 47,
+   "label": "Neutral",
+   "headlines": 58,
+   "avg7": 48.6,
    "window": "in the last 12 hours"
   }
  ]
