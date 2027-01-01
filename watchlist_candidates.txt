@@ -6,24 +6,27 @@ ticker/company in COMPANY_MAP (fetch_news.py). If a name keeps
 showing up here across multiple runs, it's probably worth adding —
 just ask, or add it yourself as one line in COMPANY_MAP.
 
-Generated: 31.12.2026 21:37
-24 of 80 news items unmatched this run
+Generated: 01.01.2027 06:37
+26 of 80 news items unmatched this run
 
-- [Investing.com] Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%
-- [Investing.com] Canada stocks lower at close of trade; S&P/TSX Composite down 0.41%
-- [Investing.com] Colombia stocks lower at close of trade; COLCAP unchanged
-- [Yahoo Finance] US Equity Indexes End Lower This Week as Geopolitical Risks, Rate Concerns Mount
-- [Yahoo Finance] Prospects of Renewed Attacks on Iran Are Rising. Oil Jumped and Stocks Fell to Close the Year.
-- [Yahoo Finance] EuroDry Ltd. Announces Publication of 2025 Environmental, Social and Governance (ESG) Report
-- [Yahoo Finance] A Sobering New Year’s Toast: $1,000 in the Maker of Jack Daniel’s Five Years Ago Is Worth Less Than $500
+- [Yahoo Finance] Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?
+- [Investing.com] NIO says Dec EV deliveries fall 26%
+- [Investing.com] Li Auto December deliveries fall 6%
+- [Investing.com] XPENG says Dec deliveries jump 61%
+- [Investing.com] China court declares Evergrande’s main property unit bankrupt
+- [Yahoo Finance] Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?
+- [Yahoo Finance] Why JetBlue Stock Dived by Almost 14% Today
+- [Mining.com] World’s biggest mining companies lose $830 billion after best start in seven years
+- [Yahoo Finance] Why Savara Stock Flatlined on Thursday
+- [CNBC] Trump hikes Canada auto tariffs to 35%
+- [Investing.com] Some loyal Gucci customers shun brand as company stands by CEO
+- [CNBC] FAA strikes deal for potential stake in AI firm Air Space Intelligence
 - [CNBC] Kalshi held in contempt for violating Washington state gambling law injunction
-- [Investing.com] FAA finalizes deal for potential stake in AI startup Air Space Intelligence
-- [Yahoo Finance] Update: US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban
 - [CNBC] Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes
 - [CNBC] Copper prices jump the most since July 2025 after Trump’s 15% tariff
 - [CNBC] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says
+- [OilPrice.com] Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry
 - [Mining.com] Sandvik to invest €80 million in Tampere factory expansion
-- [CNBC] Trump signs legislation to ban Chinese cars through at least 2042
 - [CNBC] Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs
 - [OilPrice.com] Oil’s War Premium Returns With a Vengeance
 - [OilPrice.com] Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes
@@ -32,4 +35,3 @@ Generated: 31.12.2026 21:37
 - [Mining.com] Core Lithium eyes 12-year Finniss underground mine
 - [CNBC] Restaurant bankruptcies hit record high in 2026
 - [Retail Dive] DXL calls off merger with plus-apparel conglomerate FullBeauty
-- [Mining.com] Anglo American commits $100 million to urgent Chile relief
