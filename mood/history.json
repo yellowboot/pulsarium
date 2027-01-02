@@ -999,11 +999,10 @@
   },
   {
    "date": "2027-01-01",
-   "value": 49,
+   "value": 45,
    "label": "Neutral",
-   "headlines": 71,
-   "avg7": 48.9,
-   "window": "in the last 12 hours"
+   "headlines": 95,
+   "avg7": 48.3
   }
  ]
 }
